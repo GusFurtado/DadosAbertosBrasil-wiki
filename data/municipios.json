@@ -3,13 +3,13 @@
   "dataset": "municipios",
   "descricao": "Os 5.570 municípios brasileiros com gentílico, fundação, aniversário, lema e coordenadas.",
   "licenca": "CC BY-SA 4.0 (conteúdo derivado da Wikipedia)",
-  "gerado_em": "2026-11-23T21:29:08Z",
+  "gerado_em": "2026-11-30T22:39:34Z",
   "fontes": [
     {
       "titulo": "Wikidata",
       "url": "https://query.wikidata.org/",
       "revid": null,
-      "consulta": "SELECT ?item ?ibge ?nome ?artigo\n  (GROUP_CONCAT(DISTINCT STR(?gentilico); separator=\"|\") AS ?gentilicos)\n  (SAMPLE(?fundacao_) AS ?fundacao) (SAMPLE(?precisao_) AS ?precisao) (SAMPLE(?lema_) AS ?lema)\n  (SAMPLE(?coordenadas_) AS ?coordenadas)\nWHERE {\n  ?item wdt:P31 wd:Q3184121; wdt:P1585 ?ibge .\n  OPTIONAL { ?item rdfs:label ?nome FILTER(LANG(?nome) = \"pt\") }\n  OPTIONAL { ?item wdt:P1549 ?gentilico FILTER(LANG(?gentilico) IN (\"pt\", \"pt-br\")) }\n  OPTIONAL { ?item p:P571/psv:P571 [wikibase:timeValue ?fundacao_; wikibase:timePrecision ?precisao_] }\n  OPTIONAL { ?item wdt:P1451 ?lema_ }\n  OPTIONAL { ?item wdt:P625 ?coordenadas_ }\n  OPTIONAL { ?a schema:about ?item; schema:isPartOf <https://pt.wikipedia.org/>; schema:name ?artigo }\n}\nGROUP BY ?item ?ibge ?nome ?artigo"
+      "consulta": "SELECT ?item ?ibge ?nome ?artigo\n  (GROUP_CONCAT(DISTINCT STR(?gentilico); separator=\"|\") AS ?gentilicos)\n  (MIN(CONCAT(STR(?fundacao_), \"|\", STR(?precisao_))) AS ?fundacao) (SAMPLE(?lema_) AS ?lema)\n  (SAMPLE(?coordenadas_) AS ?coordenadas)\nWHERE {\n  ?item wdt:P31 wd:Q3184121; wdt:P1585 ?ibge .\n  OPTIONAL { ?item rdfs:label ?nome FILTER(LANG(?nome) = \"pt\") }\n  OPTIONAL { ?item wdt:P1549 ?gentilico FILTER(LANG(?gentilico) IN (\"pt\", \"pt-br\")) }\n  OPTIONAL { ?item p:P571/psv:P571 [wikibase:timeValue ?fundacao_; wikibase:timePrecision ?precisao_] }\n  OPTIONAL { ?item wdt:P1451 ?lema_ }\n  OPTIONAL { ?item wdt:P625 ?coordenadas_ }\n  OPTIONAL { ?a schema:about ?item; schema:isPartOf <https://pt.wikipedia.org/>; schema:name ?artigo }\n}\nGROUP BY ?item ?ibge ?nome ?artigo"
     },
     {
       "titulo": "Wikipedia: infoboxes de 5570 artigos",
@@ -2033,7 +2033,7 @@
       "ano_fundacao": 1669,
       "aniversario_dia": null,
       "aniversario_mes": null,
-      "lema": null,
+      "lema": "Grande e livre, radiante e formosa",
       "latitude": -3.118888888,
       "longitude": -60.021666666
     },
@@ -2213,7 +2213,7 @@
       "ano_fundacao": 1985,
       "aniversario_dia": 10,
       "aniversario_mes": 12,
-      "lema": null,
+      "lema": "Tua gente altiva e aguerrida",
       "latitude": -2.017222222,
       "longitude": -60.025
     },
@@ -2393,7 +2393,7 @@
       "ano_fundacao": 1759,
       "aniversario_dia": null,
       "aniversario_mes": null,
-      "lema": null,
+      "lema": "O município de Tefé não possui um lema oficial",
       "latitude": -3.353888888,
       "longitude": -64.710833333
     },
@@ -2749,8 +2749,8 @@
       "gentilicos": [
         "abaetetubense"
       ],
-      "fundacao": "1895-08-15",
-      "ano_fundacao": 1895,
+      "fundacao": null,
+      "ano_fundacao": 1750,
       "aniversario_dia": 15,
       "aniversario_mes": 8,
       "lema": null,
@@ -3308,7 +3308,7 @@
         "cametaense"
       ],
       "fundacao": null,
-      "ano_fundacao": 1848,
+      "ano_fundacao": 1635,
       "aniversario_dia": 24,
       "aniversario_mes": 12,
       "lema": null,
@@ -3776,7 +3776,7 @@
         "itaitubense"
       ],
       "fundacao": null,
-      "ano_fundacao": 1900,
+      "ano_fundacao": 1854,
       "aniversario_dia": 15,
       "aniversario_mes": 12,
       "lema": null,
@@ -4783,8 +4783,8 @@
       "gentilicos": [
         "santareno"
       ],
-      "fundacao": null,
-      "ano_fundacao": 1848,
+      "fundacao": "1661-06-22",
+      "ano_fundacao": 1661,
       "aniversario_dia": 22,
       "aniversario_mes": 6,
       "lema": null,
@@ -5075,7 +5075,7 @@
       "ano_fundacao": 1757,
       "aniversario_dia": 20,
       "aniversario_mes": 1,
-      "lema": "Que um raio de teu sol nos ilumine",
+      "lema": "Que o raio de teu sol nos ilumine",
       "latitude": -0.716944444,
       "longitude": -48.522777777
     },
@@ -5288,7 +5288,7 @@
         "viseuense"
       ],
       "fundacao": null,
-      "ano_fundacao": 1895,
+      "ano_fundacao": 1758,
       "aniversario_dia": null,
       "aniversario_mes": null,
       "lema": "Paz e amor",
@@ -19603,8 +19603,8 @@
       "gentilicos": [
         "augusto-severense"
       ],
-      "fundacao": "1870-03-30",
-      "ano_fundacao": 1870,
+      "fundacao": "1858-09-04",
+      "ano_fundacao": 1858,
       "aniversario_dia": 5,
       "aniversario_mes": 4,
       "lema": null,
@@ -20091,8 +20091,8 @@
       ],
       "fundacao": "1760-05-03",
       "ano_fundacao": 1760,
-      "aniversario_dia": null,
-      "aniversario_mes": null,
+      "aniversario_dia": 3,
+      "aniversario_mes": 5,
       "lema": null,
       "latitude": -5.705833333,
       "longitude": -35.306944444
@@ -62721,8 +62721,8 @@
       "gentilicos": [
         "holambrense"
       ],
-      "fundacao": null,
-      "ano_fundacao": 1993,
+      "fundacao": "1948-07-14",
+      "ano_fundacao": 1948,
       "aniversario_dia": 27,
       "aniversario_mes": 10,
       "lema": null,
@@ -64557,7 +64557,7 @@
       "gentilicos": [
         "magdense"
       ],
-      "fundacao": "1953-10-03",
+      "fundacao": "1953-10-01",
       "ano_fundacao": 1953,
       "aniversario_dia": null,
       "aniversario_mes": null,
@@ -66213,8 +66213,8 @@
       "gentilicos": [
         "paulinense"
       ],
-      "fundacao": "1964-02-28",
-      "ano_fundacao": 1964,
+      "fundacao": "1906-07-16",
+      "ano_fundacao": 1906,
       "aniversario_dia": 28,
       "aniversario_mes": 2,
       "lema": "Paulínia – Chamas do Progresso",
@@ -68448,8 +68448,8 @@
       "gentilicos": [
         "andreense"
       ],
-      "fundacao": "1938-11-30",
-      "ano_fundacao": 1938,
+      "fundacao": "1553-04-08",
+      "ano_fundacao": 1553,
       "aniversario_dia": null,
       "aniversario_mes": null,
       "lema": "Pavlistarvm Terra Mater",
@@ -78281,8 +78281,8 @@
       "gentilicos": [
         "blumenauense"
       ],
-      "fundacao": "1852-08-08",
-      "ano_fundacao": 1852,
+      "fundacao": "1850-09-02",
+      "ano_fundacao": 1850,
       "aniversario_dia": null,
       "aniversario_mes": null,
       "lema": "Pro Sancta Catharina Et Brasilia",
