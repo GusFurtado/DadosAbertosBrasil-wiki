@@ -3,7 +3,7 @@
   "dataset": "municipios",
   "descricao": "Os 5.570 municípios brasileiros com gentílico, fundação, aniversário, lema e coordenadas.",
   "licenca": "CC BY-SA 4.0 (conteúdo derivado da Wikipedia)",
-  "gerado_em": "2026-11-30T22:39:34Z",
+  "gerado_em": "2026-12-07T22:55:55Z",
   "fontes": [
     {
       "titulo": "Wikidata",
@@ -1126,7 +1126,8 @@
       "wikidata": "Q1772621",
       "artigo": "Mâncio Lima",
       "gentilicos": [
-        "mancio-limense"
+        "mancio-limense",
+        "mâncio-limense"
       ],
       "fundacao": null,
       "ano_fundacao": 1977,
@@ -1198,6 +1199,7 @@
       "wikidata": "Q1772588",
       "artigo": "Porto Walter",
       "gentilicos": [
+        "porto-waltense",
         "portowaltense"
       ],
       "fundacao": "1992-06-25",
@@ -1234,6 +1236,7 @@
       "wikidata": "Q1800776",
       "artigo": "Rodrigues Alves (Acre)",
       "gentilicos": [
+        "rodrigues-alvense",
         "rodriguesalvense"
       ],
       "fundacao": "1992-04-28",
@@ -1288,7 +1291,8 @@
       "wikidata": "Q1754389",
       "artigo": "Sena Madureira",
       "gentilicos": [
-        "santarosense"
+        "santarosense",
+        "sena-madureirense"
       ],
       "fundacao": "1904-09-25",
       "ano_fundacao": 1904,
@@ -1342,7 +1346,8 @@
       "wikidata": "Q1772602",
       "artigo": "Porto Acre",
       "gentilicos": [
-        "placidiano"
+        "placidiano",
+        "porto-acrense"
       ],
       "fundacao": "1899-01-03",
       "ano_fundacao": 1899,
@@ -1360,6 +1365,7 @@
       "wikidata": "Q1808573",
       "artigo": "Alvarães (Amazonas)",
       "gentilicos": [
+        "alvaraense",
         "alvarãense"
       ],
       "fundacao": "1981-12-10",
@@ -1396,6 +1402,7 @@
       "wikidata": "Q974915",
       "artigo": "Anamã",
       "gentilicos": [
+        "anamaense",
         "anamãense"
       ],
       "fundacao": "1981-07-02",
@@ -1576,6 +1583,7 @@
       "wikidata": "Q1793334",
       "artigo": "Boca do Acre",
       "gentilicos": [
+        "boca-acrense",
         "bocacrense"
       ],
       "fundacao": "1890-10-22",
@@ -1870,7 +1878,7 @@
       "ano_fundacao": 1874,
       "aniversario_dia": 25,
       "aniversario_mes": 4,
-      "lema": "25 de abril de 1874",
+      "lema": null,
       "latitude": -3.142777777,
       "longitude": -58.443888888
     },
@@ -2063,6 +2071,7 @@
       "wikidata": "Q1763270",
       "artigo": "Maraã",
       "gentilicos": [
+        "maraaense",
         "maraãense"
       ],
       "fundacao": "1955-12-19",
@@ -2819,7 +2828,8 @@
       "wikidata": "Q1804899",
       "artigo": "Água Azul do Norte",
       "gentilicos": [
-        "agua-azulense"
+        "agua-azulense",
+        "água-azulense"
       ],
       "fundacao": null,
       "ano_fundacao": 1991,
@@ -3125,7 +3135,8 @@
       "wikidata": "Q2130429",
       "artigo": "Bom Jesus do Tocantins (Pará)",
       "gentilicos": [
-        "bomjesuense"
+        "bomjesuense",
+        "bonjesuense"
       ],
       "fundacao": null,
       "ano_fundacao": 1962,
@@ -3269,6 +3280,7 @@
       "wikidata": "Q947745",
       "artigo": "Cachoeira do Piriá",
       "gentilicos": [
+        "cachoeira-piriaense",
         "cachoeirense"
       ],
       "fundacao": "1995-12-28",
@@ -3323,6 +3335,7 @@
       "wikidata": "Q2009474",
       "artigo": "Canaã dos Carajás",
       "gentilicos": [
+        "canaanense",
         "canaãnense"
       ],
       "fundacao": null,
@@ -3431,7 +3444,8 @@
       "wikidata": "Q1788037",
       "artigo": "Conceição do Araguaia",
       "gentilicos": [
-        "araguaiano"
+        "araguaiano",
+        "conceicionense"
       ],
       "fundacao": "1897-04-14",
       "ano_fundacao": 1897,
@@ -3701,7 +3715,8 @@
       "wikidata": "Q651613",
       "artigo": "Igarapé-Miri",
       "gentilicos": [
-        "igarapé-miriense"
+        "igarapé-miriense",
+        "miriense"
       ],
       "fundacao": "1843-10-16",
       "ano_fundacao": 1843,
@@ -4079,7 +4094,8 @@
       "wikidata": "Q2289897",
       "artigo": "Monte Alegre (Pará)",
       "gentilicos": [
-        "montalegrense"
+        "montalegrense",
+        "monte-alegrense"
       ],
       "fundacao": "1880-03-15",
       "ano_fundacao": 1880,
@@ -4367,6 +4383,7 @@
       "wikidata": "Q2008624",
       "artigo": "Pau-d'Arco (Pará)",
       "gentilicos": [
+        "pau-d’arquense",
         "paudarquense"
       ],
       "fundacao": null,
@@ -4691,7 +4708,8 @@
       "wikidata": "Q2008554",
       "artigo": "Santa Izabel do Pará",
       "gentilicos": [
-        "arariense"
+        "arariense",
+        "izabelense"
       ],
       "fundacao": "1934-01-07",
       "ano_fundacao": 1934,
@@ -4709,6 +4727,7 @@
       "wikidata": "Q2008573",
       "artigo": "Santa Luzia do Pará",
       "gentilicos": [
+        "santa-luziense",
         "santaluziense"
       ],
       "fundacao": "1991-12-13",
@@ -4853,7 +4872,8 @@
       "wikidata": "Q1841455",
       "artigo": "São Domingos do Araguaia",
       "gentilicos": [
-        "são dominguense do araguaia"
+        "são dominguense do araguaia",
+        "são-dominguense-do-araguaia"
       ],
       "fundacao": null,
       "ano_fundacao": null,
@@ -4943,7 +4963,8 @@
       "wikidata": "Q2008293",
       "artigo": "São João da Ponta",
       "gentilicos": [
-        "são joão pontense"
+        "são joão pontense",
+        "são-joão-pontense"
       ],
       "fundacao": "1995-12-27",
       "ano_fundacao": 1995,
@@ -5105,6 +5126,7 @@
       "wikidata": "Q2289951",
       "artigo": "Terra Alta (Pará)",
       "gentilicos": [
+        "terra-altense",
         "terraltense"
       ],
       "fundacao": "1991-12-27",
@@ -5123,6 +5145,7 @@
       "wikidata": "Q2003795",
       "artigo": "Terra Santa (Pará)",
       "gentilicos": [
+        "terra-santense",
         "terrasantense"
       ],
       "fundacao": "1993-01-01",
@@ -5375,7 +5398,7 @@
       "wikidata": "Q1772647",
       "artigo": "Pedra Branca do Amapari",
       "gentilicos": [
-        "pedrabrancaniense"
+        "pedra-brancaniense"
       ],
       "fundacao": null,
       "ano_fundacao": 1992,
@@ -5501,7 +5524,7 @@
       "wikidata": "Q1800704",
       "artigo": "Mazagão (Amapá)",
       "gentilicos": [
-        "mazaganense"
+        "mazaganista"
       ],
       "fundacao": "1777-01-23",
       "ano_fundacao": 1777,
@@ -5537,7 +5560,7 @@
       "wikidata": "Q1772692",
       "artigo": "Porto Grande",
       "gentilicos": [
-        "portograndense"
+        "porto-grandense"
       ],
       "fundacao": null,
       "ano_fundacao": 1993,
@@ -5591,7 +5614,8 @@
       "wikidata": "Q1800762",
       "artigo": "Tartarugalzinho",
       "gentilicos": [
-        "tartarugalense"
+        "tartarugalense",
+        "tartaruguense"
       ],
       "fundacao": "1987-12-17",
       "ano_fundacao": 1987,
@@ -5609,7 +5633,7 @@
       "wikidata": "Q1772675",
       "artigo": "Vitória do Jari",
       "gentilicos": [
-        "vitoriense"
+        "vitorense"
       ],
       "fundacao": null,
       "ano_fundacao": 1997,
@@ -6005,6 +6029,7 @@
       "wikidata": "Q512635",
       "artigo": "Barra do Ouro",
       "gentilicos": [
+        "barra-ourense",
         "barraourense"
       ],
       "fundacao": null,
@@ -6149,6 +6174,7 @@
       "wikidata": "Q1801753",
       "artigo": "Campos Lindos",
       "gentilicos": [
+        "campo-lindense",
         "campolindense"
       ],
       "fundacao": "1989-10-05",
@@ -6257,6 +6283,7 @@
       "wikidata": "Q773264",
       "artigo": "Chapada de Areia",
       "gentilicos": [
+        "chapada-areiense",
         "chapadareiense"
       ],
       "fundacao": null,
@@ -6455,6 +6482,7 @@
       "wikidata": "Q967767",
       "artigo": "Dois Irmãos do Tocantins",
       "gentilicos": [
+        "dois-irmanense",
         "doisirmanense"
       ],
       "fundacao": "1963-09-04",
@@ -6563,7 +6591,8 @@
       "wikidata": "Q1801246",
       "artigo": "Formoso do Araguaia",
       "gentilicos": [
-        "formosense do araguaia"
+        "formosense do araguaia",
+        "formosense-do-araguaia"
       ],
       "fundacao": "1963-10-01",
       "ano_fundacao": 1963,
@@ -6815,7 +6844,8 @@
       "wikidata": "Q1801591",
       "artigo": "Lagoa do Tocantins",
       "gentilicos": [
-        "lagoense do tocantins"
+        "lagoense do tocantins",
+        "lagoense-do-tocantins"
       ],
       "fundacao": "1989-10-05",
       "ano_fundacao": 1989,
@@ -7013,6 +7043,7 @@
       "wikidata": "Q2011582",
       "artigo": "Monte Santo do Tocantins",
       "gentilicos": [
+        "monte-santense",
         "montesantense"
       ],
       "fundacao": "1994-05-26",
@@ -7139,6 +7170,7 @@
       "wikidata": "Q1801572",
       "artigo": "Novo Acordo",
       "gentilicos": [
+        "novo-acordino",
         "novoacordino"
       ],
       "fundacao": "1958-11-14",
@@ -7157,6 +7189,7 @@
       "wikidata": "Q1801587",
       "artigo": "Novo Alegre",
       "gentilicos": [
+        "novo-alegrense",
         "novoalegrense"
       ],
       "fundacao": null,
@@ -7265,6 +7298,7 @@
       "wikidata": "Q1801570",
       "artigo": "Paranã",
       "gentilicos": [
+        "paranaense",
         "paranãense"
       ],
       "fundacao": "1857-10-05",
@@ -7283,7 +7317,8 @@
       "wikidata": "Q2085357",
       "artigo": "Pau-d'Arco (Tocantins)",
       "gentilicos": [
-        "pau d’arquense"
+        "pau d’arquense",
+        "pau-d’arquense"
       ],
       "fundacao": "1991-02-10",
       "ano_fundacao": 1991,
@@ -7301,12 +7336,13 @@
       "wikidata": "Q1801535",
       "artigo": "Pedro Afonso (Tocantins)",
       "gentilicos": [
-        "pedro afonsino"
+        "pedro afonsino",
+        "pedro-afonsino"
       ],
       "fundacao": "1847-07-15",
       "ano_fundacao": 1847,
-      "aniversario_dia": 15,
-      "aniversario_mes": 7,
+      "aniversario_dia": null,
+      "aniversario_mes": null,
       "lema": null,
       "latitude": -8.967777777,
       "longitude": -48.175
@@ -7391,6 +7427,7 @@
       "wikidata": "Q962028",
       "artigo": "Piraquê",
       "gentilicos": [
+        "piraqueense",
         "piraquêense"
       ],
       "fundacao": "1972-10-05",
@@ -7427,6 +7464,7 @@
       "wikidata": "Q1800881",
       "artigo": "Ponte Alta do Bom Jesus",
       "gentilicos": [
+        "ponte-altense",
         "pontealtense"
       ],
       "fundacao": "1958-11-14",
@@ -7445,6 +7483,7 @@
       "wikidata": "Q1801637",
       "artigo": "Ponte Alta do Tocantins",
       "gentilicos": [
+        "ponte-altense-do-tocantins",
         "pontealtense do tocantins"
       ],
       "fundacao": "1958-11-14",
@@ -7499,6 +7538,7 @@
       "wikidata": "Q1801132",
       "artigo": "Praia Norte",
       "gentilicos": [
+        "praia-nortense",
         "praianortense"
       ],
       "fundacao": null,
@@ -7517,7 +7557,8 @@
       "wikidata": "Q2085534",
       "artigo": "Presidente Kennedy (Tocantins)",
       "gentilicos": [
-        "kenediense"
+        "kenediense",
+        "kennediense"
       ],
       "fundacao": null,
       "ano_fundacao": null,
@@ -7607,6 +7648,7 @@
       "wikidata": "Q580856",
       "artigo": "Rio dos Bois",
       "gentilicos": [
+        "rio-boiense",
         "rioboiense"
       ],
       "fundacao": null,
@@ -7625,6 +7667,7 @@
       "wikidata": "Q1801199",
       "artigo": "Rio Sono (município)",
       "gentilicos": [
+        "rio-sonense",
         "riosonense"
       ],
       "fundacao": "1982-05-14",
@@ -7679,6 +7722,7 @@
       "wikidata": "Q991120",
       "artigo": "Santa Fé do Araguaia",
       "gentilicos": [
+        "santa-feense",
         "santaféense"
       ],
       "fundacao": "1991-02-20",
@@ -7697,6 +7741,7 @@
       "wikidata": "Q522587",
       "artigo": "Santa Maria do Tocantins",
       "gentilicos": [
+        "santa-marinense",
         "santamarinense"
       ],
       "fundacao": "1993-01-01",
@@ -7787,7 +7832,8 @@
       "wikidata": "Q1801161",
       "artigo": "São Bento do Tocantins",
       "gentilicos": [
-        "são bentense"
+        "são bentense",
+        "são-bentense"
       ],
       "fundacao": "1993-01-01",
       "ano_fundacao": 1993,
@@ -7805,7 +7851,8 @@
       "wikidata": "Q1801186",
       "artigo": "São Félix do Tocantins",
       "gentilicos": [
-        "são felense"
+        "são felense",
+        "são-felense"
       ],
       "fundacao": "1991-02-20",
       "ano_fundacao": 1991,
@@ -7913,6 +7960,7 @@
       "wikidata": "Q1801080",
       "artigo": "Sítio Novo do Tocantins",
       "gentilicos": [
+        "sítio-novense",
         "sítionovense"
       ],
       "fundacao": "1963-10-14",
@@ -7985,6 +8033,7 @@
       "wikidata": "Q1801633",
       "artigo": "Talismã (Tocantins)",
       "gentilicos": [
+        "talismaense",
         "talismãense"
       ],
       "fundacao": null,
@@ -8165,7 +8214,8 @@
       "wikidata": "Q2013406",
       "artigo": "Água Doce do Maranhão",
       "gentilicos": [
-        "aguadocense"
+        "aguadocense",
+        "água-docense"
       ],
       "fundacao": "1994-11-10",
       "ano_fundacao": 1994,
@@ -8633,7 +8683,8 @@
       "wikidata": "Q2013283",
       "artigo": "Bela Vista do Maranhão",
       "gentilicos": [
-        "barreirinhense"
+        "barreirinhense",
+        "bela-vistense"
       ],
       "fundacao": "1994-11-10",
       "ano_fundacao": 1994,
@@ -8723,7 +8774,8 @@
       "wikidata": "Q2279959",
       "artigo": "Bom Jardim (Maranhão)",
       "gentilicos": [
-        "bom jardinense"
+        "bom jardinense",
+        "bom-jardinense"
       ],
       "fundacao": "1967-03-14",
       "ano_fundacao": 1967,
@@ -9101,6 +9153,7 @@
       "wikidata": "Q2068246",
       "artigo": "Centro do Guilherme",
       "gentilicos": [
+        "centro-guilhermense",
         "centroguilhermense"
       ],
       "fundacao": "1994-11-10",
@@ -9119,6 +9172,7 @@
       "wikidata": "Q2013267",
       "artigo": "Centro Novo do Maranhão",
       "gentilicos": [
+        "centro-novense",
         "centronovense"
       ],
       "fundacao": "1994-11-10",
@@ -9227,7 +9281,8 @@
       "wikidata": "Q2012506",
       "artigo": "Conceição do Lago Açu",
       "gentilicos": [
-        "colinense"
+        "colinense",
+        "lago-açuense"
       ],
       "fundacao": "1996-11-10",
       "ano_fundacao": 1996,
@@ -9533,7 +9588,8 @@
       "wikidata": "Q2068814",
       "artigo": "Governador Eugênio Barros",
       "gentilicos": [
-        "edison-lobense"
+        "edison-lobense",
+        "eugênio-barrense"
       ],
       "fundacao": null,
       "ano_fundacao": 1961,
@@ -9605,6 +9661,7 @@
       "wikidata": "Q2082297",
       "artigo": "Graça Aranha (Maranhão)",
       "gentilicos": [
+        "graça-aranhense",
         "graçaranhense"
       ],
       "fundacao": "1959-10-10",
@@ -9965,7 +10022,8 @@
       "wikidata": "Q305180",
       "artigo": "Lago dos Rodrigues",
       "gentilicos": [
-        "juncoense"
+        "juncoense",
+        "lago-rodriguense"
       ],
       "fundacao": "1997-01-01",
       "ano_fundacao": 1997,
@@ -10199,6 +10257,7 @@
       "wikidata": "Q2013059",
       "artigo": "Matões do Norte",
       "gentilicos": [
+        "norte-matoense",
         "norte-matõense"
       ],
       "fundacao": "1994-11-10",
@@ -10235,7 +10294,8 @@
       "wikidata": "Q2089741",
       "artigo": "Mirador (Maranhão)",
       "gentilicos": [
-        "miradoense"
+        "miradoense",
+        "miradorense"
       ],
       "fundacao": "1870-07-11",
       "ano_fundacao": 1870,
@@ -10307,6 +10367,7 @@
       "wikidata": "Q2012463",
       "artigo": "Montes Altos",
       "gentilicos": [
+        "montes-altense",
         "montesaltense"
       ],
       "fundacao": "1955-12-22",
@@ -10397,6 +10458,7 @@
       "wikidata": "Q924503",
       "artigo": "Nova Olinda do Maranhão",
       "gentilicos": [
+        "nova-olindense",
         "novaolindense"
       ],
       "fundacao": null,
@@ -10415,7 +10477,8 @@
       "wikidata": "Q2066100",
       "artigo": "Olho d'Água das Cunhãs",
       "gentilicos": [
-        "olho-daguense"
+        "olho-daguense",
+        "olho-d’aguense"
       ],
       "fundacao": "1961-11-30",
       "ano_fundacao": 1961,
@@ -10847,7 +10910,8 @@
       "wikidata": "Q2089748",
       "artigo": "Presidente Médici (Maranhão)",
       "gentilicos": [
-        "medicense"
+        "medicense",
+        "mediciense"
       ],
       "fundacao": null,
       "ano_fundacao": null,
@@ -11045,6 +11109,7 @@
       "wikidata": "Q2469099",
       "artigo": "Santa Inês (Maranhão)",
       "gentilicos": [
+        "santa-ineense",
         "santa-inesense"
       ],
       "fundacao": null,
@@ -11207,6 +11272,7 @@
       "wikidata": "Q2104116",
       "artigo": "São Bento (Maranhão)",
       "gentilicos": [
+        "são-bentense",
         "são-bentuense"
       ],
       "fundacao": "1905-03-30",
@@ -11333,6 +11399,7 @@
       "wikidata": "Q1919029",
       "artigo": "São João Batista (Maranhão)",
       "gentilicos": [
+        "batistense",
         "juanino",
         "joanino"
       ],
@@ -11642,6 +11709,7 @@
       "wikidata": "Q1904786",
       "artigo": "Senador Alexandre Costa",
       "gentilicos": [
+        "alexandre-costense",
         "alexandrecostense"
       ],
       "fundacao": null,
@@ -11696,7 +11764,8 @@
       "wikidata": "Q2099666",
       "artigo": "Sítio Novo (Maranhão)",
       "gentilicos": [
-        "sitio-novense"
+        "sitio-novense",
+        "sítio-novense"
       ],
       "fundacao": "1961-12-19",
       "ano_fundacao": 1961,
@@ -12038,6 +12107,7 @@
       "wikidata": "Q2066143",
       "artigo": "Acauã (Piauí)",
       "gentilicos": [
+        "acauanense",
         "acauãnense"
       ],
       "fundacao": null,
@@ -12344,6 +12414,7 @@
       "wikidata": "Q2049334",
       "artigo": "Baixa Grande do Ribeiro",
       "gentilicos": [
+        "baixa-grandense",
         "baixagrandense do ribeiro"
       ],
       "fundacao": "1992-04-29",
@@ -12362,7 +12433,8 @@
       "wikidata": "Q1938757",
       "artigo": "Barra d'Alcântara",
       "gentilicos": [
-        "barra d’alcantarense"
+        "barra d’alcantarense",
+        "barra-d’alcantarense"
       ],
       "fundacao": null,
       "ano_fundacao": 1997,
@@ -12452,7 +12524,8 @@
       "wikidata": "Q378812",
       "artigo": "Bela Vista do Piauí",
       "gentilicos": [
-        "bela vistense"
+        "bela vistense",
+        "bela-vistense"
       ],
       "fundacao": "1994-01-26",
       "ano_fundacao": 1994,
@@ -12542,7 +12615,8 @@
       "wikidata": "Q1838960",
       "artigo": "Boa Hora",
       "gentilicos": [
-        "boa horense"
+        "boa horense",
+        "boa-horense"
       ],
       "fundacao": "1994-01-26",
       "ano_fundacao": 1994,
@@ -12578,7 +12652,8 @@
       "wikidata": "Q891715",
       "artigo": "Bom Jesus (Piauí)",
       "gentilicos": [
-        "bom-jesuense"
+        "bom-jesuense",
+        "bonjesuense"
       ],
       "fundacao": null,
       "ano_fundacao": 1920,
@@ -12596,6 +12671,7 @@
       "wikidata": "Q2063977",
       "artigo": "Bom Princípio do Piauí",
       "gentilicos": [
+        "bom-principiense",
         "bomprincipiense"
       ],
       "fundacao": null,
@@ -12758,6 +12834,7 @@
       "wikidata": "Q2064154",
       "artigo": "Cajueiro da Praia",
       "gentilicos": [
+        "cajueirense",
         "pratense"
       ],
       "fundacao": "1995-12-15",
@@ -12776,7 +12853,8 @@
       "wikidata": "Q2064592",
       "artigo": "Caldeirão Grande do Piauí",
       "gentilicos": [
-        "caldeirão grandense"
+        "caldeirão grandense",
+        "caldeirão-grandense"
       ],
       "fundacao": "1992-04-22",
       "ano_fundacao": 1992,
@@ -12812,7 +12890,8 @@
       "wikidata": "Q2064600",
       "artigo": "Campo Alegre do Fidalgo",
       "gentilicos": [
-        "campo alegrense"
+        "campo alegrense",
+        "campo-alegrense"
       ],
       "fundacao": null,
       "ano_fundacao": 1995,
@@ -12830,7 +12909,8 @@
       "wikidata": "Q2064482",
       "artigo": "Campo Grande do Piauí",
       "gentilicos": [
-        "campo grandense"
+        "campo grandense",
+        "campo-grandense"
       ],
       "fundacao": "1994-01-26",
       "ano_fundacao": 1994,
@@ -12848,6 +12928,7 @@
       "wikidata": "Q1938765",
       "artigo": "Campo Largo do Piauí",
       "gentilicos": [
+        "campo-largoense",
         "campolargoense"
       ],
       "fundacao": null,
@@ -13064,6 +13145,7 @@
       "wikidata": "Q2078362",
       "artigo": "Cocal de Telha",
       "gentilicos": [
+        "cocal-telhense",
         "cocatelhense"
       ],
       "fundacao": null,
@@ -13082,6 +13164,7 @@
       "wikidata": "Q1940520",
       "artigo": "Cocal dos Alves",
       "gentilicos": [
+        "cocal-alvense",
         "cocalalvense"
       ],
       "fundacao": "1995-12-27",
@@ -13298,7 +13381,8 @@
       "wikidata": "Q1936263",
       "artigo": "Curral Novo do Piauí",
       "gentilicos": [
-        "curral novense"
+        "curral novense",
+        "curral-novense"
       ],
       "fundacao": null,
       "ano_fundacao": 1996,
@@ -13370,6 +13454,7 @@
       "wikidata": "Q1937344",
       "artigo": "Domingos Mourão",
       "gentilicos": [
+        "domingos-mourense",
         "domingos-mouronense"
       ],
       "fundacao": "1962-12-29",
@@ -13568,7 +13653,8 @@
       "wikidata": "Q2064534",
       "artigo": "Francisco Macedo",
       "gentilicos": [
-        "francisco macedense"
+        "francisco macedense",
+        "francisco-macedense"
       ],
       "fundacao": "1995-12-14",
       "ano_fundacao": 1995,
@@ -13712,6 +13798,7 @@
       "wikidata": "Q2078225",
       "artigo": "Ilha Grande (Piauí)",
       "gentilicos": [
+        "ilha-grandense",
         "ilhagrandense"
       ],
       "fundacao": "1997-01-26",
@@ -13856,6 +13943,7 @@
       "wikidata": "Q1991909",
       "artigo": "Jardim do Mulato",
       "gentilicos": [
+        "jardim-mulatense",
         "jardimulatense"
       ],
       "fundacao": "1992-04-29",
@@ -13910,7 +13998,8 @@
       "wikidata": "Q762804",
       "artigo": "João Costa",
       "gentilicos": [
-        "joão costense"
+        "joão costense",
+        "joão-costense"
       ],
       "fundacao": "1995-12-14",
       "ano_fundacao": 1995,
@@ -13946,6 +14035,7 @@
       "wikidata": "Q2078313",
       "artigo": "Joca Marques",
       "gentilicos": [
+        "joca-marquense",
         "jocamarquense"
       ],
       "fundacao": "1995-12-14",
@@ -14000,7 +14090,8 @@
       "wikidata": "Q369466",
       "artigo": "Júlio Borges",
       "gentilicos": [
-        "julio borgense"
+        "julio borgense",
+        "júlio-borgense"
       ],
       "fundacao": null,
       "ano_fundacao": null,
@@ -14054,6 +14145,7 @@
       "wikidata": "Q2077708",
       "artigo": "Lagoa Alegre",
       "gentilicos": [
+        "lagoa-alegrense",
         "lagoalegrense"
       ],
       "fundacao": "1992-04-29",
@@ -14072,7 +14164,8 @@
       "wikidata": "Q2064717",
       "artigo": "Lagoa do Barro do Piauí",
       "gentilicos": [
-        "lagoa do barrense"
+        "lagoa do barrense",
+        "lagoa-do-barrense"
       ],
       "fundacao": null,
       "ano_fundacao": 1993,
@@ -14126,7 +14219,8 @@
       "wikidata": "Q1853146",
       "artigo": "Lagoa do Sítio",
       "gentilicos": [
-        "sitiolagoense"
+        "sitiolagoense",
+        "sítio-lagoense"
       ],
       "fundacao": "1994-01-26",
       "ano_fundacao": 1994,
@@ -14270,6 +14364,7 @@
       "wikidata": "Q1940480",
       "artigo": "Massapê do Piauí",
       "gentilicos": [
+        "massapeense",
         "massapêense"
       ],
       "fundacao": "1995-12-13",
@@ -14342,7 +14437,8 @@
       "wikidata": "Q1938844",
       "artigo": "Milton Brandão (Piauí)",
       "gentilicos": [
-        "milton brandãoense"
+        "milton brandãoense",
+        "milton-brandãoense"
       ],
       "fundacao": "1997-01-01",
       "ano_fundacao": 1997,
@@ -14360,6 +14456,7 @@
       "wikidata": "Q1935712",
       "artigo": "Monsenhor Gil",
       "gentilicos": [
+        "monsenhor-gilense",
         "monsenhorgilense"
       ],
       "fundacao": "1963-12-06",
@@ -14396,6 +14493,7 @@
       "wikidata": "Q1938896",
       "artigo": "Monte Alegre do Piauí",
       "gentilicos": [
+        "monte-alegrense",
         "montealegrense"
       ],
       "fundacao": "1955-06-30",
@@ -14432,6 +14530,7 @@
       "wikidata": "Q2064135",
       "artigo": "Morro do Chapéu do Piauí",
       "gentilicos": [
+        "morro-chapeuense",
         "morrochapeuense"
       ],
       "fundacao": "1995-12-14",
@@ -14594,7 +14693,8 @@
       "wikidata": "Q1940465",
       "artigo": "Olho d'Água do Piauí",
       "gentilicos": [
-        "olho d’aguense"
+        "olho d’aguense",
+        "olho-d’aguense"
       ],
       "fundacao": null,
       "ano_fundacao": null,
@@ -14612,6 +14712,7 @@
       "wikidata": "Q2066171",
       "artigo": "Padre Marcos",
       "gentilicos": [
+        "padre-marcoense",
         "padre-marquense"
       ],
       "fundacao": null,
@@ -14756,6 +14857,7 @@
       "wikidata": "Q1937308",
       "artigo": "Passagem Franca do Piauí",
       "gentilicos": [
+        "passagem-franquense",
         "passagemfranquense"
       ],
       "fundacao": "1992-04-29",
@@ -14792,6 +14894,7 @@
       "wikidata": "Q1933647",
       "artigo": "Pau d'Arco do Piauí",
       "gentilicos": [
+        "pau-d’arco-piense",
         "paudarquiense"
       ],
       "fundacao": "1997-10-29",
@@ -14864,7 +14967,8 @@
       "wikidata": "Q1938919",
       "artigo": "Pedro Laurentino",
       "gentilicos": [
-        "pedro laurentinense"
+        "pedro laurentinense",
+        "pedro-laurentinense"
       ],
       "fundacao": null,
       "ano_fundacao": 1996,
@@ -14882,6 +14986,7 @@
       "wikidata": "Q2103222",
       "artigo": "Nova Santa Rita (Piauí)",
       "gentilicos": [
+        "nova-santa-ritense",
         "santaritense"
       ],
       "fundacao": null,
@@ -15008,7 +15113,8 @@
       "wikidata": "Q1935805",
       "artigo": "Porto Alegre do Piauí",
       "gentilicos": [
-        "porto alegrense"
+        "porto alegrense",
+        "porto-alegrense"
       ],
       "fundacao": null,
       "ano_fundacao": 1955,
@@ -15044,6 +15150,7 @@
       "wikidata": "Q1938832",
       "artigo": "Queimada Nova",
       "gentilicos": [
+        "queimada-novense",
         "queimadanovense"
       ],
       "fundacao": null,
@@ -15098,7 +15205,8 @@
       "wikidata": "Q1936273",
       "artigo": "Riacho Frio",
       "gentilicos": [
-        "riacho friense"
+        "riacho friense",
+        "riacho-friense"
       ],
       "fundacao": "1994-01-26",
       "ano_fundacao": 1994,
@@ -15188,6 +15296,7 @@
       "wikidata": "Q2077726",
       "artigo": "Santa Cruz dos Milagres",
       "gentilicos": [
+        "santa-cruzense",
         "santacruzense"
       ],
       "fundacao": null,
@@ -15368,6 +15477,7 @@
       "wikidata": "Q979443",
       "artigo": "São Francisco de Assis do Piauí",
       "gentilicos": [
+        "são-franciscoense",
         "sãofranciscoense"
       ],
       "fundacao": null,
@@ -15458,7 +15568,8 @@
       "wikidata": "Q2064127",
       "artigo": "São João da Fronteira",
       "gentilicos": [
-        "são jão fronteirense"
+        "são jão fronteirense",
+        "são-joão-fronteirense"
       ],
       "fundacao": null,
       "ano_fundacao": 1994,
@@ -15746,7 +15857,8 @@
       "wikidata": "Q1977122",
       "artigo": "Sebastião Barros",
       "gentilicos": [
-        "sebastião barrense"
+        "sebastião barrense",
+        "sebastião-barrense"
       ],
       "fundacao": "1994-01-26",
       "ano_fundacao": 1994,
@@ -15980,7 +16092,8 @@
       "wikidata": "Q2078860",
       "artigo": "Várzea Branca",
       "gentilicos": [
-        "varzea-branquense"
+        "varzea-branquense",
+        "várzea-branquense"
       ],
       "fundacao": "1992-04-29",
       "ano_fundacao": 1992,
@@ -16016,6 +16129,7 @@
       "wikidata": "Q2064975",
       "artigo": "Vera Mendes",
       "gentilicos": [
+        "vera-mendense",
         "veramendense"
       ],
       "fundacao": null,
@@ -16034,6 +16148,7 @@
       "wikidata": "Q1979610",
       "artigo": "Vila Nova do Piauí",
       "gentilicos": [
+        "vila-novense",
         "vilanovense"
       ],
       "fundacao": "1995-12-14",
@@ -16052,7 +16167,8 @@
       "wikidata": "Q1935648",
       "artigo": "Wall Ferraz",
       "gentilicos": [
-        "wal farrazense"
+        "wal farrazense",
+        "wall-ferrazense"
       ],
       "fundacao": "1995-12-14",
       "ano_fundacao": 1995,
@@ -16232,8 +16348,8 @@
       "wikidata": "Q2021007",
       "artigo": "Antonina do Norte",
       "gentilicos": [
-        "antonino",
-        "antoninense"
+        "antoninense",
+        "antonino"
       ],
       "fundacao": null,
       "ano_fundacao": 1958,
@@ -17259,7 +17375,8 @@
       "wikidata": "Q2028404",
       "artigo": "Guaiúba (Ceará)",
       "gentilicos": [
-        "groairense"
+        "groairense",
+        "guaiubano"
       ],
       "fundacao": "1987-03-17",
       "ano_fundacao": 1987,
@@ -17457,7 +17574,8 @@
       "wikidata": "Q284334",
       "artigo": "Independência (Ceará)",
       "gentilicos": [
-        "independenciano"
+        "independenciano",
+        "independenciense"
       ],
       "fundacao": "1857-07-24",
       "ano_fundacao": 1857,
@@ -17871,8 +17989,8 @@
       "wikidata": "Q664219",
       "artigo": "Lavras da Mangabeira",
       "gentilicos": [
-        "lavrense",
-        "lavraense"
+        "lavraense",
+        "lavrense"
       ],
       "fundacao": "1816-08-20",
       "ano_fundacao": 1816,
@@ -17980,8 +18098,8 @@
       "wikidata": "Q2028218",
       "artigo": "Martinópole",
       "gentilicos": [
-        "martinolopolitano",
-        "martinolopense"
+        "martinolopense",
+        "martinolopolitano"
       ],
       "fundacao": "1957-03-26",
       "ano_fundacao": 1957,
@@ -18107,6 +18225,7 @@
       "wikidata": "Q2027847",
       "artigo": "Missão Velha",
       "gentilicos": [
+        "missão-velhense",
         "missãovelhense"
       ],
       "fundacao": "1748-01-28",
@@ -18359,7 +18478,8 @@
       "wikidata": "Q2026817",
       "artigo": "Pacatuba (Ceará)",
       "gentilicos": [
-        "pacatubano"
+        "pacatubano",
+        "pacatubense"
       ],
       "fundacao": "1869-10-08",
       "ano_fundacao": 1869,
@@ -18809,6 +18929,7 @@
       "wikidata": "Q2266648",
       "artigo": "Redenção (Ceará)",
       "gentilicos": [
+        "redencense",
         "redencionista"
       ],
       "fundacao": "1868-12-28",
@@ -19043,6 +19164,7 @@
       "wikidata": "Q1983626",
       "artigo": "Senador Sá",
       "gentilicos": [
+        "senador-saense",
         "senadorsaense"
       ],
       "fundacao": null,
@@ -19349,7 +19471,8 @@
       "wikidata": "Q2068823",
       "artigo": "Várzea Alegre",
       "gentilicos": [
-        "varzea-alegrense"
+        "varzea-alegrense",
+        "várzea-alegrense"
       ],
       "fundacao": "1870-10-10",
       "ano_fundacao": 1870,
@@ -19709,7 +19832,8 @@
       "wikidata": "Q2011643",
       "artigo": "Bom Jesus (Rio Grande do Norte)",
       "gentilicos": [
-        "bom-jesuense"
+        "bom-jesuense",
+        "bonjesuense"
       ],
       "fundacao": "1962-05-11",
       "ano_fundacao": 1962,
@@ -19727,7 +19851,8 @@
       "wikidata": "Q2088956",
       "artigo": "Brejinho (Rio Grande do Norte)",
       "gentilicos": [
-        "brejinense"
+        "brejinense",
+        "brejinhense"
       ],
       "fundacao": null,
       "ano_fundacao": null,
@@ -19745,7 +19870,8 @@
       "wikidata": "Q1787018",
       "artigo": "Caiçara do Norte",
       "gentilicos": [
-        "caiçarense do norte"
+        "caiçarense do norte",
+        "caiçarense-do-norte"
       ],
       "fundacao": null,
       "ano_fundacao": 1734,
@@ -20375,6 +20501,7 @@
       "wikidata": "Q2008149",
       "artigo": "Jaçanã (Rio Grande do Norte)",
       "gentilicos": [
+        "jaçanaense",
         "jaçanãense"
       ],
       "fundacao": null,
@@ -21401,7 +21528,8 @@
       "wikidata": "Q2298053",
       "artigo": "Serra Caiada",
       "gentilicos": [
-        "serra caiadense"
+        "serra caiadense",
+        "serra-caiadense"
       ],
       "fundacao": null,
       "ano_fundacao": 1754,
@@ -22049,7 +22177,8 @@
       "wikidata": "Q1802272",
       "artigo": "Serrinha dos Pintos",
       "gentilicos": [
-        "serriense dos pintos"
+        "serriense dos pintos",
+        "serriense-dos-pintos"
       ],
       "fundacao": null,
       "ano_fundacao": 1942,
@@ -22139,6 +22268,7 @@
       "wikidata": "Q2011631",
       "artigo": "Tangará (Rio Grande do Norte)",
       "gentilicos": [
+        "tangaraense",
         "tangarense"
       ],
       "fundacao": null,
@@ -22247,7 +22377,8 @@
       "wikidata": "Q1802221",
       "artigo": "Triunfo Potiguar",
       "gentilicos": [
-        "triunfense potiguar"
+        "triunfense potiguar",
+        "triunfense-potiguar"
       ],
       "fundacao": null,
       "ano_fundacao": 1903,
@@ -22391,7 +22522,8 @@
       "wikidata": "Q1847056",
       "artigo": "Água Branca (Paraíba)",
       "gentilicos": [
-        "agua-branquense"
+        "agua-branquense",
+        "água-branquense"
       ],
       "fundacao": "1959-09-24",
       "ano_fundacao": 1959,
@@ -22409,7 +22541,8 @@
       "wikidata": "Q1998462",
       "artigo": "Aguiar (Paraíba)",
       "gentilicos": [
-        "aguiaense"
+        "aguiaense",
+        "aguiarense"
       ],
       "fundacao": null,
       "ano_fundacao": 1961,
@@ -22787,6 +22920,7 @@
       "wikidata": "Q1808715",
       "artigo": "Barra de Santana",
       "gentilicos": [
+        "barra-santense",
         "santa rosense"
       ],
       "fundacao": "1994-04-29",
@@ -22805,7 +22939,8 @@
       "wikidata": "Q1800788",
       "artigo": "Barra de Santa Rosa",
       "gentilicos": [
-        "santa rosense"
+        "santa rosense",
+        "santa-rosense"
       ],
       "fundacao": "1959-05-08",
       "ano_fundacao": 1959,
@@ -22841,7 +22976,8 @@
       "wikidata": "Q2065978",
       "artigo": "Bayeux (Paraíba)",
       "gentilicos": [
-        "baienense"
+        "baienense",
+        "bayeuxense"
       ],
       "fundacao": "1959-12-15",
       "ano_fundacao": 1959,
@@ -22877,7 +23013,8 @@
       "wikidata": "Q285051",
       "artigo": "Belém do Brejo do Cruz",
       "gentilicos": [
-        "belenense do brejo do cruz"
+        "belenense do brejo do cruz",
+        "belenense-do-brejo-do-cruz"
       ],
       "fundacao": "1961-12-22",
       "ano_fundacao": 1961,
@@ -22931,6 +23068,7 @@
       "wikidata": "Q2065971",
       "artigo": "Boa Vista (Paraíba)",
       "gentilicos": [
+        "boa-vistense",
         "boavistense"
       ],
       "fundacao": null,
@@ -22949,7 +23087,8 @@
       "wikidata": "Q2066065",
       "artigo": "Bom Jesus (Paraíba)",
       "gentilicos": [
-        "bom-jesuense"
+        "bom-jesuense",
+        "bonjesuense"
       ],
       "fundacao": "1963-11-05",
       "ano_fundacao": 1963,
@@ -23021,7 +23160,8 @@
       "wikidata": "Q2010961",
       "artigo": "Igaracy",
       "gentilicos": [
-        "ibiarense"
+        "ibiarense",
+        "igaraciense"
       ],
       "fundacao": "1962-10-26",
       "ano_fundacao": 1962,
@@ -23039,7 +23179,8 @@
       "wikidata": "Q338286",
       "artigo": "Borborema (Paraíba)",
       "gentilicos": [
-        "boqueirãoense"
+        "boqueirãoense",
+        "borboremense"
       ],
       "fundacao": "1959-05-18",
       "ano_fundacao": 1959,
@@ -23093,6 +23234,7 @@
       "wikidata": "Q1816118",
       "artigo": "Caaporã",
       "gentilicos": [
+        "caaporaense",
         "caaporãense"
       ],
       "fundacao": "1963-12-27",
@@ -23345,6 +23487,7 @@
       "wikidata": "Q284134",
       "artigo": "Caraúbas (Paraíba)",
       "gentilicos": [
+        "caraubense",
         "caraúbense"
       ],
       "fundacao": "1994-05-05",
@@ -23561,7 +23704,8 @@
       "wikidata": "Q512810",
       "artigo": "Cruz do Espírito Santo",
       "gentilicos": [
-        "santo espírito-santense"
+        "santo espírito-santense",
+        "espírito-santense"
       ],
       "fundacao": "1896-03-07",
       "ano_fundacao": 1896,
@@ -23615,7 +23759,8 @@
       "wikidata": "Q2011350",
       "artigo": "Cuitegi",
       "gentilicos": [
-        "cuiteense"
+        "cuiteense",
+        "cuitegiense"
       ],
       "fundacao": "1961-12-26",
       "ano_fundacao": 1961,
@@ -23651,7 +23796,8 @@
       "wikidata": "Q1808490",
       "artigo": "Curral de Cima",
       "gentilicos": [
-        "curralense de cima"
+        "curralense de cima",
+        "curralense-de-cima"
       ],
       "fundacao": "1994-05-05",
       "ano_fundacao": 1994,
@@ -23723,7 +23869,8 @@
       "wikidata": "Q2010563",
       "artigo": "Vista Serrana",
       "gentilicos": [
-        "vieiropolense"
+        "vieiropolense",
+        "vista-serranense"
       ],
       "fundacao": "1963-06-17",
       "ano_fundacao": 1963,
@@ -23741,7 +23888,8 @@
       "wikidata": "Q644558",
       "artigo": "Diamante (Paraíba)",
       "gentilicos": [
-        "desterrense"
+        "desterrense",
+        "diamantense"
       ],
       "fundacao": null,
       "ano_fundacao": 1961,
@@ -23867,6 +24015,7 @@
       "wikidata": "Q674753",
       "artigo": "Gado Bravo",
       "gentilicos": [
+        "gado-bravense",
         "gadobravense"
       ],
       "fundacao": "1994-04-29",
@@ -24335,7 +24484,8 @@
       "wikidata": "Q2010590",
       "artigo": "Mãe d'Água (Paraíba)",
       "gentilicos": [
-        "mãe-daguense"
+        "mãe-daguense",
+        "mãe-d’aguense"
       ],
       "fundacao": null,
       "ano_fundacao": 1961,
@@ -24731,7 +24881,8 @@
       "wikidata": "Q2009341",
       "artigo": "Olho d'Água",
       "gentilicos": [
-        "olho-daguense"
+        "olho-daguense",
+        "olho-d’aguense"
       ],
       "fundacao": "1961-12-22",
       "ano_fundacao": 1961,
@@ -24839,6 +24990,7 @@
       "wikidata": "Q2081885",
       "artigo": "Paulista (Paraíba)",
       "gentilicos": [
+        "paulistano",
         "paulistense"
       ],
       "fundacao": "1961-12-22",
@@ -24929,6 +25081,7 @@
       "wikidata": "Q2008685",
       "artigo": "Picuí",
       "gentilicos": [
+        "picuiense",
         "picuíense"
       ],
       "fundacao": "1904-03-09",
@@ -24965,7 +25118,8 @@
       "wikidata": "Q2067408",
       "artigo": "Pilões (Paraíba)",
       "gentilicos": [
-        "piloense"
+        "piloense",
+        "pilonense"
       ],
       "fundacao": "1953-08-20",
       "ano_fundacao": 1953,
@@ -25055,6 +25209,7 @@
       "wikidata": "Q734849",
       "artigo": "Poço Dantas",
       "gentilicos": [
+        "poço-dantense",
         "poçodantense"
       ],
       "fundacao": "1994-04-29",
@@ -25073,7 +25228,8 @@
       "wikidata": "Q1829476",
       "artigo": "Poço de José de Moura",
       "gentilicos": [
-        "pocense"
+        "pocense",
+        "poço-mourense"
       ],
       "fundacao": "1994-04-29",
       "ano_fundacao": 1994,
@@ -25217,7 +25373,8 @@
       "wikidata": "Q2064424",
       "artigo": "Pedro Régis",
       "gentilicos": [
-        "pedras-foguense"
+        "pedras-foguense",
+        "pedro-regense"
       ],
       "fundacao": "1994-04-29",
       "ano_fundacao": 1994,
@@ -25289,6 +25446,7 @@
       "wikidata": "Q2009287",
       "artigo": "Riacho de Santo Antônio",
       "gentilicos": [
+        "riacho-antoniense",
         "riachoantoniense"
       ],
       "fundacao": "1995-04-29",
@@ -25343,6 +25501,7 @@
       "wikidata": "Q2065031",
       "artigo": "Salgadinho (Paraíba)",
       "gentilicos": [
+        "salgadinense",
         "salgadinhense"
       ],
       "fundacao": "1961-12-22",
@@ -25433,6 +25592,7 @@
       "wikidata": "Q649347",
       "artigo": "Santa Inês (Paraíba)",
       "gentilicos": [
+        "santa-ineense",
         "santineense"
       ],
       "fundacao": "1994-04-29",
@@ -25505,6 +25665,7 @@
       "wikidata": "Q2098422",
       "artigo": "Joca Claudino",
       "gentilicos": [
+        "joca-claudinense",
         "pessoense"
       ],
       "fundacao": "1994-07-25",
@@ -25595,7 +25756,8 @@
       "wikidata": "Q2009398",
       "artigo": "São Bentinho",
       "gentilicos": [
-        "santoandreense"
+        "santoandreense",
+        "são-bentinhense"
       ],
       "fundacao": "1994-04-29",
       "ano_fundacao": 1994,
@@ -25613,6 +25775,7 @@
       "wikidata": "Q377255",
       "artigo": "São Domingos do Cariri",
       "gentilicos": [
+        "são-dominguense",
         "sãodominguense"
       ],
       "fundacao": null,
@@ -25631,6 +25794,7 @@
       "wikidata": "Q224967",
       "artigo": "São Domingos (Paraíba)",
       "gentilicos": [
+        "são-dominguense",
         "sãobentinhense"
       ],
       "fundacao": "1994-04-29",
@@ -25649,7 +25813,8 @@
       "wikidata": "Q375711",
       "artigo": "São Francisco (Paraíba)",
       "gentilicos": [
-        "francisquense"
+        "francisquense",
+        "são-francisquense"
       ],
       "fundacao": "1994-04-29",
       "ano_fundacao": 1994,
@@ -26081,6 +26246,7 @@
       "wikidata": "Q1973538",
       "artigo": "Sertãozinho (Paraíba)",
       "gentilicos": [
+        "sertanezino",
         "sertãozienhense"
       ],
       "fundacao": "1994-04-29",
@@ -26351,6 +26517,7 @@
       "wikidata": "Q2065255",
       "artigo": "Várzea (Paraíba)",
       "gentilicos": [
+        "varzeano",
         "varzense"
       ],
       "fundacao": "1961-12-22",
@@ -26783,7 +26950,8 @@
       "wikidata": "Q524487",
       "artigo": "Bodocó",
       "gentilicos": [
-        "bodocense"
+        "bodocense",
+        "bodocoense"
       ],
       "fundacao": null,
       "ano_fundacao": 1924,
@@ -26981,6 +27149,7 @@
       "wikidata": "Q2099535",
       "artigo": "Cachoeirinha (Pernambuco)",
       "gentilicos": [
+        "cachoeirense",
         "cachoeirinhense"
       ],
       "fundacao": null,
@@ -27792,8 +27961,8 @@
       "wikidata": "Q1796462",
       "artigo": "Ipojuca",
       "gentilicos": [
-        "ipojuquense",
-        "ipojucano"
+        "ipojucano",
+        "ipojuquense"
       ],
       "fundacao": "1846-03-30",
       "ano_fundacao": 1846,
@@ -28117,7 +28286,8 @@
       "wikidata": "Q2010890",
       "artigo": "Lagoa do Carro",
       "gentilicos": [
-        "lagoense do carro"
+        "lagoense do carro",
+        "lagoense-do-carro"
       ],
       "fundacao": "1991-10-01",
       "ano_fundacao": 1991,
@@ -28909,6 +29079,7 @@
       "wikidata": "Q2430789",
       "artigo": "Santa Cruz (Pernambuco)",
       "gentilicos": [
+        "santa-cruzense",
         "santacruzense"
       ],
       "fundacao": null,
@@ -28927,6 +29098,7 @@
       "wikidata": "Q2010927",
       "artigo": "Santa Cruz da Baixa Verde",
       "gentilicos": [
+        "santa-cruzense",
         "santacruzense"
       ],
       "fundacao": "1991-10-01",
@@ -28981,7 +29153,8 @@
       "wikidata": "Q2010898",
       "artigo": "Santa Maria da Boa Vista",
       "gentilicos": [
-        "boavistano"
+        "boavistano",
+        "boa-vistano"
       ],
       "fundacao": "1872-06-07",
       "ano_fundacao": 1872,
@@ -29071,7 +29244,8 @@
       "wikidata": "Q777635",
       "artigo": "São Caetano (Pernambuco)",
       "gentilicos": [
-        "são-bentense"
+        "são-bentense",
+        "são-caitanense"
       ],
       "fundacao": "1844-05-02",
       "ano_fundacao": 1844,
@@ -29630,7 +29804,8 @@
       "wikidata": "Q2013655",
       "artigo": "Vertente do Lério",
       "gentilicos": [
-        "vertentense do lério"
+        "vertentense do lério",
+        "vertentense-do-lério"
       ],
       "fundacao": null,
       "ano_fundacao": 1991,
@@ -29954,6 +30129,7 @@
       "wikidata": "Q2028637",
       "artigo": "Campestre (Alagoas)",
       "gentilicos": [
+        "campestrense",
         "camprestrense"
       ],
       "fundacao": null,
@@ -29990,6 +30166,7 @@
       "wikidata": "Q1814259",
       "artigo": "Campo Grande (Alagoas)",
       "gentilicos": [
+        "augusto-severense",
         "campo-grandense"
       ],
       "fundacao": "1960-05-31",
@@ -30458,6 +30635,7 @@
       "wikidata": "Q2027123",
       "artigo": "Joaquim Gomes",
       "gentilicos": [
+        "joaquim-gomense",
         "joaquimgomense"
       ],
       "fundacao": "1962-08-25",
@@ -30656,7 +30834,8 @@
       "wikidata": "Q2028214",
       "artigo": "Mar Vermelho (Alagoas)",
       "gentilicos": [
-        "isidorense"
+        "isidorense",
+        "mar-vermelhense"
       ],
       "fundacao": null,
       "ano_fundacao": 1962,
@@ -30800,7 +30979,8 @@
       "wikidata": "Q1815966",
       "artigo": "Olho d'Água das Flores",
       "gentilicos": [
-        "olho-daguense"
+        "olho-daguense",
+        "olho-d’aguense"
       ],
       "fundacao": "1953-12-02",
       "ano_fundacao": 1953,
@@ -31575,7 +31755,7 @@
       "wikidata": "Q2013098",
       "artigo": "Aquidabã",
       "gentilicos": [
-        "aquidabãense"
+        "aquidabaense"
       ],
       "fundacao": "1882-04-04",
       "ano_fundacao": 1882,
@@ -31791,7 +31971,7 @@
       "wikidata": "Q1801997",
       "artigo": "Carmópolis",
       "gentilicos": [
-        "carmopolitano"
+        "carmopolense"
       ],
       "fundacao": "1922-10-16",
       "ano_fundacao": 1922,
@@ -31809,8 +31989,7 @@
       "wikidata": "Q2013083",
       "artigo": "Cedro de São João",
       "gentilicos": [
-        "cedrense",
-        "cedreiro"
+        "cedrense"
       ],
       "fundacao": null,
       "ano_fundacao": 1928,
@@ -31828,7 +32007,7 @@
       "wikidata": "Q1802492",
       "artigo": "Cristinápolis",
       "gentilicos": [
-        "cristinapolitano"
+        "cristinapolense"
       ],
       "fundacao": "1882-04-24",
       "ano_fundacao": 1882,
@@ -31918,7 +32097,7 @@
       "wikidata": "Q588822",
       "artigo": "Frei Paulo",
       "gentilicos": [
-        "frei paulistano"
+        "frei-paulense"
       ],
       "fundacao": null,
       "ano_fundacao": 1890,
@@ -31954,7 +32133,7 @@
       "wikidata": "Q1802002",
       "artigo": "General Maynard",
       "gentilicos": [
-        "mainardense"
+        "maynardense"
       ],
       "fundacao": null,
       "ano_fundacao": 1963,
@@ -31990,7 +32169,7 @@
       "wikidata": "Q1801964",
       "artigo": "Ilha das Flores (Sergipe)",
       "gentilicos": [
-        "ilhaflorense"
+        "ilha-florense"
       ],
       "fundacao": "1959-01-30",
       "ano_fundacao": 1959,
@@ -32116,7 +32295,7 @@
       "wikidata": "Q1112881",
       "artigo": "Japoatã",
       "gentilicos": [
-        "japoatãnense"
+        "japoatanense"
       ],
       "fundacao": null,
       "ano_fundacao": 1926,
@@ -32242,8 +32421,7 @@
       "wikidata": "Q1857645",
       "artigo": "Moita Bonita",
       "gentilicos": [
-        "moita-bonitense",
-        "moitense"
+        "moita-bonitense"
       ],
       "fundacao": null,
       "ano_fundacao": 1963,
@@ -32278,7 +32456,9 @@
       "regiao": "Nordeste",
       "wikidata": "Q2079696",
       "artigo": "Muribeca",
-      "gentilicos": [],
+      "gentilicos": [
+        "muribequense"
+      ],
       "fundacao": null,
       "ano_fundacao": null,
       "aniversario_dia": null,
@@ -32295,7 +32475,7 @@
       "wikidata": "Q2011928",
       "artigo": "Neópolis",
       "gentilicos": [
-        "neopolitano"
+        "neopolense"
       ],
       "fundacao": "1679-10-18",
       "ano_fundacao": 1679,
@@ -32421,7 +32601,7 @@
       "wikidata": "Q2078330",
       "artigo": "Pedra Mole (Sergipe)",
       "gentilicos": [
-        "pedramolense"
+        "pedra-molense"
       ],
       "fundacao": "1963-11-21",
       "ano_fundacao": 1963,
@@ -32492,7 +32672,9 @@
       "regiao": "Nordeste",
       "wikidata": "Q430927",
       "artigo": "Poço Redondo",
-      "gentilicos": [],
+      "gentilicos": [
+        "poço-redondense"
+      ],
       "fundacao": null,
       "ano_fundacao": 1953,
       "aniversario_dia": 23,
@@ -32527,8 +32709,7 @@
       "wikidata": "Q2014466",
       "artigo": "Porto da Folha",
       "gentilicos": [
-        "porto-folhense",
-        "buraqueiro"
+        "porto-folhense"
       ],
       "fundacao": null,
       "ano_fundacao": 1835,
@@ -32600,7 +32781,6 @@
       "wikidata": "Q2079747",
       "artigo": "Ribeirópolis",
       "gentilicos": [
-        "ribeiropolitano",
         "ribeiropolense"
       ],
       "fundacao": "1933-12-18",
@@ -32745,7 +32925,7 @@
       "wikidata": "Q1999718",
       "artigo": "São Domingos (Sergipe)",
       "gentilicos": [
-        "sãodominguense"
+        "são-dominguense"
       ],
       "fundacao": null,
       "ano_fundacao": 1963,
@@ -33517,6 +33697,7 @@
       "wikidata": "Q1795377",
       "artigo": "Barra da Estiva",
       "gentilicos": [
+        "barra-estivense",
         "barrestivense"
       ],
       "fundacao": "1927-07-15",
@@ -33607,6 +33788,7 @@
       "wikidata": "Q2028167",
       "artigo": "Barro Alto (Bahia)",
       "gentilicos": [
+        "barro-altense",
         "barro-altino"
       ],
       "fundacao": "1985-05-09",
@@ -33841,6 +34023,7 @@
       "wikidata": "Q1762094",
       "artigo": "Botuporã",
       "gentilicos": [
+        "botuporaense",
         "botuporãense"
       ],
       "fundacao": null,
@@ -34255,7 +34438,8 @@
       "wikidata": "Q674476",
       "artigo": "Canarana (Bahia)",
       "gentilicos": [
-        "canaraense"
+        "canaraense",
+        "canaranense"
       ],
       "fundacao": null,
       "ano_fundacao": null,
@@ -35048,6 +35232,7 @@
       "wikidata": "Q1761912",
       "artigo": "Dias d'Ávila",
       "gentilicos": [
+        "dias-d’avilense",
         "diasdavilense"
       ],
       "fundacao": "1985-02-25",
@@ -35264,7 +35449,8 @@
       "wikidata": "Q2019006",
       "artigo": "Filadélfia (Bahia)",
       "gentilicos": [
-        "filadelfense"
+        "filadelfense",
+        "filadelfiense"
       ],
       "fundacao": "1985-05-09",
       "ano_fundacao": 1985,
@@ -35786,6 +35972,7 @@
       "wikidata": "Q1795332",
       "artigo": "Igaporã",
       "gentilicos": [
+        "igaporaense",
         "igaporãense"
       ],
       "fundacao": "1884-05-01",
@@ -35840,7 +36027,8 @@
       "wikidata": "Q373705",
       "artigo": "Ilhéus",
       "gentilicos": [
-        "ilheense"
+        "ilheense",
+        "ilheuense"
       ],
       "fundacao": null,
       "ano_fundacao": 1534,
@@ -36992,7 +37180,8 @@
       "wikidata": "Q1794888",
       "artigo": "Lajedo do Tabocal",
       "gentilicos": [
-        "lagedense"
+        "lagedense",
+        "lajedense"
       ],
       "fundacao": "1989-06-13",
       "ano_fundacao": 1989,
@@ -37118,7 +37307,8 @@
       "wikidata": "Q1808537",
       "artigo": "Luís Eduardo Magalhães (Bahia)",
       "gentilicos": [
-        "luiseduardense"
+        "luiseduardense",
+        "luís-eduardense"
       ],
       "fundacao": "1982-04-02",
       "ano_fundacao": 1982,
@@ -38000,6 +38190,7 @@
       "wikidata": "Q1648508",
       "artigo": "Olindina",
       "gentilicos": [
+        "olindense",
         "olindinense"
       ],
       "fundacao": null,
@@ -38252,6 +38443,7 @@
       "wikidata": "Q1794925",
       "artigo": "Piatã",
       "gentilicos": [
+        "piataense",
         "piatãense"
       ],
       "fundacao": "1842-05-25",
@@ -38504,6 +38696,7 @@
       "wikidata": "Q1793451",
       "artigo": "Potiraguá",
       "gentilicos": [
+        "potiraguense",
         "potiragüense"
       ],
       "fundacao": "1958-08-03",
@@ -38558,7 +38751,8 @@
       "wikidata": "Q1772530",
       "artigo": "Presidente Jânio Quadros",
       "gentilicos": [
-        "janio-quadrense"
+        "janio-quadrense",
+        "jânio-quadrense"
       ],
       "fundacao": null,
       "ano_fundacao": 1961,
@@ -38738,7 +38932,8 @@
       "wikidata": "Q2013792",
       "artigo": "Riacho de Santana (Bahia)",
       "gentilicos": [
-        "riachense"
+        "riachense",
+        "riacho-santanense"
       ],
       "fundacao": "1878-08-13",
       "ano_fundacao": 1878,
@@ -38936,6 +39131,7 @@
       "wikidata": "Q36947",
       "artigo": "Salvador",
       "gentilicos": [
+        "salvadorense",
         "soteropolitana",
         "soteropolitano"
       ],
@@ -38955,7 +39151,8 @@
       "wikidata": "Q2027840",
       "artigo": "Santa Bárbara (Bahia)",
       "gentilicos": [
-        "barbarense"
+        "barbarense",
+        "santa-barbarense"
       ],
       "fundacao": "1961-12-14",
       "ano_fundacao": 1961,
@@ -39027,6 +39224,7 @@
       "wikidata": "Q512109",
       "artigo": "Santa Inês (Bahia)",
       "gentilicos": [
+        "santa-ineense",
         "santinense"
       ],
       "fundacao": "1924-10-26",
@@ -39063,6 +39261,7 @@
       "wikidata": "Q1808500",
       "artigo": "Santa Luzia (Bahia)",
       "gentilicos": [
+        "santa-luziense",
         "santinense"
       ],
       "fundacao": "1985-05-10",
@@ -39081,6 +39280,7 @@
       "wikidata": "Q1761852",
       "artigo": "Santa Maria da Vitória",
       "gentilicos": [
+        "santa-mariense",
         "santinense"
       ],
       "fundacao": "1909-06-26",
@@ -39135,6 +39335,7 @@
       "wikidata": "Q1795224",
       "artigo": "Santa Rita de Cássia (Bahia)",
       "gentilicos": [
+        "santa-ritense",
         "santinense"
       ],
       "fundacao": "1840-03-26",
@@ -39297,7 +39498,8 @@
       "wikidata": "Q1794400",
       "artigo": "São Felipe (Bahia)",
       "gentilicos": [
-        "são-dominguense"
+        "são-dominguense",
+        "são-felipense"
       ],
       "fundacao": "1880-05-29",
       "ano_fundacao": 1880,
@@ -39333,6 +39535,7 @@
       "wikidata": "Q2019037",
       "artigo": "São Gabriel (Bahia)",
       "gentilicos": [
+        "gabrielense",
         "são-gabrielense"
       ],
       "fundacao": "1985-02-25",
@@ -39585,7 +39788,8 @@
       "wikidata": "Q1793620",
       "artigo": "Sento Sé",
       "gentilicos": [
-        "bonfinense"
+        "bonfinense",
+        "sento-seense"
       ],
       "fundacao": null,
       "ano_fundacao": 1832,
@@ -39837,6 +40041,7 @@
       "wikidata": "Q22062864",
       "artigo": "Taperoá (Bahia)",
       "gentilicos": [
+        "taperoaense",
         "taperoense"
       ],
       "fundacao": null,
@@ -40071,6 +40276,7 @@
       "wikidata": "Q1761773",
       "artigo": "Uibaí",
       "gentilicos": [
+        "uibaense",
         "uibaiense"
       ],
       "fundacao": "1961-09-22",
@@ -40377,6 +40583,7 @@
       "wikidata": "Q580244",
       "artigo": "Wenceslau Guimarães",
       "gentilicos": [
+        "wenceslau-guimaraense",
         "wenceslau-guimarãense"
       ],
       "fundacao": null,
@@ -40791,7 +40998,8 @@
       "wikidata": "Q118945",
       "artigo": "Alto Caparaó",
       "gentilicos": [
-        "alto caparoense"
+        "alto caparoense",
+        "alto-caparoense"
       ],
       "fundacao": "1995-12-21",
       "ano_fundacao": 1995,
@@ -40881,7 +41089,8 @@
       "wikidata": "Q1793156",
       "artigo": "Amparo do Serra",
       "gentilicos": [
-        "alvoradense"
+        "alvoradense",
+        "serrense"
       ],
       "fundacao": "1963-03-01",
       "ano_fundacao": 1963,
@@ -40935,7 +41144,8 @@
       "wikidata": "Q503236",
       "artigo": "Andrelândia",
       "gentilicos": [
-        "andradense"
+        "andradense",
+        "andrelandense"
       ],
       "fundacao": "1868-07-20",
       "ano_fundacao": 1868,
@@ -40953,7 +41163,8 @@
       "wikidata": "Q1756210",
       "artigo": "Angelândia",
       "gentilicos": [
-        "andradense"
+        "andradense",
+        "angelandense"
       ],
       "fundacao": "1995-12-21",
       "ano_fundacao": 1995,
@@ -41277,8 +41488,8 @@
       "wikidata": "Q1793027",
       "artigo": "Aricanduva",
       "gentilicos": [
-        "aricanduvense",
-        "aricanduvano"
+        "aricanduvano",
+        "aricanduvense"
       ],
       "fundacao": "1995-12-21",
       "ano_fundacao": 1995,
@@ -41368,7 +41579,8 @@
       "wikidata": "Q947342",
       "artigo": "Baependi",
       "gentilicos": [
-        "baependiano"
+        "baependiano",
+        "baependiense"
       ],
       "fundacao": null,
       "ano_fundacao": null,
@@ -41583,7 +41795,9 @@
       "regiao": "Sudeste",
       "wikidata": "Q42800",
       "artigo": "Belo Horizonte",
-      "gentilicos": [],
+      "gentilicos": [
+        "belo-horizontino"
+      ],
       "fundacao": null,
       "ano_fundacao": 1701,
       "aniversario_dia": null,
@@ -41672,7 +41886,8 @@
       "wikidata": "Q1779991",
       "artigo": "Berizal",
       "gentilicos": [
-        "berilense"
+        "berilense",
+        "berizalense"
       ],
       "fundacao": "1995-12-21",
       "ano_fundacao": 1995,
@@ -41762,6 +41977,7 @@
       "wikidata": "Q22062767",
       "artigo": "Boa Esperança (Minas Gerais)",
       "gentilicos": [
+        "boa-esperancense",
         "esperancense"
       ],
       "fundacao": "1866-11-03",
@@ -42068,6 +42284,7 @@
       "wikidata": "Q22062752",
       "artigo": "Brasília de Minas",
       "gentilicos": [
+        "brasil-minense",
         "brasilminense"
       ],
       "fundacao": null,
@@ -42086,7 +42303,8 @@
       "wikidata": "Q668048",
       "artigo": "Brás Pires",
       "gentilicos": [
-        "botumiriense"
+        "botumiriense",
+        "brás-pirense"
       ],
       "fundacao": "1953-12-22",
       "ano_fundacao": 1953,
@@ -42320,6 +42538,7 @@
       "wikidata": "Q22062738",
       "artigo": "Cachoeira Dourada (Minas Gerais)",
       "gentilicos": [
+        "cachoeira-douradense",
         "cachoeirense"
       ],
       "fundacao": null,
@@ -42572,6 +42791,7 @@
       "wikidata": "Q1792812",
       "artigo": "Campo Azul",
       "gentilicos": [
+        "campo-azulense",
         "campoazulense"
       ],
       "fundacao": "1995-12-20",
@@ -42680,6 +42900,7 @@
       "wikidata": "Q610966",
       "artigo": "Canaã (Minas Gerais)",
       "gentilicos": [
+        "canaaense",
         "canaãense"
       ],
       "fundacao": "1963-03-03",
@@ -42716,7 +42937,8 @@
       "wikidata": "Q1756972",
       "artigo": "Cana Verde",
       "gentilicos": [
-        "campos-geraiense"
+        "campos-geraiense",
+        "cana-verdense"
       ],
       "fundacao": "1962-12-30",
       "ano_fundacao": 1962,
@@ -42878,7 +43100,8 @@
       "wikidata": "Q1791913",
       "artigo": "Capitão Andrade",
       "gentilicos": [
-        "capitão andradense"
+        "capitão andradense",
+        "capitão-andradense"
       ],
       "fundacao": "1993-01-01",
       "ano_fundacao": 1993,
@@ -43365,7 +43588,8 @@
       "wikidata": "Q1756293",
       "artigo": "Conceição da Barra de Minas",
       "gentilicos": [
-        "aparecidense"
+        "aparecidense",
+        "conceicionense"
       ],
       "fundacao": "1962-12-30",
       "ano_fundacao": 1962,
@@ -43383,7 +43607,8 @@
       "wikidata": "Q1749746",
       "artigo": "Cataguases",
       "gentilicos": [
-        "cassiense"
+        "cassiense",
+        "cataguasense"
       ],
       "fundacao": "1877-09-07",
       "ano_fundacao": 1877,
@@ -43401,7 +43626,8 @@
       "wikidata": "Q771327",
       "artigo": "Catas Altas",
       "gentilicos": [
-        "cassiense"
+        "cassiense",
+        "catas-altense"
       ],
       "fundacao": "1703-12-08",
       "ano_fundacao": 1703,
@@ -43419,7 +43645,8 @@
       "wikidata": "Q567987",
       "artigo": "Catas Altas da Noruega",
       "gentilicos": [
-        "cassiense"
+        "cassiense",
+        "catas-altense"
       ],
       "fundacao": "1963-03-01",
       "ano_fundacao": 1963,
@@ -43437,7 +43664,8 @@
       "wikidata": "Q1756976",
       "artigo": "Catuji",
       "gentilicos": [
-        "cassiense"
+        "cassiense",
+        "catujiense"
       ],
       "fundacao": "1992-04-27",
       "ano_fundacao": 1992,
@@ -43455,7 +43683,8 @@
       "wikidata": "Q1756871",
       "artigo": "Catuti",
       "gentilicos": [
-        "cassiense"
+        "cassiense",
+        "catutiense"
       ],
       "fundacao": "1995-12-21",
       "ano_fundacao": 1995,
@@ -43473,7 +43702,8 @@
       "wikidata": "Q829417",
       "artigo": "Caxambu",
       "gentilicos": [
-        "cassiense"
+        "cassiense",
+        "caxambuense"
       ],
       "fundacao": "1901-09-16",
       "ano_fundacao": 1901,
@@ -43815,7 +44045,8 @@
       "wikidata": "Q745089",
       "artigo": "Conceição das Alagoas",
       "gentilicos": [
-        "aparecidense"
+        "aparecidense",
+        "garimpense"
       ],
       "fundacao": null,
       "ano_fundacao": 1811,
@@ -43923,7 +44154,8 @@
       "wikidata": "Q1792069",
       "artigo": "Cônego Marinho",
       "gentilicos": [
-        "cônego marinhense"
+        "cônego marinhense",
+        "cônego-marinhense"
       ],
       "fundacao": null,
       "ano_fundacao": 1995,
@@ -44337,7 +44569,8 @@
       "wikidata": "Q1756378",
       "artigo": "Córrego Fundo",
       "gentilicos": [
-        "corregofundense"
+        "corregofundense",
+        "córrego-fundense"
       ],
       "fundacao": "1995-10-23",
       "ano_fundacao": 1995,
@@ -44553,6 +44786,7 @@
       "wikidata": "Q1792791",
       "artigo": "Curral de Dentro",
       "gentilicos": [
+        "curral-dentrense",
         "curraldentense"
       ],
       "fundacao": "1995-12-22",
@@ -44859,6 +45093,7 @@
       "wikidata": "Q1791217",
       "artigo": "Divisa Alegre",
       "gentilicos": [
+        "divisa-alegrense",
         "divisalegrense"
       ],
       "fundacao": null,
@@ -44913,7 +45148,8 @@
       "wikidata": "Q985964",
       "artigo": "Dom Bosco (Minas Gerais)",
       "gentilicos": [
-        "dom bosquense"
+        "dom bosquense",
+        "dom-bosquense"
       ],
       "fundacao": "1995-12-21",
       "ano_fundacao": 1995,
@@ -45003,6 +45239,8 @@
       "wikidata": "Q1756805",
       "artigo": "Dona Euzébia",
       "gentilicos": [
+        "dona-euzebense",
+        "dona-euzebiense",
         "donaeuzebense",
         "donaeuzebiense"
       ],
@@ -45526,6 +45764,7 @@
       "wikidata": "Q1758460",
       "artigo": "Felisburgo",
       "gentilicos": [
+        "felisburguense",
         "feliz-santense"
       ],
       "fundacao": "1963-03-01",
@@ -45814,7 +46053,8 @@
       "wikidata": "Q1790769",
       "artigo": "Frei Lagonegro",
       "gentilicos": [
-        "frei lagonegrense"
+        "frei lagonegrense",
+        "frei-lagonegrense"
       ],
       "fundacao": "1962-12-30",
       "ano_fundacao": 1962,
@@ -45868,7 +46108,8 @@
       "wikidata": "Q1791158",
       "artigo": "Fruta de Leite",
       "gentilicos": [
-        "fruta de leitense"
+        "fruta de leitense",
+        "fruta-de-leitense"
       ],
       "fundacao": "1995-12-21",
       "ano_fundacao": 1995,
@@ -46048,7 +46289,8 @@
       "wikidata": "Q19948781",
       "artigo": "Gouveia (Minas Gerais)",
       "gentilicos": [
-        "gouveano"
+        "gouveano",
+        "gouveiano"
       ],
       "fundacao": "1953-12-12",
       "ano_fundacao": 1953,
@@ -46624,7 +46866,8 @@
       "wikidata": "Q1791254",
       "artigo": "Ilicínea",
       "gentilicos": [
-        "ilicineaense"
+        "ilicineaense",
+        "ilicinense"
       ],
       "fundacao": "1953-12-12",
       "ano_fundacao": 1953,
@@ -46696,7 +46939,8 @@
       "wikidata": "Q22062505",
       "artigo": "Indianópolis (Minas Gerais)",
       "gentilicos": [
-        "indianopolense"
+        "indianopolense",
+        "indianopolitano"
       ],
       "fundacao": "1938-12-17",
       "ano_fundacao": 1938,
@@ -46858,7 +47102,8 @@
       "wikidata": "Q921958",
       "artigo": "Ipuiúna",
       "gentilicos": [
-        "ipiaçuense"
+        "ipiaçuense",
+        "ipuiunense"
       ],
       "fundacao": null,
       "ano_fundacao": 1953,
@@ -47056,6 +47301,7 @@
       "wikidata": "Q510938",
       "artigo": "Itamarati de Minas",
       "gentilicos": [
+        "itamaratiense",
         "tamaratiense"
       ],
       "fundacao": "1962-12-30",
@@ -47596,6 +47842,7 @@
       "wikidata": "Q1755923",
       "artigo": "Japaraíba",
       "gentilicos": [
+        "japaraibano",
         "japaraíbano"
       ],
       "fundacao": "1962-12-30",
@@ -47848,7 +48095,9 @@
       "wikidata": "Q1754836",
       "artigo": "Jordânia (Minas Gerais)",
       "gentilicos": [
-        "jordainense"
+        "jordainense",
+        "jordanense",
+        "jordaniense"
       ],
       "fundacao": "1948-12-27",
       "ano_fundacao": 1948,
@@ -47884,7 +48133,8 @@
       "wikidata": "Q1791503",
       "artigo": "José Raydan",
       "gentilicos": [
-        "josé raydanense"
+        "josé raydanense",
+        "josé-raydanense"
       ],
       "fundacao": "1995-12-21",
       "ano_fundacao": 1995,
@@ -47920,7 +48170,8 @@
       "wikidata": "Q22062438",
       "artigo": "Nova União (Minas Gerais)",
       "gentilicos": [
-        "nova-serranense"
+        "nova-serranense",
+        "nova-uniense"
       ],
       "fundacao": "1962-12-30",
       "ano_fundacao": 1962,
@@ -47938,7 +48189,8 @@
       "wikidata": "Q1790670",
       "artigo": "Juatuba",
       "gentilicos": [
-        "josenopolense"
+        "josenopolense",
+        "juatubense"
       ],
       "fundacao": "1992-04-27",
       "ano_fundacao": 1992,
@@ -48046,7 +48298,8 @@
       "wikidata": "Q1790657",
       "artigo": "Lagamar",
       "gentilicos": [
-        "lagamaraense"
+        "lagamaraense",
+        "lagamarense"
       ],
       "fundacao": "1962-12-30",
       "ano_fundacao": 1962,
@@ -48136,7 +48389,8 @@
       "wikidata": "Q22062425",
       "artigo": "Lagoa Grande (Minas Gerais)",
       "gentilicos": [
-        "lagoa grandense"
+        "lagoa grandense",
+        "lagoa-grandense"
       ],
       "fundacao": "1992-04-27",
       "ano_fundacao": 1992,
@@ -48298,6 +48552,7 @@
       "wikidata": "Q1754665",
       "artigo": "Leme do Prado",
       "gentilicos": [
+        "leme-pradense",
         "lemepradense"
       ],
       "fundacao": "1995-12-22",
@@ -48352,6 +48607,7 @@
       "wikidata": "Q1754844",
       "artigo": "Lima Duarte (Minas Gerais)",
       "gentilicos": [
+        "lima-duartino",
         "limaduartino"
       ],
       "fundacao": "1884-10-30",
@@ -48640,7 +48896,8 @@
       "wikidata": "Q1754703",
       "artigo": "Maravilhas",
       "gentilicos": [
-        "mar-de-espanhense"
+        "mar-de-espanhense",
+        "maravilhense"
       ],
       "fundacao": "1954-12-12",
       "ano_fundacao": 1954,
@@ -48730,7 +48987,8 @@
       "wikidata": "Q936682",
       "artigo": "Mário Campos",
       "gentilicos": [
-        "mario-campense"
+        "mario-campense",
+        "mário-campense"
       ],
       "fundacao": "1995-12-21",
       "ano_fundacao": 1995,
@@ -48820,6 +49078,7 @@
       "wikidata": "Q1790097",
       "artigo": "Martins Soares",
       "gentilicos": [
+        "martins-soarense",
         "martinsoarense"
       ],
       "fundacao": "1996-10-22",
@@ -48838,6 +49097,7 @@
       "wikidata": "Q1755144",
       "artigo": "Mata Verde",
       "gentilicos": [
+        "mata-verdense",
         "mataverdense"
       ],
       "fundacao": "1992-04-27",
@@ -49108,7 +49368,8 @@
       "wikidata": "Q1790055",
       "artigo": "Minduri",
       "gentilicos": [
-        "mindurense"
+        "mindurense",
+        "minduriense"
       ],
       "fundacao": "1953-12-12",
       "ano_fundacao": 1953,
@@ -49360,7 +49621,8 @@
       "wikidata": "Q1754899",
       "artigo": "Monte Formoso",
       "gentilicos": [
-        "monte formosense"
+        "monte formosense",
+        "monte-formosense"
       ],
       "fundacao": "1995-12-21",
       "ano_fundacao": 1995,
@@ -49414,7 +49676,8 @@
       "wikidata": "Q1755752",
       "artigo": "Monte Sião (Minas Gerais)",
       "gentilicos": [
-        "monte-santense"
+        "monte-santense",
+        "monte-sionense"
       ],
       "fundacao": "1849-03-29",
       "ano_fundacao": 1849,
@@ -49432,7 +49695,8 @@
       "wikidata": "Q22062358",
       "artigo": "Montezuma (Minas Gerais)",
       "gentilicos": [
-        "montesumense"
+        "montesumense",
+        "montezumense"
       ],
       "fundacao": "1993-01-01",
       "ano_fundacao": 1993,
@@ -49810,6 +50074,7 @@
       "wikidata": "Q1790104",
       "artigo": "Nova Porteirinha",
       "gentilicos": [
+        "nova-porteirinhense",
         "novaporteirinhense"
       ],
       "fundacao": "1995-12-21",
@@ -50134,7 +50399,8 @@
       "wikidata": "Q596318",
       "artigo": "Padre Carvalho",
       "gentilicos": [
-        "padre carvaliense"
+        "padre carvaliense",
+        "padre-carvaliense"
       ],
       "fundacao": "1995-12-21",
       "ano_fundacao": 1995,
@@ -50206,7 +50472,8 @@
       "wikidata": "Q1790130",
       "artigo": "Pai Pedro",
       "gentilicos": [
-        "padre-paraisense"
+        "padre-paraisense",
+        "pai-pedrense"
       ],
       "fundacao": "1995-12-21",
       "ano_fundacao": 1995,
@@ -50314,7 +50581,8 @@
       "wikidata": "Q1749821",
       "artigo": "Pará de Minas",
       "gentilicos": [
-        "papagaiense"
+        "papagaiense",
+        "pará-minense"
       ],
       "fundacao": "1877-11-05",
       "ano_fundacao": 1877,
@@ -50638,6 +50906,7 @@
       "wikidata": "Q953379",
       "artigo": "Pedra Bonita (Minas Gerais)",
       "gentilicos": [
+        "pedra-bonitense",
         "pedrabonitense"
       ],
       "fundacao": null,
@@ -50674,7 +50943,8 @@
       "wikidata": "Q1754822",
       "artigo": "Pedra do Indaiá",
       "gentilicos": [
-        "andaiaense"
+        "andaiaense",
+        "indaiaense"
       ],
       "fundacao": "1962-12-30",
       "ano_fundacao": 1962,
@@ -51034,6 +51304,7 @@
       "wikidata": "Q1789616",
       "artigo": "Pingo-d'Água",
       "gentilicos": [
+        "pingo-d’aguense",
         "pingodaguense"
       ],
       "fundacao": null,
@@ -51358,7 +51629,8 @@
       "wikidata": "Q1789626",
       "artigo": "Ponto Chique",
       "gentilicos": [
-        "ponto chiquense"
+        "ponto chiquense",
+        "ponto-chiquense"
       ],
       "fundacao": "1995-12-21",
       "ano_fundacao": 1995,
@@ -51376,7 +51648,8 @@
       "wikidata": "Q1755571",
       "artigo": "Ponto dos Volantes",
       "gentilicos": [
-        "ponto volantense"
+        "ponto volantense",
+        "ponto-volantense"
       ],
       "fundacao": "1995-12-21",
       "ano_fundacao": 1995,
@@ -51502,6 +51775,7 @@
       "wikidata": "Q22066969",
       "artigo": "Prata (Minas Gerais)",
       "gentilicos": [
+        "prataense",
         "pratense"
       ],
       "fundacao": "1873-11-15",
@@ -51592,7 +51866,8 @@
       "wikidata": "Q1789682",
       "artigo": "Presidente Kubitschek",
       "gentilicos": [
-        "kubitschekense"
+        "kubitschekense",
+        "presidente-kubitschekense"
       ],
       "fundacao": "1962-12-30",
       "ano_fundacao": 1962,
@@ -51610,7 +51885,8 @@
       "wikidata": "Q1750034",
       "artigo": "Presidente Olegário",
       "gentilicos": [
-        "jequitibaense"
+        "jequitibaense",
+        "olegariense"
       ],
       "fundacao": null,
       "ano_fundacao": null,
@@ -51628,7 +51904,8 @@
       "wikidata": "Q443518",
       "artigo": "Alto Jequitibá",
       "gentilicos": [
-        "alto caparoense"
+        "alto caparoense",
+        "jequitibaense"
       ],
       "fundacao": "1953-12-12",
       "ano_fundacao": 1953,
@@ -51736,8 +52013,8 @@
       "wikidata": "Q614267",
       "artigo": "Recreio (Minas Gerais)",
       "gentilicos": [
-        "recreiense",
-        "recreense"
+        "recreense",
+        "recreiense"
       ],
       "fundacao": "1876-05-22",
       "ano_fundacao": 1876,
@@ -51953,7 +52230,8 @@
       "wikidata": "Q1755699",
       "artigo": "Rio do Prado",
       "gentilicos": [
-        "rio-casquense"
+        "rio-casquense",
+        "rio-pradense"
       ],
       "fundacao": "1953-12-12",
       "ano_fundacao": 1953,
@@ -52367,7 +52645,8 @@
       "wikidata": "Q1789488",
       "artigo": "Santa Bárbara do Leste",
       "gentilicos": [
-        "santa barbarense"
+        "santa barbarense",
+        "santa-barbarense"
       ],
       "fundacao": null,
       "ano_fundacao": null,
@@ -52421,6 +52700,7 @@
       "wikidata": "Q1752740",
       "artigo": "Santa Cruz de Minas",
       "gentilicos": [
+        "santa-cruzense",
         "santacruzense"
       ],
       "fundacao": null,
@@ -52439,6 +52719,7 @@
       "wikidata": "Q1770708",
       "artigo": "Santa Cruz de Salinas",
       "gentilicos": [
+        "santa-cruzense",
         "santacruzense"
       ],
       "fundacao": "1995-12-22",
@@ -52511,6 +52792,7 @@
       "wikidata": "Q970778",
       "artigo": "Santa Helena de Minas",
       "gentilicos": [
+        "santa-helenense-de-mina",
         "santaelenense de mina"
       ],
       "fundacao": "1995-12-21",
@@ -52547,7 +52829,8 @@
       "wikidata": "Q942235",
       "artigo": "Santa Luzia (Minas Gerais)",
       "gentilicos": [
-        "luziense"
+        "luziense",
+        "santa-luziense"
       ],
       "fundacao": "1692-03-18",
       "ano_fundacao": 1692,
@@ -52817,7 +53100,8 @@
       "wikidata": "Q1755160",
       "artigo": "Santa Rita de Caldas",
       "gentilicos": [
-        "santa-mariense"
+        "santa-mariense",
+        "santa-ritense"
       ],
       "fundacao": "1944-01-01",
       "ano_fundacao": 1944,
@@ -52835,7 +53119,8 @@
       "wikidata": "Q1789193",
       "artigo": "Santa Rita de Jacutinga",
       "gentilicos": [
-        "ibitipoquense"
+        "ibitipoquense",
+        "santa-ritense"
       ],
       "fundacao": "1944-05-22",
       "ano_fundacao": 1944,
@@ -53213,7 +53498,8 @@
       "wikidata": "Q1788630",
       "artigo": "São Félix de Minas",
       "gentilicos": [
-        "são felense"
+        "são felense",
+        "são-felense"
       ],
       "fundacao": null,
       "ano_fundacao": 1996,
@@ -53231,7 +53517,8 @@
       "wikidata": "Q22066968",
       "artigo": "São Francisco (Minas Gerais)",
       "gentilicos": [
-        "são-franciscano"
+        "são-franciscano",
+        "são-francisquense"
       ],
       "fundacao": "1877-11-05",
       "ano_fundacao": 1877,
@@ -53249,7 +53536,8 @@
       "wikidata": "Q2382290",
       "artigo": "São Francisco de Paula (Minas Gerais)",
       "gentilicos": [
-        "francisco-paulense"
+        "francisco-paulense",
+        "serrano"
       ],
       "fundacao": "1963-03-01",
       "ano_fundacao": 1963,
@@ -54257,7 +54545,8 @@
       "wikidata": "Q588111",
       "artigo": "Setubinha",
       "gentilicos": [
-        "sete-lagoano"
+        "sete-lagoano",
+        "setubinhense"
       ],
       "fundacao": "1995-12-22",
       "ano_fundacao": 1995,
@@ -54275,6 +54564,7 @@
       "wikidata": "Q1789146",
       "artigo": "Sem-Peixe",
       "gentilicos": [
+        "sem-peixiano",
         "sempeixiano"
       ],
       "fundacao": "1995-12-21",
@@ -54527,6 +54817,7 @@
       "wikidata": "Q1788636",
       "artigo": "Serra do Salitre",
       "gentilicos": [
+        "serralitrense",
         "serrano-saudalense"
       ],
       "fundacao": "1953-07-13",
@@ -54563,7 +54854,8 @@
       "wikidata": "Q683882",
       "artigo": "Serranópolis de Minas",
       "gentilicos": [
-        "serranopolitano de mina"
+        "serranopolitano de mina",
+        "serranopolitano-de-mina"
       ],
       "fundacao": "1995-12-21",
       "ano_fundacao": 1995,
@@ -54977,7 +55269,8 @@
       "wikidata": "Q1788440",
       "artigo": "Tocos do Moji",
       "gentilicos": [
-        "tocos-mogiense"
+        "tocos-mogiense",
+        "tocos-mojiense"
       ],
       "fundacao": "1995-12-29",
       "ano_fundacao": 1995,
@@ -54995,6 +55288,7 @@
       "wikidata": "Q22065023",
       "artigo": "Toledo (Minas Gerais)",
       "gentilicos": [
+        "toledano",
         "toledense"
       ],
       "fundacao": null,
@@ -55355,7 +55649,8 @@
       "wikidata": "Q1805295",
       "artigo": "Vargem Alegre",
       "gentilicos": [
-        "vargealegrense"
+        "vargealegrense",
+        "vargem-alegrense"
       ],
       "fundacao": null,
       "ano_fundacao": null,
@@ -55373,6 +55668,7 @@
       "wikidata": "Q1787582",
       "artigo": "Vargem Bonita (Minas Gerais)",
       "gentilicos": [
+        "vargem-bonitense",
         "vargiano"
       ],
       "fundacao": "1953-12-12",
@@ -55391,6 +55687,7 @@
       "wikidata": "Q1787599",
       "artigo": "Vargem Grande do Rio Pardo",
       "gentilicos": [
+        "vargem-grandense",
         "vargengrandense"
       ],
       "fundacao": "1995-12-21",
@@ -55625,7 +55922,8 @@
       "wikidata": "Q1790428",
       "artigo": "Mathias Lobato",
       "gentilicos": [
-        "mateus-lemense"
+        "mateus-lemense",
+        "matiense"
       ],
       "fundacao": null,
       "ano_fundacao": null,
@@ -55751,6 +56049,7 @@
       "wikidata": "Q658813",
       "artigo": "Wenceslau Braz (Minas Gerais)",
       "gentilicos": [
+        "brazense",
         "wenceslauense"
       ],
       "fundacao": null,
@@ -55787,7 +56086,8 @@
       "wikidata": "Q1982827",
       "artigo": "Águia Branca",
       "gentilicos": [
-        "aguiabranquense"
+        "aguiabranquense",
+        "águia-branquense"
       ],
       "fundacao": "1988-05-11",
       "ano_fundacao": 1988,
@@ -55805,7 +56105,8 @@
       "wikidata": "Q652959",
       "artigo": "Água Doce do Norte",
       "gentilicos": [
-        "afonso-claudense"
+        "afonso-claudense",
+        "água-docense"
       ],
       "fundacao": "1988-05-10",
       "ano_fundacao": 1988,
@@ -55931,7 +56232,8 @@
       "wikidata": "Q648890",
       "artigo": "Atílio Vivácqua (Espírito Santo)",
       "gentilicos": [
-        "atilio-vivacquense"
+        "atilio-vivacquense",
+        "atílio-vivacquense"
       ],
       "fundacao": "1964-04-10",
       "ano_fundacao": 1964,
@@ -55985,6 +56287,7 @@
       "wikidata": "Q2089691",
       "artigo": "Boa Esperança (Espírito Santo)",
       "gentilicos": [
+        "boa-esperancense",
         "esperancense"
       ],
       "fundacao": "1964-05-03",
@@ -56129,6 +56432,7 @@
       "wikidata": "Q1795227",
       "artigo": "Conceição do Castelo",
       "gentilicos": [
+        "conceiçoense",
         "conceiçãocense"
       ],
       "fundacao": "1964-05-09",
@@ -56795,6 +57099,7 @@
       "wikidata": "Q1806678",
       "artigo": "Ponto Belo",
       "gentilicos": [
+        "ponto-belense",
         "pontobelense"
       ],
       "fundacao": "1994-03-30",
@@ -57155,6 +57460,7 @@
       "wikidata": "Q168376",
       "artigo": "Vitória (Espírito Santo)",
       "gentilicos": [
+        "capixaba",
         "vitoriense"
       ],
       "fundacao": "1551-09-08",
@@ -57317,8 +57623,7 @@
       "wikidata": "Q737636",
       "artigo": "Belford Roxo",
       "gentilicos": [
-        "belford-roxense",
-        "belforroxense"
+        "belford-roxense"
       ],
       "fundacao": "1944-01-13",
       "ano_fundacao": 1944,
@@ -57426,7 +57731,8 @@
       "wikidata": "Q1787642",
       "artigo": "Carapebus",
       "gentilicos": [
-        "cantagalense"
+        "cantagalense",
+        "carapebuense"
       ],
       "fundacao": "1997-01-01",
       "ano_fundacao": 1997,
@@ -57444,7 +57750,8 @@
       "wikidata": "Q684387",
       "artigo": "Comendador Levy Gasparian",
       "gentilicos": [
-        "casimirense"
+        "casimirense",
+        "gaspariense"
       ],
       "fundacao": "1991-06-30",
       "ano_fundacao": 1991,
@@ -57930,6 +58237,7 @@
       "wikidata": "Q984780",
       "artigo": "Mesquita (Rio de Janeiro)",
       "gentilicos": [
+        "mesquitense",
         "mesquitnese"
       ],
       "fundacao": "1999-09-25",
@@ -57984,7 +58292,8 @@
       "wikidata": "Q2057463",
       "artigo": "Natividade (Rio de Janeiro)",
       "gentilicos": [
-        "natividadense"
+        "natividadense",
+        "nativitano"
       ],
       "fundacao": "1947-06-20",
       "ano_fundacao": 1947,
@@ -58218,7 +58527,8 @@
       "wikidata": "Q765477",
       "artigo": "Porto Real",
       "gentilicos": [
-        "porto realense"
+        "porto realense",
+        "porto-realense"
       ],
       "fundacao": "1890-12-31",
       "ano_fundacao": 1890,
@@ -58362,7 +58672,8 @@
       "wikidata": "Q1787668",
       "artigo": "Rio das Ostras",
       "gentilicos": [
-        "rio ostrense"
+        "rio ostrense",
+        "rio-ostrense"
       ],
       "fundacao": null,
       "ano_fundacao": 1575,
@@ -58434,7 +58745,8 @@
       "wikidata": "Q1787681",
       "artigo": "São Francisco de Itabapoana",
       "gentilicos": [
-        "fidelense"
+        "fidelense",
+        "são-franciscano"
       ],
       "fundacao": "1995-01-18",
       "ano_fundacao": 1995,
@@ -58776,6 +59088,7 @@
       "wikidata": "Q1803142",
       "artigo": "Varre-Sai",
       "gentilicos": [
+        "varre-saiense",
         "varresaiense"
       ],
       "fundacao": null,
@@ -59082,7 +59395,8 @@
       "wikidata": "Q1754608",
       "artigo": "Álvares Florence",
       "gentilicos": [
-        "alvares florencense"
+        "alvares florencense",
+        "álvares-florencense"
       ],
       "fundacao": null,
       "ano_fundacao": 1948,
@@ -59514,6 +59828,7 @@
       "wikidata": "Q1750192",
       "artigo": "Arco-Íris (São Paulo)",
       "gentilicos": [
+        "arco-irense",
         "arcoirense"
       ],
       "fundacao": "1993-12-30",
@@ -60270,7 +60585,8 @@
       "wikidata": "Q734464",
       "artigo": "Bom Sucesso de Itararé",
       "gentilicos": [
-        "bom sucessiense"
+        "bom sucessiense",
+        "bom-sucessiense"
       ],
       "fundacao": "1993-10-27",
       "ano_fundacao": 1993,
@@ -60414,6 +60730,7 @@
       "wikidata": "Q1754561",
       "artigo": "Brejo Alegre",
       "gentilicos": [
+        "brejo-alegrense",
         "brejoalegrense"
       ],
       "fundacao": "1991-12-30",
@@ -60504,7 +60821,8 @@
       "wikidata": "Q764489",
       "artigo": "Buritizal",
       "gentilicos": [
-        "buritinense"
+        "buritinense",
+        "buritizalense"
       ],
       "fundacao": "1873-05-01",
       "ano_fundacao": 1873,
@@ -60756,6 +61074,7 @@
       "wikidata": "Q1759806",
       "artigo": "Campina do Monte Alegre",
       "gentilicos": [
+        "campino-monte-alegrense",
         "campinomontealegrense"
       ],
       "fundacao": "1991-05-19",
@@ -61116,6 +61435,7 @@
       "wikidata": "Q578408",
       "artigo": "Catiguá",
       "gentilicos": [
+        "catiguense",
         "catigüense"
       ],
       "fundacao": "1959-02-18",
@@ -61188,7 +61508,8 @@
       "wikidata": "Q593009",
       "artigo": "Cesário Lange",
       "gentilicos": [
-        "cesariano-lange"
+        "cesariano-lange",
+        "cesário-langense"
       ],
       "fundacao": "1878-12-12",
       "ano_fundacao": 1878,
@@ -61872,6 +62193,7 @@
       "wikidata": "Q928234",
       "artigo": "Emilianópolis",
       "gentilicos": [
+        "emilianopolense",
         "emilianópolense"
       ],
       "fundacao": "1948-12-24",
@@ -61890,7 +62212,8 @@
       "wikidata": "Q952726",
       "artigo": "Engenheiro Coelho",
       "gentilicos": [
-        "engenheiro coelhense"
+        "engenheiro coelhense",
+        "engenheiro-coelhense"
       ],
       "fundacao": null,
       "ano_fundacao": 1991,
@@ -61926,7 +62249,8 @@
       "wikidata": "Q1760344",
       "artigo": "Espírito Santo do Turvo",
       "gentilicos": [
-        "espírito santense"
+        "espírito santense",
+        "espírito-santense"
       ],
       "fundacao": "1992-11-05",
       "ano_fundacao": 1992,
@@ -61962,7 +62286,8 @@
       "wikidata": "Q1795726",
       "artigo": "Estrela do Norte (São Paulo)",
       "gentilicos": [
-        "espírito santense"
+        "espírito santense",
+        "estrelense"
       ],
       "fundacao": "1953-12-30",
       "ano_fundacao": 1953,
@@ -62034,7 +62359,8 @@
       "wikidata": "Q595318",
       "artigo": "Fernando Prestes",
       "gentilicos": [
-        "farturense"
+        "farturense",
+        "fernando-prestense"
       ],
       "fundacao": null,
       "ano_fundacao": 1896,
@@ -62142,8 +62468,8 @@
       "wikidata": "Q1761119",
       "artigo": "Florínea",
       "gentilicos": [
-        "florinense",
-        "florineano"
+        "florineano",
+        "florinense"
       ],
       "fundacao": "1953-12-30",
       "ano_fundacao": 1953,
@@ -62521,6 +62847,7 @@
       "wikidata": "Q1649691",
       "artigo": "Guarantã (São Paulo)",
       "gentilicos": [
+        "guarantaense",
         "guarantãense"
       ],
       "fundacao": "1944-11-30",
@@ -63025,7 +63352,8 @@
       "wikidata": "Q1645056",
       "artigo": "Ilha Comprida",
       "gentilicos": [
-        "iguapense"
+        "iguapense",
+        "ilha-compridense"
       ],
       "fundacao": "1992-10-27",
       "ano_fundacao": 1992,
@@ -63043,7 +63371,8 @@
       "wikidata": "Q1649828",
       "artigo": "Ilha Solteira",
       "gentilicos": [
-        "iguapense"
+        "iguapense",
+        "ilhense"
       ],
       "fundacao": "1968-10-15",
       "ano_fundacao": 1968,
@@ -63097,6 +63426,7 @@
       "wikidata": "Q1649876",
       "artigo": "Indiaporã",
       "gentilicos": [
+        "indiaporaense",
         "indiaporãense"
       ],
       "fundacao": "1940-01-01",
@@ -63223,6 +63553,7 @@
       "wikidata": "Q1759394",
       "artigo": "Ipuã",
       "gentilicos": [
+        "ipuanense",
         "ipuãnense"
       ],
       "fundacao": "1859-04-25",
@@ -63493,7 +63824,8 @@
       "wikidata": "Q1761081",
       "artigo": "Itapirapuã Paulista",
       "gentilicos": [
-        "itapirapuã paulistense"
+        "itapirapuã paulistense",
+        "itapirapuã-paulistense"
       ],
       "fundacao": "1992-03-12",
       "ano_fundacao": 1992,
@@ -63691,6 +64023,7 @@
       "wikidata": "Q1760228",
       "artigo": "Itirapuã",
       "gentilicos": [
+        "itirapuanense",
         "itirapuãnense"
       ],
       "fundacao": "1952-03-28",
@@ -63799,7 +64132,8 @@
       "wikidata": "Q938162",
       "artigo": "Jaboticabal",
       "gentilicos": [
-        "jaboticabalense"
+        "jaboticabalense",
+        "jabuticabalense"
       ],
       "fundacao": "1828-07-16",
       "ano_fundacao": 1828,
@@ -64051,7 +64385,8 @@
       "wikidata": "Q595976",
       "artigo": "José Bonifácio (São Paulo)",
       "gentilicos": [
-        "bonifacense"
+        "bonifacense",
+        "bonifaciano"
       ],
       "fundacao": "1906-06-24",
       "ano_fundacao": 1906,
@@ -64861,7 +65196,8 @@
       "wikidata": "Q1759649",
       "artigo": "Mineiros do Tietê",
       "gentilicos": [
-        "mineirense"
+        "mineirense",
+        "mineiros-tieteense"
       ],
       "fundacao": null,
       "ano_fundacao": 1899,
@@ -64879,7 +65215,8 @@
       "wikidata": "Q1760269",
       "artigo": "Miracatu",
       "gentilicos": [
-        "mira-estrelense"
+        "mira-estrelense",
+        "miracatuense"
       ],
       "fundacao": "1872-04-06",
       "ano_fundacao": 1872,
@@ -65221,7 +65558,8 @@
       "wikidata": "Q784207",
       "artigo": "Monte Mor",
       "gentilicos": [
-        "monte-castelense"
+        "monte-castelense",
+        "monte-morense"
       ],
       "fundacao": "1871-03-24",
       "ano_fundacao": 1871,
@@ -65455,7 +65793,8 @@
       "wikidata": "Q946930",
       "artigo": "Nova Campina",
       "gentilicos": [
-        "nova campinense"
+        "nova campinense",
+        "nova-campinense"
       ],
       "fundacao": "1991-12-30",
       "ano_fundacao": 1991,
@@ -65473,6 +65812,7 @@
       "wikidata": "Q526722",
       "artigo": "Nova Canaã Paulista",
       "gentilicos": [
+        "nova-canaense",
         "novacanaense"
       ],
       "fundacao": "1954-06-29",
@@ -65581,6 +65921,7 @@
       "wikidata": "Q567821",
       "artigo": "Novais (São Paulo)",
       "gentilicos": [
+        "novaense",
         "novaodessense"
       ],
       "fundacao": "1991-05-19",
@@ -65599,7 +65940,8 @@
       "wikidata": "Q1648351",
       "artigo": "Nova Luzitânia",
       "gentilicos": [
-        "independentino"
+        "independentino",
+        "luzitaniense"
       ],
       "fundacao": "1965-06-29",
       "ano_fundacao": 1965,
@@ -65617,6 +65959,7 @@
       "wikidata": "Q1648345",
       "artigo": "Nova Odessa",
       "gentilicos": [
+        "nova-odessense",
         "novaodessense"
       ],
       "fundacao": "1905-05-24",
@@ -65869,7 +66212,8 @@
       "wikidata": "Q1649670",
       "artigo": "Ouroeste",
       "gentilicos": [
-        "ouro-verdense"
+        "ouro-verdense",
+        "ouroestense"
       ],
       "fundacao": "1952-01-27",
       "ano_fundacao": 1952,
@@ -66157,7 +66501,8 @@
       "wikidata": "Q523550",
       "artigo": "Parisi",
       "gentilicos": [
-        "parasiano"
+        "parasiano",
+        "parisiano"
       ],
       "fundacao": "1991-01-20",
       "ano_fundacao": 1991,
@@ -66697,6 +67042,7 @@
       "wikidata": "Q1760867",
       "artigo": "Pirapora do Bom Jesus",
       "gentilicos": [
+        "piraporano",
         "piraporense"
       ],
       "fundacao": "1892-08-17",
@@ -66913,7 +67259,8 @@
       "wikidata": "Q617400",
       "artigo": "Pontalinda",
       "gentilicos": [
-        "pantalindense"
+        "pantalindense",
+        "pontalindense"
       ],
       "fundacao": "1948-08-15",
       "ano_fundacao": 1948,
@@ -67543,7 +67890,8 @@
       "wikidata": "Q1760983",
       "artigo": "Ribeirão dos Índios",
       "gentilicos": [
-        "ribeirindio"
+        "ribeirindio",
+        "ribeiríndio"
       ],
       "fundacao": "1995-08-06",
       "ano_fundacao": 1995,
@@ -67561,7 +67909,8 @@
       "wikidata": "Q667439",
       "artigo": "Ribeirão Grande",
       "gentilicos": [
-        "ribeirão grandense"
+        "ribeirão grandense",
+        "ribeirão-grandense"
       ],
       "fundacao": "1993-05-19",
       "ano_fundacao": 1993,
@@ -67615,7 +67964,8 @@
       "wikidata": "Q985613",
       "artigo": "Riversul",
       "gentilicos": [
-        "riolandense"
+        "riolandense",
+        "riversulense"
       ],
       "fundacao": "1953-12-30",
       "ano_fundacao": 1953,
@@ -67633,7 +67983,8 @@
       "wikidata": "Q1760079",
       "artigo": "Rifaina",
       "gentilicos": [
-        "ribeirão-pretano"
+        "ribeirão-pretano",
+        "rifainense"
       ],
       "fundacao": "1865-05-13",
       "ano_fundacao": 1865,
@@ -67651,7 +68002,8 @@
       "wikidata": "Q744399",
       "artigo": "Rincão",
       "gentilicos": [
-        "ribeirão-pretano"
+        "ribeirão-pretano",
+        "rinconense"
       ],
       "fundacao": "1948-08-20",
       "ano_fundacao": 1948,
@@ -67669,7 +68021,8 @@
       "wikidata": "Q1761556",
       "artigo": "Rinópolis",
       "gentilicos": [
-        "ribeirão-pretano"
+        "ribeirão-pretano",
+        "rinopolense"
       ],
       "fundacao": "1927-10-04",
       "ano_fundacao": 1927,
@@ -67687,7 +68040,8 @@
       "wikidata": "Q291277",
       "artigo": "Rio Claro (São Paulo)",
       "gentilicos": [
-        "ribeirão-pretano"
+        "ribeirão-pretano",
+        "rio-clarense"
       ],
       "fundacao": null,
       "ano_fundacao": 1827,
@@ -67723,6 +68077,7 @@
       "wikidata": "Q663633",
       "artigo": "Rio Grande da Serra",
       "gentilicos": [
+        "rio-grandense-da-serra",
         "riogranserrense",
         "serrano",
         "riogransense"
@@ -68013,8 +68368,8 @@
       "wikidata": "Q597804",
       "artigo": "Sandovalina",
       "gentilicos": [
-        "sandovalino",
-        "sandovalinense"
+        "sandovalinense",
+        "sandovalino"
       ],
       "fundacao": null,
       "ano_fundacao": null,
@@ -68140,6 +68495,7 @@
       "wikidata": "Q1760390",
       "artigo": "Santa Cruz da Esperança",
       "gentilicos": [
+        "santa-cruzense",
         "santacruzense"
       ],
       "fundacao": "1997-12-31",
@@ -68608,6 +68964,7 @@
       "wikidata": "Q1760047",
       "artigo": "São Bento do Sapucaí",
       "gentilicos": [
+        "sambentista",
         "são-bentista"
       ],
       "fundacao": "1832-08-16",
@@ -69184,7 +69541,9 @@
       "wikidata": "Q1439179",
       "artigo": "Serra Negra (São Paulo)",
       "gentilicos": [
-        "serra-azulense"
+        "serra-azulense",
+        "serra-negrense",
+        "serrano"
       ],
       "fundacao": "1828-09-23",
       "ano_fundacao": 1828,
@@ -69364,7 +69723,8 @@
       "wikidata": "Q1750257",
       "artigo": "Suzanápolis",
       "gentilicos": [
-        "sumareense"
+        "sumareense",
+        "suzanapolense"
       ],
       "fundacao": "1960-06-13",
       "ano_fundacao": 1960,
@@ -69382,6 +69742,7 @@
       "wikidata": "Q301283",
       "artigo": "Tabapuã",
       "gentilicos": [
+        "tabapuanense",
         "tabapuãnense"
       ],
       "fundacao": "1919-11-27",
@@ -69490,7 +69851,8 @@
       "wikidata": "Q1760091",
       "artigo": "Taiúva",
       "gentilicos": [
-        "taiaçuense"
+        "taiaçuense",
+        "taiuvense"
       ],
       "fundacao": "1902-12-29",
       "ano_fundacao": 1902,
@@ -69815,6 +70177,7 @@
       "wikidata": "Q1759645",
       "artigo": "Torre de Pedra",
       "gentilicos": [
+        "torre-pedrense",
         "torrepedrense"
       ],
       "fundacao": "1991-10-27",
@@ -69923,6 +70286,7 @@
       "wikidata": "Q961143",
       "artigo": "Tupã (São Paulo)",
       "gentilicos": [
+        "tupaense",
         "tupãense"
       ],
       "fundacao": "1929-10-12",
@@ -69941,6 +70305,7 @@
       "wikidata": "Q1760131",
       "artigo": "Tupi Paulista",
       "gentilicos": [
+        "tupiense",
         "tupinense-paulista"
       ],
       "fundacao": "1941-08-28",
@@ -70337,7 +70702,8 @@
       "wikidata": "Q1750221",
       "artigo": "Vitória Brasil",
       "gentilicos": [
-        "vitoriabrasiliense"
+        "vitoriabrasiliense",
+        "vitória-brasiliense"
       ],
       "fundacao": "1945-03-19",
       "ano_fundacao": 1945,
@@ -70409,7 +70775,8 @@
       "wikidata": "Q1795758",
       "artigo": "Chavantes",
       "gentilicos": [
-        "charqueadense"
+        "charqueadense",
+        "chavantense"
       ],
       "fundacao": null,
       "ano_fundacao": null,
@@ -70427,7 +70794,8 @@
       "wikidata": "Q738934",
       "artigo": "Estiva Gerbi",
       "gentilicos": [
-        "espírito santense"
+        "espírito santense",
+        "estivense"
       ],
       "fundacao": "1992-05-19",
       "ano_fundacao": 1992,
@@ -70463,8 +70831,8 @@
       "wikidata": "Q1779965",
       "artigo": "Adrianópolis (Paraná)",
       "gentilicos": [
-        "adrianopolitano",
-        "adrianopolense"
+        "adrianopolense",
+        "adrianopolitano"
       ],
       "fundacao": "1961-11-15",
       "ano_fundacao": 1961,
@@ -70482,8 +70850,8 @@
       "wikidata": "Q398170",
       "artigo": "Agudos do Sul",
       "gentilicos": [
-        "agudense-do-sul",
-        "agudense"
+        "agudense",
+        "agudense-do-sul"
       ],
       "fundacao": "1961-11-18",
       "ano_fundacao": 1961,
@@ -70555,7 +70923,8 @@
       "wikidata": "Q2075653",
       "artigo": "Alto Paraná",
       "gentilicos": [
-        "altamirense"
+        "altamirense",
+        "alto-paranaense"
       ],
       "fundacao": "1954-05-05",
       "ano_fundacao": 1954,
@@ -70573,7 +70942,8 @@
       "wikidata": "Q1804740",
       "artigo": "Alto Piquiri",
       "gentilicos": [
-        "altamirense"
+        "altamirense",
+        "alto-piquirense"
       ],
       "fundacao": "1961-07-25",
       "ano_fundacao": 1961,
@@ -70717,6 +71087,7 @@
       "wikidata": "Q1809601",
       "artigo": "Antônio Olinto (Paraná)",
       "gentilicos": [
+        "antonio-olintense",
         "antoniolintense"
       ],
       "fundacao": null,
@@ -70843,7 +71214,8 @@
       "wikidata": "Q958067",
       "artigo": "Ariranha do Ivaí",
       "gentilicos": [
-        "ariranhense do ivaí"
+        "ariranhense do ivaí",
+        "ariranhense-do-ivaí"
       ],
       "fundacao": null,
       "ano_fundacao": 1997,
@@ -71005,7 +71377,8 @@
       "wikidata": "Q2005216",
       "artigo": "Barra do Jacaré",
       "gentilicos": [
-        "barbosense"
+        "barbosense",
+        "barrense"
       ],
       "fundacao": null,
       "ano_fundacao": 1881,
@@ -71077,6 +71450,7 @@
       "wikidata": "Q963673",
       "artigo": "Boa Esperança (Paraná)",
       "gentilicos": [
+        "boa-esperancense",
         "boa-esperansense"
       ],
       "fundacao": "1964-12-14",
@@ -71095,6 +71469,7 @@
       "wikidata": "Q1804747",
       "artigo": "Boa Esperança do Iguaçu",
       "gentilicos": [
+        "boa-esperancense",
         "boaesperencense"
       ],
       "fundacao": "1990-04-26",
@@ -71113,7 +71488,8 @@
       "wikidata": "Q1804766",
       "artigo": "Boa Ventura de São Roque",
       "gentilicos": [
-        "boa venturense"
+        "boa venturense",
+        "boa-venturense"
       ],
       "fundacao": "1995-09-18",
       "ano_fundacao": 1995,
@@ -71203,6 +71579,7 @@
       "wikidata": "Q2004481",
       "artigo": "Bom Sucesso do Sul",
       "gentilicos": [
+        "bom-sucessense-do-sul",
         "bomsucessense do sul"
       ],
       "fundacao": "1990-01-08",
@@ -71419,7 +71796,8 @@
       "wikidata": "Q1804781",
       "artigo": "Campina do Simão",
       "gentilicos": [
-        "campineiro do simão"
+        "campineiro do simão",
+        "campineiro-do-simão"
       ],
       "fundacao": null,
       "ano_fundacao": null,
@@ -71509,6 +71887,7 @@
       "wikidata": "Q1804821",
       "artigo": "Campo Magro",
       "gentilicos": [
+        "campo-magrense",
         "campomagrense"
       ],
       "fundacao": "1995-12-11",
@@ -71527,7 +71906,8 @@
       "wikidata": "Q1773327",
       "artigo": "Campo Mourão",
       "gentilicos": [
-        "campo-mourense"
+        "campo-mourense",
+        "mourãoense"
       ],
       "fundacao": "1947-10-10",
       "ano_fundacao": 1947,
@@ -71870,6 +72250,7 @@
       "wikidata": "Q2077965",
       "artigo": "Colorado (Paraná)",
       "gentilicos": [
+        "coloradense",
         "colorado"
       ],
       "fundacao": "1954-11-06",
@@ -71978,6 +72359,7 @@
       "wikidata": "Q2004227",
       "artigo": "Coronel Domingos Soares",
       "gentilicos": [
+        "domingos-soarense",
         "domingosoarense"
       ],
       "fundacao": "1997-01-01",
@@ -72068,6 +72450,7 @@
       "wikidata": "Q604656",
       "artigo": "Cruzeiro do Sul (Paraná)",
       "gentilicos": [
+        "cruzeirense",
         "cruzeirense-do-sul"
       ],
       "fundacao": "1955-12-26",
@@ -72086,7 +72469,8 @@
       "wikidata": "Q2004256",
       "artigo": "Cruz Machado",
       "gentilicos": [
-        "corumbataiense"
+        "corumbataiense",
+        "cruz-machadense"
       ],
       "fundacao": null,
       "ano_fundacao": 1951,
@@ -72302,6 +72686,7 @@
       "wikidata": "Q732793",
       "artigo": "Esperança Nova",
       "gentilicos": [
+        "esperança-novense",
         "esperançanovense"
       ],
       "fundacao": "1995-12-21",
@@ -72320,7 +72705,8 @@
       "wikidata": "Q1803939",
       "artigo": "Entre Rios do Oeste",
       "gentilicos": [
-        "engenheiro-beltrense"
+        "engenheiro-beltrense",
+        "entrerriense"
       ],
       "fundacao": null,
       "ano_fundacao": 1993,
@@ -72410,7 +72796,8 @@
       "wikidata": "Q2064853",
       "artigo": "Fênix (Paraná)",
       "gentilicos": [
-        "fazendense"
+        "fazendense",
+        "fenexense"
       ],
       "fundacao": null,
       "ano_fundacao": 1960,
@@ -72428,6 +72815,7 @@
       "wikidata": "Q2004472",
       "artigo": "Fernandes Pinheiro",
       "gentilicos": [
+        "fernandes-pinheirense",
         "fernandespinheirense"
       ],
       "fundacao": "1997-01-01",
@@ -72482,7 +72870,8 @@
       "wikidata": "Q1773344",
       "artigo": "Flor da Serra do Sul",
       "gentilicos": [
-        "figueirense"
+        "figueirense",
+        "sul-florense"
       ],
       "fundacao": "1993-01-01",
       "ano_fundacao": 1993,
@@ -72500,6 +72889,7 @@
       "wikidata": "Q2007339",
       "artigo": "Floresta (Paraná)",
       "gentilicos": [
+        "florestano",
         "florestense"
       ],
       "fundacao": null,
@@ -72626,6 +73016,7 @@
       "wikidata": "Q1804288",
       "artigo": "Foz do Jordão",
       "gentilicos": [
+        "foz-jordense",
         "iguaçuense"
       ],
       "fundacao": "1995-12-26",
@@ -72914,7 +73305,8 @@
       "wikidata": "Q687445",
       "artigo": "Honório Serpa",
       "gentilicos": [
-        "honório serpense"
+        "honório serpense",
+        "honório-serpense"
       ],
       "fundacao": "1992-11-16",
       "ano_fundacao": 1992,
@@ -72988,8 +73380,8 @@
       "gentilicos": [
         "icaraimense"
       ],
-      "fundacao": "1960-07-25",
-      "ano_fundacao": 1960,
+      "fundacao": "1961-07-25",
+      "ano_fundacao": 1961,
       "aniversario_dia": 25,
       "aniversario_mes": 7,
       "lema": "Terra Abençoada",
@@ -73148,6 +73540,7 @@
       "wikidata": "Q2027403",
       "artigo": "Iporã",
       "gentilicos": [
+        "iporaense",
         "iporãense"
       ],
       "fundacao": "1960-07-25",
@@ -73274,6 +73667,7 @@
       "wikidata": "Q2283708",
       "artigo": "Itambé (Paraná)",
       "gentilicos": [
+        "itambeense",
         "itambenense"
       ],
       "fundacao": null,
@@ -73364,6 +73758,7 @@
       "wikidata": "Q652176",
       "artigo": "Ivaiporã",
       "gentilicos": [
+        "ivaiporanense",
         "ivaiporãnense"
       ],
       "fundacao": null,
@@ -73418,7 +73813,8 @@
       "wikidata": "Q2007454",
       "artigo": "Jaboti",
       "gentilicos": [
-        "jabotiense"
+        "jabotiense",
+        "jabutiense"
       ],
       "fundacao": null,
       "ano_fundacao": 1954,
@@ -73454,6 +73850,7 @@
       "wikidata": "Q1775783",
       "artigo": "Jaguapitã",
       "gentilicos": [
+        "jaguapitaense",
         "jaguapitãense"
       ],
       "fundacao": "1947-11-07",
@@ -73580,6 +73977,7 @@
       "wikidata": "Q1803889",
       "artigo": "Jardim Olinda",
       "gentilicos": [
+        "jardim-olindense",
         "jardinolindense"
       ],
       "fundacao": "1964-12-01",
@@ -73742,7 +74140,8 @@
       "wikidata": "Q2237581",
       "artigo": "Laranjal (Paraná)",
       "gentilicos": [
-        "laranjaense"
+        "laranjaense",
+        "laranjalense"
       ],
       "fundacao": null,
       "ano_fundacao": 1993,
@@ -73814,7 +74213,8 @@
       "wikidata": "Q1804201",
       "artigo": "Lindoeste",
       "gentilicos": [
-        "lindo-estense"
+        "lindo-estense",
+        "lindoestense"
       ],
       "fundacao": "1989-06-12",
       "ano_fundacao": 1989,
@@ -73958,7 +74358,7 @@
       "wikidata": "Q1803549",
       "artigo": "Mamborê",
       "gentilicos": [
-        "mamborense"
+        "mamboreense"
       ],
       "fundacao": "1960-07-28",
       "ano_fundacao": 1960,
@@ -74354,7 +74754,8 @@
       "wikidata": "Q1779945",
       "artigo": "Mauá da Serra",
       "gentilicos": [
-        "mauaense da serra"
+        "mauaense da serra",
+        "mauaense-da-serra"
       ],
       "fundacao": "1992-05-24",
       "ano_fundacao": 1992,
@@ -74498,7 +74899,8 @@
       "wikidata": "Q1775819",
       "artigo": "Munhoz de Mello",
       "gentilicos": [
-        "morretense"
+        "morretense",
+        "munhozense"
       ],
       "fundacao": "1955-11-03",
       "ano_fundacao": 1955,
@@ -74624,6 +75026,7 @@
       "wikidata": "Q518649",
       "artigo": "Nova Esperança do Sudoeste",
       "gentilicos": [
+        "nova-esperancense",
         "novaesperancense"
       ],
       "fundacao": "1992-03-19",
@@ -74660,7 +75063,8 @@
       "wikidata": "Q1804305",
       "artigo": "Nova Laranjeiras",
       "gentilicos": [
-        "nova laranjeirense"
+        "nova laranjeirense",
+        "nova-laranjeirense"
       ],
       "fundacao": "1993-01-01",
       "ano_fundacao": 1993,
@@ -74696,6 +75100,7 @@
       "wikidata": "Q2355791",
       "artigo": "Nova Olímpia (Paraná)",
       "gentilicos": [
+        "nova-olimpiense",
         "novaolimpiense"
       ],
       "fundacao": "1968-12-15",
@@ -74714,6 +75119,7 @@
       "wikidata": "Q2005130",
       "artigo": "Nova Santa Bárbara",
       "gentilicos": [
+        "barbaraense",
         "pratense"
       ],
       "fundacao": "1948-11-22",
@@ -74732,6 +75138,7 @@
       "wikidata": "Q1803534",
       "artigo": "Nova Santa Rosa",
       "gentilicos": [
+        "nova-santa-rosense",
         "pratense"
       ],
       "fundacao": "1976-04-29",
@@ -75038,7 +75445,8 @@
       "wikidata": "Q1803627",
       "artigo": "Pato Bragado",
       "gentilicos": [
-        "pato bragadense"
+        "pato bragadense",
+        "pato-bragadense"
       ],
       "fundacao": "1990-06-18",
       "ano_fundacao": 1990,
@@ -75164,6 +75572,7 @@
       "wikidata": "Q1803472",
       "artigo": "Pérola d'Oeste",
       "gentilicos": [
+        "perolatense",
         "pérolatense"
       ],
       "fundacao": "1961-04-11",
@@ -75237,7 +75646,8 @@
       "wikidata": "Q372406",
       "artigo": "Pinhal de São Bento",
       "gentilicos": [
-        "pinhaense"
+        "pinhaense",
+        "pinhalense"
       ],
       "fundacao": "1962-04-02",
       "ano_fundacao": 1962,
@@ -75453,7 +75863,8 @@
       "wikidata": "Q1803346",
       "artigo": "Porto Barreiro",
       "gentilicos": [
-        "porto barreirense"
+        "porto barreirense",
+        "porto-barreirense"
       ],
       "fundacao": "1995-12-13",
       "ano_fundacao": 1995,
@@ -75507,7 +75918,8 @@
       "wikidata": "Q2007391",
       "artigo": "Prado Ferreira",
       "gentilicos": [
-        "prado ferreirense"
+        "prado ferreirense",
+        "prado-ferreirense"
       ],
       "fundacao": null,
       "ano_fundacao": 1997,
@@ -75597,7 +76009,8 @@
       "wikidata": "Q2004523",
       "artigo": "Quarto Centenário",
       "gentilicos": [
-        "quarto centenariense"
+        "quarto centenariense",
+        "quarto-centenariense"
       ],
       "fundacao": null,
       "ano_fundacao": 1954,
@@ -75651,7 +76064,8 @@
       "wikidata": "Q1803513",
       "artigo": "Quatro Pontes",
       "gentilicos": [
-        "quatro pontense"
+        "quatro pontense",
+        "quatro-pontense"
       ],
       "fundacao": "1990-09-13",
       "ano_fundacao": 1990,
@@ -75669,6 +76083,7 @@
       "wikidata": "Q1802867",
       "artigo": "Quedas do Iguaçu",
       "gentilicos": [
+        "quedas-iguaçuense",
         "quedas-iguaçuense-"
       ],
       "fundacao": "1968-12-15",
@@ -75777,7 +76192,8 @@
       "wikidata": "Q2004390",
       "artigo": "Rancho Alegre d'Oeste",
       "gentilicos": [
-        "rancho alegrense"
+        "rancho alegrense",
+        "rancho-alegrense"
       ],
       "fundacao": "1993-03-20",
       "ano_fundacao": 1993,
@@ -75867,7 +76283,8 @@
       "wikidata": "Q1803317",
       "artigo": "Reserva do Iguaçu",
       "gentilicos": [
-        "reservense do iguaçu"
+        "reservense do iguaçu",
+        "reservense-do-iguaçu"
       ],
       "fundacao": null,
       "ano_fundacao": 1997,
@@ -75957,7 +76374,8 @@
       "wikidata": "Q1803367",
       "artigo": "Rio Bonito do Iguaçu",
       "gentilicos": [
-        "rio bonitense"
+        "rio bonitense",
+        "rio-bonitense"
       ],
       "fundacao": "1992-03-19",
       "ano_fundacao": 1992,
@@ -75975,6 +76393,7 @@
       "wikidata": "Q1803505",
       "artigo": "Rio Branco do Ivaí",
       "gentilicos": [
+        "rio-branquense",
         "riobranquense"
       ],
       "fundacao": null,
@@ -77469,6 +77888,7 @@
       "wikidata": "Q2006930",
       "artigo": "Wenceslau Braz (Paraná)",
       "gentilicos": [
+        "brazense",
         "vitorinense"
       ],
       "fundacao": null,
@@ -77487,7 +77907,8 @@
       "wikidata": "Q1803276",
       "artigo": "Ventania (Paraná)",
       "gentilicos": [
-        "uraiense"
+        "uraiense",
+        "ventaniense"
       ],
       "fundacao": "1951-11-14",
       "ano_fundacao": 1951,
@@ -77523,7 +77944,8 @@
       "wikidata": "Q1803304",
       "artigo": "Verê",
       "gentilicos": [
-        "ulyssense"
+        "ulyssense",
+        "vereense"
       ],
       "fundacao": "1952-12-15",
       "ano_fundacao": 1952,
@@ -77541,7 +77963,8 @@
       "wikidata": "Q2064812",
       "artigo": "Alto Paraíso (Paraná)",
       "gentilicos": [
-        "altamirense"
+        "altamirense",
+        "alto-paraisense"
       ],
       "fundacao": "1977-09-02",
       "ano_fundacao": 1977,
@@ -77559,7 +77982,8 @@
       "wikidata": "Q660697",
       "artigo": "Doutor Ulysses",
       "gentilicos": [
-        "camarguense"
+        "camarguense",
+        "ulyssense"
       ],
       "fundacao": null,
       "ano_fundacao": 1993,
@@ -77649,6 +78073,7 @@
       "wikidata": "Q1637506",
       "artigo": "Abelardo Luz",
       "gentilicos": [
+        "abelardense",
         "abelardo-lusense"
       ],
       "fundacao": "1958-07-27",
@@ -78117,6 +78542,7 @@
       "wikidata": "Q1764948",
       "artigo": "Balneário Barra do Sul",
       "gentilicos": [
+        "barra-sulense",
         "barrassulense"
       ],
       "fundacao": null,
@@ -78171,6 +78597,7 @@
       "wikidata": "Q1815639",
       "artigo": "Barra Bonita (Santa Catarina)",
       "gentilicos": [
+        "barra-bonitense",
         "barrabonitense"
       ],
       "fundacao": "1960-12-19",
@@ -78207,7 +78634,8 @@
       "wikidata": "Q1765028",
       "artigo": "Bela Vista do Toldo",
       "gentilicos": [
-        "bela vistense"
+        "bela vistense",
+        "bela-vistense"
       ],
       "fundacao": "1994-04-16",
       "ano_fundacao": 1994,
@@ -78441,7 +78869,8 @@
       "wikidata": "Q1784745",
       "artigo": "Braço do Trombudo",
       "gentilicos": [
-        "braço trombudense"
+        "braço trombudense",
+        "braço-trombudense"
       ],
       "fundacao": "1991-09-26",
       "ano_fundacao": 1991,
@@ -78567,7 +78996,8 @@
       "wikidata": "Q1112283",
       "artigo": "Capão Alto",
       "gentilicos": [
-        "capão altense"
+        "capão altense",
+        "capão-altense"
       ],
       "fundacao": "1994-09-29",
       "ano_fundacao": 1994,
@@ -78783,6 +79213,7 @@
       "wikidata": "Q1799348",
       "artigo": "Cerro Negro",
       "gentilicos": [
+        "cerro-negrense",
         "cerronegrense"
       ],
       "fundacao": null,
@@ -78873,6 +79304,7 @@
       "wikidata": "Q1758999",
       "artigo": "Cordilheira Alta",
       "gentilicos": [
+        "cordilheira-altense",
         "cordilheiraltense"
       ],
       "fundacao": "1992-03-30",
@@ -78891,8 +79323,8 @@
       "wikidata": "Q1758946",
       "artigo": "Coronel Freitas",
       "gentilicos": [
-        "freitense",
-        "freitano"
+        "freitano",
+        "freitense"
       ],
       "fundacao": null,
       "ano_fundacao": 1961,
@@ -78910,7 +79342,8 @@
       "wikidata": "Q1784467",
       "artigo": "Coronel Martins",
       "gentilicos": [
-        "coronel martiense"
+        "coronel martiense",
+        "coronel-martiense"
       ],
       "fundacao": "1992-03-30",
       "ano_fundacao": 1992,
@@ -79216,7 +79649,8 @@
       "wikidata": "Q1759017",
       "artigo": "Formosa do Sul",
       "gentilicos": [
-        "formoense do sul"
+        "formoense do sul",
+        "formoense-do-sul"
       ],
       "fundacao": "1992-01-09",
       "ano_fundacao": 1992,
@@ -79270,7 +79704,8 @@
       "wikidata": "Q1765020",
       "artigo": "Frei Rogério",
       "gentilicos": [
-        "frei rogeriense"
+        "frei rogeriense",
+        "frei-rogeriense"
       ],
       "fundacao": "1995-07-20",
       "ano_fundacao": 1995,
@@ -80188,7 +80623,8 @@
       "wikidata": "Q1784377",
       "artigo": "Lajeado Grande",
       "gentilicos": [
-        "lajeado grandense"
+        "lajeado grandense",
+        "lajeado-grandense"
       ],
       "fundacao": "1991-12-12",
       "ano_fundacao": 1991,
@@ -80314,8 +80750,8 @@
       "wikidata": "Q1784358",
       "artigo": "Luiz Alves",
       "gentilicos": [
-        "luizalvense",
-        "luiz-alvense"
+        "luiz-alvense",
+        "luizalvense"
       ],
       "fundacao": "1958-07-18",
       "ano_fundacao": 1958,
@@ -80531,6 +80967,7 @@
       "wikidata": "Q1799318",
       "artigo": "Mirim Doce",
       "gentilicos": [
+        "mirim-docense",
         "mirindocense"
       ],
       "fundacao": "1991-09-26",
@@ -80585,6 +81022,7 @@
       "wikidata": "Q1815693",
       "artigo": "Monte Carlo (Santa Catarina)",
       "gentilicos": [
+        "monte-carlense",
         "montecarlense"
       ],
       "fundacao": "1991-09-26",
@@ -80639,6 +81077,7 @@
       "wikidata": "Q1784594",
       "artigo": "Morro Grande",
       "gentilicos": [
+        "morro-grandense",
         "morrograndense"
       ],
       "fundacao": "1992-03-30",
@@ -80693,7 +81132,8 @@
       "wikidata": "Q1758973",
       "artigo": "Nova Itaberaba",
       "gentilicos": [
-        "nova itaberadense"
+        "nova itaberadense",
+        "nova-itaberadense"
       ],
       "fundacao": "1991-09-26",
       "ano_fundacao": 1991,
@@ -80981,6 +81421,7 @@
       "wikidata": "Q1799402",
       "artigo": "Passo de Torres",
       "gentilicos": [
+        "passo-torrense",
         "passotorrense"
       ],
       "fundacao": "1991-09-26",
@@ -80999,6 +81440,7 @@
       "wikidata": "Q1799357",
       "artigo": "Passos Maia",
       "gentilicos": [
+        "passos-maiense",
         "passosmaiense"
       ],
       "fundacao": "1991-12-12",
@@ -81143,7 +81585,8 @@
       "wikidata": "Q2011993",
       "artigo": "Pinhalzinho (Santa Catarina)",
       "gentilicos": [
-        "pinhalense"
+        "pinhalense",
+        "pinhalzinhense"
       ],
       "fundacao": "1961-12-07",
       "ano_fundacao": 1961,
@@ -81197,6 +81640,7 @@
       "wikidata": "Q1758995",
       "artigo": "Planalto Alegre",
       "gentilicos": [
+        "planalto-alegrense",
         "planaltoalegrense"
       ],
       "fundacao": null,
@@ -81251,7 +81695,8 @@
       "wikidata": "Q1777271",
       "artigo": "Ponte Alta do Norte",
       "gentilicos": [
-        "norte pontealtense"
+        "norte pontealtense",
+        "norte-ponte-altense"
       ],
       "fundacao": null,
       "ano_fundacao": null,
@@ -81377,7 +81822,8 @@
       "wikidata": "Q1757828",
       "artigo": "Presidente Getúlio",
       "gentilicos": [
-        "getulense"
+        "getulense",
+        "getuliense"
       ],
       "fundacao": "1904-06-01",
       "ano_fundacao": 1904,
@@ -81539,6 +81985,7 @@
       "wikidata": "Q1784001",
       "artigo": "Rio do Sul",
       "gentilicos": [
+        "rio-sulense",
         "riossulense"
       ],
       "fundacao": "1931-04-15",
@@ -81593,7 +82040,8 @@
       "wikidata": "Q1765047",
       "artigo": "Rio Rufino",
       "gentilicos": [
-        "rio rufinense"
+        "rio rufinense",
+        "rio-rufinense"
       ],
       "fundacao": "1991-12-12",
       "ano_fundacao": 1991,
@@ -81755,6 +82203,7 @@
       "wikidata": "Q2020284",
       "artigo": "Santa Helena (Santa Catarina)",
       "gentilicos": [
+        "santa-helenense",
         "santaelenense"
       ],
       "fundacao": "1992-01-09",
@@ -81971,7 +82420,8 @@
       "wikidata": "Q617155",
       "artigo": "São Domingos (Santa Catarina)",
       "gentilicos": [
-        "dominguense"
+        "dominguense",
+        "são-dominguense"
       ],
       "fundacao": "1962-12-14",
       "ano_fundacao": 1962,
@@ -82368,7 +82818,8 @@
       "wikidata": "Q549349",
       "artigo": "Sul Brasil",
       "gentilicos": [
-        "sul brasilense"
+        "sul brasilense",
+        "sul-brasilense"
       ],
       "fundacao": "1991-09-26",
       "ano_fundacao": 1991,
@@ -82764,6 +83215,7 @@
       "wikidata": "Q609989",
       "artigo": "Vargem Bonita (Santa Catarina)",
       "gentilicos": [
+        "vargem-bonitense",
         "vargembonitense"
       ],
       "fundacao": "1992-03-30",
@@ -82926,7 +83378,8 @@
       "wikidata": "Q2881477",
       "artigo": "Balneário Rincão",
       "gentilicos": [
-        "balneo-rinconense"
+        "balneo-rinconense",
+        "balneorinconense"
       ],
       "fundacao": "2003-10-03",
       "ano_fundacao": 2003,
@@ -83322,6 +83775,7 @@
       "wikidata": "Q1648525",
       "artigo": "Arroio do Sal",
       "gentilicos": [
+        "arroio-salense",
         "arroiossalense"
       ],
       "fundacao": "1988-04-25",
@@ -83628,6 +84082,7 @@
       "wikidata": "Q1112822",
       "artigo": "Barra do Rio Azul",
       "gentilicos": [
+        "barra-azulense",
         "barrazulense"
       ],
       "fundacao": "1992-03-20",
@@ -83772,7 +84227,8 @@
       "wikidata": "Q1803204",
       "artigo": "Boa Vista do Incra",
       "gentilicos": [
-        "boa vistense do incra"
+        "boa vistense do incra",
+        "boa-vistense-do-incra"
       ],
       "fundacao": "1996-04-16",
       "ano_fundacao": 1996,
@@ -83790,6 +84246,7 @@
       "wikidata": "Q1757685",
       "artigo": "Boa Vista do Sul",
       "gentilicos": [
+        "boa-vistense",
         "boavistense"
       ],
       "fundacao": "1995-10-22",
@@ -83808,7 +84265,8 @@
       "wikidata": "Q891720",
       "artigo": "Bom Jesus (Rio Grande do Sul)",
       "gentilicos": [
-        "bom-jesuense"
+        "bom-jesuense",
+        "bonjesuense"
       ],
       "fundacao": "1913-07-16",
       "ano_fundacao": 1913,
@@ -83880,6 +84338,7 @@
       "wikidata": "Q1758759",
       "artigo": "Boqueirão do Leão",
       "gentilicos": [
+        "leo-boqueirense",
         "léo-boqueirense"
       ],
       "fundacao": null,
@@ -84042,6 +84501,7 @@
       "wikidata": "Q957697",
       "artigo": "Cachoeirinha (Rio Grande do Sul)",
       "gentilicos": [
+        "cachoeirense",
         "cachoeirinhense"
       ],
       "fundacao": "1966-05-15",
@@ -84384,7 +84844,8 @@
       "wikidata": "Q645413",
       "artigo": "Canudos do Vale",
       "gentilicos": [
-        "canudense do vale"
+        "canudense do vale",
+        "canudense-do-vale"
       ],
       "fundacao": "1996-04-16",
       "ano_fundacao": 1996,
@@ -84402,7 +84863,8 @@
       "wikidata": "Q765830",
       "artigo": "Capão Bonito do Sul",
       "gentilicos": [
-        "capão bonitense"
+        "capão bonitense",
+        "capão-bonitense"
       ],
       "fundacao": "1996-04-16",
       "ano_fundacao": 1996,
@@ -84672,6 +85134,7 @@
       "wikidata": "Q387167",
       "artigo": "Centenário (Rio Grande do Sul)",
       "gentilicos": [
+        "centenarense",
         "centenariense"
       ],
       "fundacao": "1992-03-20",
@@ -85068,7 +85531,8 @@
       "wikidata": "Q1803215",
       "artigo": "Coronel Pilar",
       "gentilicos": [
-        "coronel pilarense"
+        "coronel pilarense",
+        "coronel-pilarense"
       ],
       "fundacao": "1996-04-16",
       "ano_fundacao": 1996,
@@ -85176,6 +85640,7 @@
       "wikidata": "Q985966",
       "artigo": "Cruz Alta (Rio Grande do Sul)",
       "gentilicos": [
+        "cruz-altense",
         "cruzaltense"
       ],
       "fundacao": null,
@@ -85320,6 +85785,7 @@
       "wikidata": "Q1784275",
       "artigo": "Dois Irmãos das Missões",
       "gentilicos": [
+        "dois-irmãosense",
         "dois-irmãozense"
       ],
       "fundacao": "1992-03-20",
@@ -85806,6 +86272,7 @@
       "wikidata": "Q940700",
       "artigo": "Estrela Velha",
       "gentilicos": [
+        "estrela-velhense",
         "estrelavelhense"
       ],
       "fundacao": "1997-01-01",
@@ -85824,7 +86291,8 @@
       "wikidata": "Q1784295",
       "artigo": "Eugênio de Castro (Rio Grande do Sul)",
       "gentilicos": [
-        "eugenio-castrense"
+        "eugenio-castrense",
+        "eugênio-castrense"
       ],
       "fundacao": "1988-04-29",
       "ano_fundacao": 1988,
@@ -86130,7 +86598,8 @@
       "wikidata": "Q1754588",
       "artigo": "General Câmara",
       "gentilicos": [
-        "camaraense"
+        "camaraense",
+        "camarense"
       ],
       "fundacao": "1881-05-04",
       "ano_fundacao": 1881,
@@ -87030,6 +87499,7 @@
       "wikidata": "Q1785881",
       "artigo": "Lagoa Bonita do Sul",
       "gentilicos": [
+        "lago-bonitense",
         "lagobonitense"
       ],
       "fundacao": "1996-04-16",
@@ -87048,7 +87518,8 @@
       "wikidata": "Q1774445",
       "artigo": "Lagoão",
       "gentilicos": [
-        "lagoense"
+        "lagoense",
+        "lagonense"
       ],
       "fundacao": "1988-04-20",
       "ano_fundacao": 1988,
@@ -87552,6 +88023,7 @@
       "wikidata": "Q985495",
       "artigo": "Monte Alegre dos Campos",
       "gentilicos": [
+        "monte-alegrense",
         "montealegrense"
       ],
       "fundacao": "1995-12-28",
@@ -87660,6 +88132,7 @@
       "wikidata": "Q749214",
       "artigo": "Morro Reuter",
       "gentilicos": [
+        "morro-reutense",
         "morroreutense"
       ],
       "fundacao": "1992-03-20",
@@ -88056,6 +88529,7 @@
       "wikidata": "Q985571",
       "artigo": "Nova Santa Rita (Rio Grande do Sul)",
       "gentilicos": [
+        "nova-santa-ritense",
         "nova-santaritense"
       ],
       "fundacao": "1992-03-20",
@@ -88434,6 +88908,7 @@
       "wikidata": "Q2007799",
       "artigo": "Paulo Bento",
       "gentilicos": [
+        "paulo-bentense",
         "paulobentense"
       ],
       "fundacao": "1996-04-16",
@@ -88470,7 +88945,8 @@
       "wikidata": "Q1785825",
       "artigo": "Pedras Altas",
       "gentilicos": [
-        "pedras altense"
+        "pedras altense",
+        "pedras-altense"
       ],
       "fundacao": "1999-09-28",
       "ano_fundacao": 1999,
@@ -88650,7 +89126,8 @@
       "wikidata": "Q10349880",
       "artigo": "Pinto Bandeira",
       "gentilicos": [
-        "pinto bandeirense"
+        "pinto bandeirense",
+        "pinto-bandeirense"
       ],
       "fundacao": "2013-01-01",
       "ano_fundacao": 2013,
@@ -88722,6 +89199,7 @@
       "wikidata": "Q538120",
       "artigo": "Poço das Antas",
       "gentilicos": [
+        "poço-antense",
         "poçoantense"
       ],
       "fundacao": "1988-05-12",
@@ -88902,6 +89380,7 @@
       "wikidata": "Q224690",
       "artigo": "Presidente Lucena",
       "gentilicos": [
+        "lucenense",
         "lucinense"
       ],
       "fundacao": "1992-03-20",
@@ -88992,6 +89471,7 @@
       "wikidata": "Q596343",
       "artigo": "Quatro Irmãos",
       "gentilicos": [
+        "quatro-irmanense",
         "quatroirmanense"
       ],
       "fundacao": "1996-04-16",
@@ -89803,7 +90283,8 @@
       "wikidata": "Q385327",
       "artigo": "São Borja",
       "gentilicos": [
-        "são borjense"
+        "são borjense",
+        "são-borjense"
       ],
       "fundacao": "1682-10-10",
       "ano_fundacao": 1682,
@@ -90595,6 +91076,7 @@
       "wikidata": "Q533379",
       "artigo": "Senador Salgado Filho",
       "gentilicos": [
+        "salgado-filhense",
         "salgadofilhense"
       ],
       "fundacao": "1995-12-29",
@@ -90739,7 +91221,8 @@
       "wikidata": "Q1757698",
       "artigo": "Silveira Martins",
       "gentilicos": [
-        "sillveirense"
+        "sillveirense",
+        "silveirense"
       ],
       "fundacao": "1987-12-11",
       "ano_fundacao": 1987,
@@ -90973,6 +91456,7 @@
       "wikidata": "Q1750218",
       "artigo": "Terra de Areia",
       "gentilicos": [
+        "terra-areense",
         "terrareense"
       ],
       "fundacao": "1988-04-13",
@@ -91135,7 +91619,8 @@
       "wikidata": "Q1750024",
       "artigo": "Três Cachoeiras",
       "gentilicos": [
-        "três cachoeirense"
+        "três cachoeirense",
+        "três-cachoeirense"
       ],
       "fundacao": "1988-04-29",
       "ano_fundacao": 1988,
@@ -91495,6 +91980,7 @@
       "wikidata": "Q594012",
       "artigo": "Vale Verde (Rio Grande do Sul)",
       "gentilicos": [
+        "vale-verdense",
         "valeverdense"
       ],
       "fundacao": "1995-12-28",
@@ -91765,6 +92251,7 @@
       "wikidata": "Q1754351",
       "artigo": "Vila Nova do Sul",
       "gentilicos": [
+        "vila-novense",
         "vilanovense"
       ],
       "fundacao": "1992-03-20",
@@ -92107,6 +92594,7 @@
       "wikidata": "Q1796657",
       "artigo": "Batayporã",
       "gentilicos": [
+        "bataiporaense",
         "bataiporãense"
       ],
       "fundacao": "1963-11-12",
@@ -92233,6 +92721,7 @@
       "wikidata": "Q168929",
       "artigo": "Campo Grande (Mato Grosso do Sul)",
       "gentilicos": [
+        "augusto-severense",
         "campo-grandense"
       ],
       "fundacao": null,
@@ -92323,7 +92812,8 @@
       "wikidata": "Q1806310",
       "artigo": "Coronel Sapucaia",
       "gentilicos": [
-        "sapucaense"
+        "sapucaense",
+        "sapucaiense"
       ],
       "fundacao": "1985-12-31",
       "ano_fundacao": 1985,
@@ -92863,6 +93353,7 @@
       "wikidata": "Q1806336",
       "artigo": "Nova Alvorada do Sul",
       "gentilicos": [
+        "nova-alvoradense",
         "novalvoradense"
       ],
       "fundacao": "1991-10-27",
@@ -93151,7 +93642,8 @@
       "wikidata": "Q1794989",
       "artigo": "Sete Quedas",
       "gentilicos": [
-        "selvirense"
+        "selvirense",
+        "sete-quedense"
       ],
       "fundacao": "1980-05-13",
       "ano_fundacao": 1980,
@@ -93313,7 +93805,7 @@
       "wikidata": "Q507567",
       "artigo": "Acorizal",
       "gentilicos": [
-        "acorizalense"
+        "acorizano"
       ],
       "fundacao": "1953-12-12",
       "ano_fundacao": 1953,
@@ -93331,7 +93823,7 @@
       "wikidata": "Q1988205",
       "artigo": "Água Boa (Mato Grosso)",
       "gentilicos": [
-        "aguaboense"
+        "água-boense"
       ],
       "fundacao": "1979-12-26",
       "ano_fundacao": 1979,
@@ -93367,7 +93859,7 @@
       "wikidata": "Q22067364",
       "artigo": "Alto Araguaia",
       "gentilicos": [
-        "alto-araguaiense"
+        "araguaiense"
       ],
       "fundacao": "1938-10-26",
       "ano_fundacao": 1938,
@@ -93385,7 +93877,7 @@
       "wikidata": "Q612610",
       "artigo": "Alto Boa Vista",
       "gentilicos": [
-        "alto boavistense"
+        "alto-boa-vistense"
       ],
       "fundacao": "1991-12-19",
       "ano_fundacao": 1991,
@@ -93565,7 +94057,7 @@
       "wikidata": "Q1806364",
       "artigo": "Barão de Melgaço",
       "gentilicos": [
-        "melgacense"
+        "melgaciano"
       ],
       "fundacao": "1953-12-12",
       "ano_fundacao": 1953,
@@ -93637,7 +94129,7 @@
       "wikidata": "Q2012959",
       "artigo": "Bom Jesus do Araguaia",
       "gentilicos": [
-        "bom jesusense do araguaia"
+        "bom-jesuense"
       ],
       "fundacao": "1999-09-29",
       "ano_fundacao": 1999,
@@ -93745,7 +94237,7 @@
       "wikidata": "Q1805540",
       "artigo": "Campos de Júlio",
       "gentilicos": [
-        "campo juliense"
+        "campo-juliense"
       ],
       "fundacao": "1994-11-28",
       "ano_fundacao": 1994,
@@ -93997,7 +94489,8 @@
       "wikidata": "Q170762",
       "artigo": "Cuiabá",
       "gentilicos": [
-        "cuiabano"
+        "cuiabano",
+        "papa-peixes"
       ],
       "fundacao": "1719-04-08",
       "ano_fundacao": 1719,
@@ -94033,7 +94526,7 @@
       "wikidata": "Q1847425",
       "artigo": "Denise (Mato Grosso)",
       "gentilicos": [
-        "denisense"
+        "denisiense"
       ],
       "fundacao": "1982-05-06",
       "ano_fundacao": 1982,
@@ -94124,7 +94617,7 @@
       "wikidata": "Q1805569",
       "artigo": "Gaúcha do Norte",
       "gentilicos": [
-        "gaúcho-nortense"
+        "gauchense-do-norte"
       ],
       "fundacao": "1995-11-14",
       "ano_fundacao": 1995,
@@ -94142,7 +94635,7 @@
       "wikidata": "Q548635",
       "artigo": "General Carneiro (Mato Grosso)",
       "gentilicos": [
-        "generalcarneirense"
+        "carneirense"
       ],
       "fundacao": "1958-11-18",
       "ano_fundacao": 1958,
@@ -94448,7 +94941,7 @@
       "wikidata": "Q2012618",
       "artigo": "Lucas do Rio Verde",
       "gentilicos": [
-        "luverdense"
+        "luquense"
       ],
       "fundacao": "1988-08-05",
       "ano_fundacao": 1988,
@@ -94484,7 +94977,7 @@
       "wikidata": "Q732088",
       "artigo": "Vila Bela da Santíssima Trindade",
       "gentilicos": [
-        "vilabelense"
+        "vila-belense"
       ],
       "fundacao": "1752-03-19",
       "ano_fundacao": 1752,
@@ -94574,7 +95067,7 @@
       "wikidata": "Q1805662",
       "artigo": "Nortelândia",
       "gentilicos": [
-        "nortelândense"
+        "nortelandense"
       ],
       "fundacao": "1953-12-16",
       "ano_fundacao": 1953,
@@ -94610,7 +95103,7 @@
       "wikidata": "Q515107",
       "artigo": "Nova Bandeirantes",
       "gentilicos": [
-        "nova bandeirantense"
+        "nova-bandeirantense"
       ],
       "fundacao": "1991-12-20",
       "ano_fundacao": 1991,
@@ -94646,7 +95139,7 @@
       "wikidata": "Q744302",
       "artigo": "Nova Lacerda",
       "gentilicos": [
-        "nova-lacerdense"
+        "novo-lacerdense"
       ],
       "fundacao": "1995-12-26",
       "ano_fundacao": 1995,
@@ -94664,7 +95157,7 @@
       "wikidata": "Q2012034",
       "artigo": "Nova Santa Helena",
       "gentilicos": [
-        "santa-helenense"
+        "nova-santa-helenense"
       ],
       "fundacao": null,
       "ano_fundacao": 2000,
@@ -94736,7 +95229,7 @@
       "wikidata": "Q2103607",
       "artigo": "Nova Olímpia (Mato Grosso)",
       "gentilicos": [
-        "nova olímpiense"
+        "nova-olimpiense"
       ],
       "fundacao": "1986-05-13",
       "ano_fundacao": 1986,
@@ -94754,7 +95247,7 @@
       "wikidata": "Q1806494",
       "artigo": "Nova Ubiratã",
       "gentilicos": [
-        "nova ubiratãense"
+        "novo-ubirataense"
       ],
       "fundacao": "1995-11-30",
       "ano_fundacao": 1995,
@@ -94772,7 +95265,7 @@
       "wikidata": "Q1806546",
       "artigo": "Nova Xavantina",
       "gentilicos": [
-        "nova xavantinense"
+        "nova-xavantinense"
       ],
       "fundacao": "1980-03-03",
       "ano_fundacao": 1980,
@@ -94844,7 +95337,7 @@
       "wikidata": "Q1805645",
       "artigo": "Paranaíta",
       "gentilicos": [
-        "paranaitence"
+        "paranaitense"
       ],
       "fundacao": "1986-05-13",
       "ano_fundacao": 1986,
@@ -94899,7 +95392,7 @@
       "wikidata": "Q1857809",
       "artigo": "Pedra Preta (Mato Grosso)",
       "gentilicos": [
-        "pedrapretense"
+        "pedra-pretense"
       ],
       "fundacao": "1976-05-13",
       "ano_fundacao": 1976,
@@ -94935,7 +95428,7 @@
       "wikidata": "Q1806584",
       "artigo": "Planalto da Serra",
       "gentilicos": [
-        "planaltenses-da-serra"
+        "planaltense-da-serra"
       ],
       "fundacao": "1991-12-20",
       "ano_fundacao": 1991,
@@ -95007,7 +95500,6 @@
       "wikidata": "Q2011952",
       "artigo": "Pontes e Lacerda",
       "gentilicos": [
-        "pontes-lacerdense",
         "lacerdense"
       ],
       "fundacao": "1979-12-29",
@@ -95044,7 +95536,7 @@
       "wikidata": "Q928704",
       "artigo": "Porto dos Gaúchos",
       "gentilicos": [
-        "porto gauchense"
+        "porto-gauchense"
       ],
       "fundacao": "1963-11-11",
       "ano_fundacao": 1963,
@@ -95080,7 +95572,7 @@
       "wikidata": "Q738627",
       "artigo": "Porto Estrela",
       "gentilicos": [
-        "portoestrelense"
+        "porto-estrelense"
       ],
       "fundacao": "1991-12-20",
       "ano_fundacao": 1991,
@@ -95097,7 +95589,10 @@
       "regiao": "Centro-Oeste",
       "wikidata": "Q1920318",
       "artigo": "Poxoréu",
-      "gentilicos": [],
+      "gentilicos": [
+        "poxoreano",
+        "poxorense"
+      ],
       "fundacao": "1938-10-26",
       "ano_fundacao": 1938,
       "aniversario_dia": null,
@@ -95240,7 +95735,7 @@
       "wikidata": "Q1805671",
       "artigo": "Santa Carmem",
       "gentilicos": [
-        "carmense"
+        "santa-carmense"
       ],
       "fundacao": "1991-12-19",
       "ano_fundacao": 1991,
@@ -95348,7 +95843,7 @@
       "wikidata": "Q2012042",
       "artigo": "Rondolândia",
       "gentilicos": [
-        "rondolandinense"
+        "rondolandense"
       ],
       "fundacao": "1998-01-28",
       "ano_fundacao": 1998,
@@ -95547,7 +96042,7 @@
       "wikidata": "Q2065364",
       "artigo": "Serra Nova Dourada",
       "gentilicos": [
-        "serra douradense"
+        "serra-douradense"
       ],
       "fundacao": "1999-09-29",
       "ano_fundacao": 1999,
@@ -95655,7 +96150,7 @@
       "wikidata": "Q2012207",
       "artigo": "Terra Nova do Norte",
       "gentilicos": [
-        "terranovense"
+        "terra-novense"
       ],
       "fundacao": "1986-05-13",
       "ano_fundacao": 1986,
@@ -95709,7 +96204,7 @@
       "wikidata": "Q1805536",
       "artigo": "União do Sul",
       "gentilicos": [
-        "união sulense"
+        "união-sulense"
       ],
       "fundacao": "1995-12-21",
       "ano_fundacao": 1995,
@@ -95781,7 +96276,7 @@
       "wikidata": "Q22067275",
       "artigo": "Vila Rica (Mato Grosso)",
       "gentilicos": [
-        "vilariquense"
+        "vila-riquense"
       ],
       "fundacao": null,
       "ano_fundacao": 1986,
@@ -95817,7 +96312,7 @@
       "wikidata": "Q665638",
       "artigo": "Nova Marilândia",
       "gentilicos": [
-        "nova marilandense"
+        "nova-marilandense"
       ],
       "fundacao": "1991-12-19",
       "ano_fundacao": 1991,
@@ -95853,7 +96348,7 @@
       "wikidata": "Q960834",
       "artigo": "Nova Monte Verde",
       "gentilicos": [
-        "monteverdense"
+        "nova-monte-verdense"
       ],
       "fundacao": "1991-12-20",
       "ano_fundacao": 1991,
@@ -95979,7 +96474,8 @@
       "wikidata": "Q249830",
       "artigo": "Águas Lindas de Goiás",
       "gentilicos": [
-        "águas lindense"
+        "águas lindense",
+        "águas-lindense"
       ],
       "fundacao": null,
       "ano_fundacao": 1995,
@@ -96033,7 +96529,8 @@
       "wikidata": "Q443489",
       "artigo": "Alto Horizonte",
       "gentilicos": [
-        "alto horizontino"
+        "alto horizontino",
+        "alto-horizontino"
       ],
       "fundacao": "1991-01-16",
       "ano_fundacao": 1991,
@@ -96213,6 +96710,7 @@
       "wikidata": "Q1795248",
       "artigo": "Aparecida do Rio Doce",
       "gentilicos": [
+        "rio-docense",
         "riodocense"
       ],
       "fundacao": "1991-01-16",
@@ -96663,6 +97161,7 @@
       "wikidata": "Q1008207",
       "artigo": "Cachoeira Dourada (Goiás)",
       "gentilicos": [
+        "cachoeira-douradense",
         "cachoeirense-do-sul"
       ],
       "fundacao": "1982-05-14",
@@ -96825,6 +97324,7 @@
       "wikidata": "Q989794",
       "artigo": "Campo Limpo de Goiás",
       "gentilicos": [
+        "campo-limpense",
         "campolimpense"
       ],
       "fundacao": null,
@@ -97257,7 +97757,8 @@
       "wikidata": "Q1008292",
       "artigo": "Davinópolis (Goiás)",
       "gentilicos": [
-        "davinopolino"
+        "davinopolino",
+        "davinopolitano"
       ],
       "fundacao": "1963-11-14",
       "ano_fundacao": 1963,
@@ -97347,7 +97848,8 @@
       "wikidata": "Q940568",
       "artigo": "Estrela do Norte (Goiás)",
       "gentilicos": [
-        "estrela-nortense"
+        "estrela-nortense",
+        "estrelense"
       ],
       "fundacao": "1958-11-14",
       "ano_fundacao": 1958,
@@ -97491,7 +97993,8 @@
       "wikidata": "Q986500",
       "artigo": "Divinópolis de Goiás",
       "gentilicos": [
-        "dioramense"
+        "dioramense",
+        "divinopolino"
       ],
       "fundacao": null,
       "ano_fundacao": 1958,
@@ -98229,6 +98732,7 @@
       "wikidata": "Q1008360",
       "artigo": "Jussara (Goiás)",
       "gentilicos": [
+        "jussarense",
         "jussariano"
       ],
       "fundacao": null,
@@ -98247,6 +98751,7 @@
       "wikidata": "Q2099571",
       "artigo": "Lagoa Santa (Goiás)",
       "gentilicos": [
+        "lagoa-santense",
         "lagoense"
       ],
       "fundacao": "1997-07-21",
@@ -98643,7 +99148,8 @@
       "wikidata": "Q1806898",
       "artigo": "Mutunópolis",
       "gentilicos": [
-        "mutunopolino"
+        "mutunopolino",
+        "mutunopolitano"
       ],
       "fundacao": null,
       "ano_fundacao": 1958,
@@ -98787,7 +99293,8 @@
       "wikidata": "Q1806822",
       "artigo": "Nova Iguaçu de Goiás",
       "gentilicos": [
-        "nova iguaçuense"
+        "nova iguaçuense",
+        "nova-iguaçuense"
       ],
       "fundacao": null,
       "ano_fundacao": 1991,
@@ -98823,7 +99330,8 @@
       "wikidata": "Q1004221",
       "artigo": "Nova Veneza (Goiás)",
       "gentilicos": [
-        "nova-venezino"
+        "nova-venezino",
+        "veneziano"
       ],
       "fundacao": null,
       "ano_fundacao": 1924,
@@ -99201,7 +99709,8 @@
       "wikidata": "Q987688",
       "artigo": "Pires do Rio",
       "gentilicos": [
-        "piresino"
+        "piresino",
+        "pirestino"
       ],
       "fundacao": "1922-11-09",
       "ano_fundacao": 1922,
@@ -99544,6 +100053,7 @@
       "wikidata": "Q2077884",
       "artigo": "Santa Isabel (Goiás)",
       "gentilicos": [
+        "isabelense",
         "santa-isabelense"
       ],
       "fundacao": "1982-05-14",
@@ -99706,7 +100216,8 @@
       "wikidata": "Q1025764",
       "artigo": "São Domingos (Goiás)",
       "gentilicos": [
-        "dominicano"
+        "dominicano",
+        "são-dominguense"
       ],
       "fundacao": "1854-10-14",
       "ano_fundacao": 1854,
@@ -99760,7 +100271,8 @@
       "wikidata": "Q1794344",
       "artigo": "São João da Paraúna",
       "gentilicos": [
-        "franciscano"
+        "franciscano",
+        "joanino"
       ],
       "fundacao": null,
       "ano_fundacao": null,
@@ -100264,6 +100776,7 @@
       "wikidata": "Q1025753",
       "artigo": "Vila Boa (Goiás)",
       "gentilicos": [
+        "vila-boense",
         "vilaboense"
       ],
       "fundacao": "1993-01-01",
@@ -100299,7 +100812,9 @@
       "regiao": "Centro-Oeste",
       "wikidata": "Q2844",
       "artigo": "Brasília",
-      "gentilicos": [],
+      "gentilicos": [
+        "brasiliense"
+      ],
       "fundacao": "1960-04-21",
       "ano_fundacao": 1960,
       "aniversario_dia": null,
