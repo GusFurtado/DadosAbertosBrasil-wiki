@@ -3,12 +3,12 @@
   "dataset": "governadores",
   "descricao": "Governadores em exercício nas 27 unidades federativas.",
   "licenca": "CC BY-SA 4.0 (conteúdo derivado da Wikipedia)",
-  "gerado_em": "2026-11-16T19:37:04Z",
+  "gerado_em": "2026-12-07T22:53:29Z",
   "fontes": [
     {
       "titulo": "Lista de governadores das unidades federativas do Brasil",
-      "url": "https://pt.wikipedia.org/w/index.php?oldid=73397498",
-      "revid": 73397498,
+      "url": "https://pt.wikipedia.org/w/index.php?oldid=73653556",
+      "revid": 73653556,
       "consulta": null
     }
   ],
@@ -27,15 +27,15 @@
     },
     {
       "uf": "AL",
-      "nome": "Paulo Dantas",
-      "artigo": "Paulo Dantas",
+      "nome": "Marcelo Victor",
+      "artigo": "Marcelo Victor",
       "interino": false,
       "partido": "Movimento Democrático Brasileiro",
       "partido_sigla": "MDB",
-      "mandato_inicio": "2022-05-15",
+      "mandato_inicio": "2026-12-06",
       "mandato_fim": "2027-01-06",
-      "ano_eleicao": 2022,
-      "vice_governador": "Ronaldo Lessa"
+      "ano_eleicao": null,
+      "vice_governador": null
     },
     {
       "uf": "AM",
