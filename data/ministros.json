@@ -3,12 +3,13 @@
   "dataset": "ministros",
   "descricao": "Ministros e titulares de órgãos com status de ministério do governo federal atual, com histórico.",
   "licenca": "CC BY-SA 4.0 (conteúdo derivado da Wikipedia)",
-  "gerado_em": "2026-10-19T17:08:18Z",
+  "gerado_em": "2026-12-07T22:53:41Z",
   "fontes": [
     {
       "titulo": "Lista de membros do gabinete de Lula (2023–presente)",
-      "revid": 73046180,
-      "url": "https://pt.wikipedia.org/w/index.php?oldid=73046180"
+      "url": "https://pt.wikipedia.org/w/index.php?oldid=73632208",
+      "revid": 73632208,
+      "consulta": null
     }
   ],
   "dados": [
@@ -102,7 +103,7 @@
       "orgao_artigo": "Ministério das Cidades",
       "tipo": "Ministério",
       "nome": "Vladimir Lima",
-      "artigo": null,
+      "artigo": "Vladimir Lima",
       "interino": false,
       "partido_sigla": null,
       "uf_origem": null,
@@ -326,7 +327,7 @@
       "orgao_artigo": "Ministério dos Direitos Humanos e da Cidadania",
       "tipo": "Ministério",
       "nome": "Janine Mello",
-      "artigo": null,
+      "artigo": "Janine Mello",
       "interino": false,
       "partido_sigla": null,
       "uf_origem": null,
@@ -718,7 +719,7 @@
       "orgao_artigo": "Ministério da Pesca e Aquicultura",
       "tipo": "Ministério",
       "nome": "Rivetla Edipo Cruz",
-      "artigo": null,
+      "artigo": "Edipo Araujo",
       "interino": false,
       "partido_sigla": null,
       "uf_origem": null,
@@ -746,7 +747,7 @@
       "orgao_artigo": "Ministério do Planejamento e Orçamento",
       "tipo": "Ministério",
       "nome": "Bruno Moretti",
-      "artigo": null,
+      "artigo": "Bruno Moretti",
       "interino": false,
       "partido_sigla": null,
       "uf_origem": null,
