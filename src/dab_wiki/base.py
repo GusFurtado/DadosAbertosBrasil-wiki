@@ -131,6 +131,21 @@ class Dataset:
     def validar_conjunto(self, registros: list[Registro]) -> None:
         """Checagens sobre o conjunto inteiro (ex.: 27 UFs). Levanta `ValueError`."""
 
+    def comandos_lacunas(self, brutos: dict) -> list[str]:
+        """Comandos do QuickStatements para o que a Wikipedia tem e o Wikidata não (revisão manual)."""
+
+        return []
+
+    def relatorio_lacunas(self, brutos: dict) -> list[str]:
+        """Linhas legíveis para quem revisa os comandos de `comandos_lacunas` (e o que ficou de fora)."""
+
+        return []
+
+    def revisar(self, comando: str) -> bool:
+        """Se o comando deve ir para revisão manual (`<dataset>_revisar.tsv`) em vez do arquivo principal."""
+
+        return False
+
     # ---------------------------------------------------------------- pipeline
 
     @property

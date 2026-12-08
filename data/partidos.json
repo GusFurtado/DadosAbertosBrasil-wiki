@@ -3,17 +3,25 @@
   "dataset": "partidos",
   "descricao": "Partidos políticos brasileiros em atividade e extintos, desde o Império.",
   "licenca": "CC BY-SA 4.0 (conteúdo derivado da Wikipedia)",
-  "gerado_em": "2026-10-19T17:10:25Z",
+  "gerado_em": "2026-12-08T19:48:38Z",
   "fontes": [
     {
       "titulo": "Lista de partidos políticos do Brasil",
-      "revid": 73128503,
-      "url": "https://pt.wikipedia.org/w/index.php?oldid=73128503"
+      "url": "https://pt.wikipedia.org/w/index.php?oldid=73630436",
+      "revid": 73630436,
+      "consulta": null
     },
     {
       "titulo": "Lista de partidos políticos brasileiros extintos",
-      "revid": 73231815,
-      "url": "https://pt.wikipedia.org/w/index.php?oldid=73231815"
+      "url": "https://pt.wikipedia.org/w/index.php?oldid=73589495",
+      "revid": 73589495,
+      "consulta": null
+    },
+    {
+      "titulo": "Wikidata",
+      "url": "https://query.wikidata.org/",
+      "revid": null,
+      "consulta": "SELECT ?item ?artigo ?relacao ?outro ?outro_artigo ?outro_nome\nWHERE {\n  ?item wdt:P31/wdt:P279* wd:Q7278 ; wdt:P17 wd:Q155 .\n  ?a schema:about ?item; schema:isPartOf <https://pt.wikipedia.org/>; schema:name ?artigo .\n  OPTIONAL {\n    { ?item wdt:P1366 ?outro . BIND(\"sucessor\" AS ?relacao) }\n    UNION\n    { ?item wdt:P1365 ?outro . BIND(\"antecessor\" AS ?relacao) }\n    OPTIONAL { ?outro rdfs:label ?outro_nome FILTER(LANG(?outro_nome) = \"pt\") }\n    OPTIONAL { ?oa schema:about ?outro; schema:isPartOf <https://pt.wikipedia.org/>; schema:name ?outro_artigo }\n  }\n}"
     }
   ],
   "dados": [
@@ -28,7 +36,9 @@
       "data_criacao": null,
       "data_registro": null,
       "ano_extincao": 1979,
-      "situacao": null
+      "situacao": null,
+      "sucessores": [],
+      "antecessores": []
     },
     {
       "nome": "Ação Libertadora Nacional",
@@ -41,7 +51,9 @@
       "data_criacao": null,
       "data_registro": null,
       "ano_extincao": 1973,
-      "situacao": null
+      "situacao": null,
+      "sucessores": [],
+      "antecessores": []
     },
     {
       "nome": "Movimento Democrático Brasileiro",
@@ -54,7 +66,9 @@
       "data_criacao": null,
       "data_registro": null,
       "ano_extincao": 1979,
-      "situacao": null
+      "situacao": null,
+      "sucessores": [],
+      "antecessores": []
     },
     {
       "nome": "Movimento Revolucionário 8 de Outubro",
@@ -67,7 +81,9 @@
       "data_criacao": null,
       "data_registro": null,
       "ano_extincao": null,
-      "situacao": null
+      "situacao": null,
+      "sucessores": [],
+      "antecessores": []
     },
     {
       "nome": "Partido Comunista Brasileiro",
@@ -80,7 +96,9 @@
       "data_criacao": null,
       "data_registro": null,
       "ano_extincao": null,
-      "situacao": null
+      "situacao": null,
+      "sucessores": [],
+      "antecessores": []
     },
     {
       "nome": "Partido Comunista Brasileiro Revolucionário",
@@ -93,7 +111,9 @@
       "data_criacao": null,
       "data_registro": null,
       "ano_extincao": 1973,
-      "situacao": null
+      "situacao": null,
+      "sucessores": [],
+      "antecessores": []
     },
     {
       "nome": "Partido Comunista Revolucionário",
@@ -106,7 +126,9 @@
       "data_criacao": null,
       "data_registro": null,
       "ano_extincao": 1981,
-      "situacao": null
+      "situacao": null,
+      "sucessores": [],
+      "antecessores": []
     },
     {
       "nome": "Partido Comunista do Brasil",
@@ -119,7 +141,9 @@
       "data_criacao": null,
       "data_registro": null,
       "ano_extincao": null,
-      "situacao": null
+      "situacao": null,
+      "sucessores": [],
+      "antecessores": []
     },
     {
       "nome": "Partido Democrático Republicano",
@@ -132,7 +156,9 @@
       "data_criacao": null,
       "data_registro": null,
       "ano_extincao": 1965,
-      "situacao": "Não logrou registro"
+      "situacao": "Não logrou registro",
+      "sucessores": [],
+      "antecessores": []
     },
     {
       "nome": "Agir",
@@ -145,7 +171,9 @@
       "data_criacao": "1985-07-11",
       "data_registro": "1990-02-22",
       "ano_extincao": null,
-      "situacao": null
+      "situacao": null,
+      "sucessores": [],
+      "antecessores": []
     },
     {
       "nome": "Avante",
@@ -158,7 +186,9 @@
       "data_criacao": "1989-05-15",
       "data_registro": "1994-10-11",
       "ano_extincao": null,
-      "situacao": null
+      "situacao": null,
+      "sucessores": [],
+      "antecessores": []
     },
     {
       "nome": "Cidadania",
@@ -171,7 +201,9 @@
       "data_criacao": "1992-01-26",
       "data_registro": "1992-03-19",
       "ano_extincao": null,
-      "situacao": null
+      "situacao": null,
+      "sucessores": [],
+      "antecessores": []
     },
     {
       "nome": "Democracia Cristã",
@@ -184,7 +216,9 @@
       "data_criacao": "1995-03-30",
       "data_registro": "1997-08-05",
       "ano_extincao": null,
-      "situacao": null
+      "situacao": null,
+      "sucessores": [],
+      "antecessores": []
     },
     {
       "nome": "Democrata",
@@ -197,7 +231,9 @@
       "data_criacao": "2008-09-13",
       "data_registro": "2015-09-29",
       "ano_extincao": null,
-      "situacao": null
+      "situacao": null,
+      "sucessores": [],
+      "antecessores": []
     },
     {
       "nome": "Missão",
@@ -210,7 +246,9 @@
       "data_criacao": "2023-10-17",
       "data_registro": "2025-11-04",
       "ano_extincao": null,
-      "situacao": null
+      "situacao": null,
+      "sucessores": [],
+      "antecessores": []
     },
     {
       "nome": "Mobilização Nacional",
@@ -223,7 +261,9 @@
       "data_criacao": "1984-04-21",
       "data_registro": "1990-10-25",
       "ano_extincao": null,
-      "situacao": null
+      "situacao": null,
+      "sucessores": [],
+      "antecessores": []
     },
     {
       "nome": "Movimento Democrático Brasileiro",
@@ -236,7 +276,9 @@
       "data_criacao": "1980-01-15",
       "data_registro": "1981-06-30",
       "ano_extincao": null,
-      "situacao": null
+      "situacao": null,
+      "sucessores": [],
+      "antecessores": []
     },
     {
       "nome": "Partido Comunista Brasileiro",
@@ -249,7 +291,9 @@
       "data_criacao": "1922-03-25",
       "data_registro": "1996-05-09",
       "ano_extincao": null,
-      "situacao": null
+      "situacao": null,
+      "sucessores": [],
+      "antecessores": []
     },
     {
       "nome": "Partido Comunista do Brasil",
@@ -262,7 +306,9 @@
       "data_criacao": "1962-02-18",
       "data_registro": "1988-06-23",
       "ano_extincao": null,
-      "situacao": null
+      "situacao": null,
+      "sucessores": [],
+      "antecessores": []
     },
     {
       "nome": "Partido Democrático Trabalhista",
@@ -275,7 +321,9 @@
       "data_criacao": "1979-06-17",
       "data_registro": "1981-11-10",
       "ano_extincao": null,
-      "situacao": null
+      "situacao": null,
+      "sucessores": [],
+      "antecessores": []
     },
     {
       "nome": "Partido Liberal",
@@ -288,7 +336,9 @@
       "data_criacao": "2006-10-26",
       "data_registro": "2006-12-19",
       "ano_extincao": null,
-      "situacao": null
+      "situacao": null,
+      "sucessores": [],
+      "antecessores": []
     },
     {
       "nome": "Partido Novo",
@@ -301,7 +351,9 @@
       "data_criacao": "2011-02-12",
       "data_registro": "2015-09-15",
       "ano_extincao": null,
-      "situacao": null
+      "situacao": null,
+      "sucessores": [],
+      "antecessores": []
     },
     {
       "nome": "Partido Renovador Trabalhista Brasileiro",
@@ -314,7 +366,9 @@
       "data_criacao": "1994-11-27",
       "data_registro": "1997-02-18",
       "ano_extincao": null,
-      "situacao": null
+      "situacao": null,
+      "sucessores": [],
+      "antecessores": []
     },
     {
       "nome": "Partido Renovação Democrática",
@@ -327,7 +381,12 @@
       "data_criacao": "2022-10-26",
       "data_registro": "2023-11-09",
       "ano_extincao": null,
-      "situacao": null
+      "situacao": null,
+      "sucessores": [],
+      "antecessores": [
+        "Partido Trabalhista Brasileiro (1979)",
+        "Patriota (Brasil)"
+      ]
     },
     {
       "nome": "Partido Social Democrático",
@@ -340,7 +399,9 @@
       "data_criacao": "2011-03-11",
       "data_registro": "2011-09-27",
       "ano_extincao": null,
-      "situacao": null
+      "situacao": null,
+      "sucessores": [],
+      "antecessores": []
     },
     {
       "nome": "Partido Socialismo e Liberdade",
@@ -353,7 +414,9 @@
       "data_criacao": "2004-07-07",
       "data_registro": "2005-09-15",
       "ano_extincao": null,
-      "situacao": null
+      "situacao": null,
+      "sucessores": [],
+      "antecessores": []
     },
     {
       "nome": "Partido Socialista Brasileiro",
@@ -366,7 +429,9 @@
       "data_criacao": "1985-07-02",
       "data_registro": "1988-07-01",
       "ano_extincao": null,
-      "situacao": null
+      "situacao": null,
+      "sucessores": [],
+      "antecessores": []
     },
     {
       "nome": "Partido Socialista dos Trabalhadores Unificado",
@@ -379,7 +444,9 @@
       "data_criacao": "1994-06-05",
       "data_registro": "1995-12-19",
       "ano_extincao": null,
-      "situacao": null
+      "situacao": null,
+      "sucessores": [],
+      "antecessores": []
     },
     {
       "nome": "Partido Verde",
@@ -392,7 +459,9 @@
       "data_criacao": "1986-01-17",
       "data_registro": "1993-09-30",
       "ano_extincao": null,
-      "situacao": null
+      "situacao": null,
+      "sucessores": [],
+      "antecessores": []
     },
     {
       "nome": "Partido da Causa Operária",
@@ -405,7 +474,9 @@
       "data_criacao": "1995-12-07",
       "data_registro": "1997-09-30",
       "ano_extincao": null,
-      "situacao": null
+      "situacao": null,
+      "sucessores": [],
+      "antecessores": []
     },
     {
       "nome": "Partido da Social Democracia Brasileira",
@@ -418,7 +489,9 @@
       "data_criacao": "1988-06-25",
       "data_registro": "1988-08-24",
       "ano_extincao": null,
-      "situacao": null
+      "situacao": null,
+      "sucessores": [],
+      "antecessores": []
     },
     {
       "nome": "Partido dos Trabalhadores",
@@ -431,7 +504,9 @@
       "data_criacao": "1980-02-10",
       "data_registro": "1982-02-11",
       "ano_extincao": null,
-      "situacao": null
+      "situacao": null,
+      "sucessores": [],
+      "antecessores": []
     },
     {
       "nome": "Podemos",
@@ -444,7 +519,9 @@
       "data_criacao": "1995-05-01",
       "data_registro": "1997-10-02",
       "ano_extincao": null,
-      "situacao": null
+      "situacao": null,
+      "sucessores": [],
+      "antecessores": []
     },
     {
       "nome": "Progressistas",
@@ -457,7 +534,9 @@
       "data_criacao": "1995-08-08",
       "data_registro": "1995-11-16",
       "ano_extincao": null,
-      "situacao": null
+      "situacao": null,
+      "sucessores": [],
+      "antecessores": []
     },
     {
       "nome": "Rede Sustentabilidade",
@@ -470,7 +549,9 @@
       "data_criacao": "2013-02-16",
       "data_registro": "2015-09-22",
       "ano_extincao": null,
-      "situacao": null
+      "situacao": null,
+      "sucessores": [],
+      "antecessores": []
     },
     {
       "nome": "Republicanos",
@@ -483,7 +564,9 @@
       "data_criacao": "2003-12-16",
       "data_registro": "2005-08-25",
       "ano_extincao": null,
-      "situacao": null
+      "situacao": null,
+      "sucessores": [],
+      "antecessores": []
     },
     {
       "nome": "Solidariedade",
@@ -496,7 +579,9 @@
       "data_criacao": "2012-10-25",
       "data_registro": "2013-09-24",
       "ano_extincao": null,
-      "situacao": null
+      "situacao": null,
+      "sucessores": [],
+      "antecessores": []
     },
     {
       "nome": "Unidade Popular",
@@ -509,7 +594,9 @@
       "data_criacao": "2016-06-16",
       "data_registro": "2019-12-10",
       "ano_extincao": null,
-      "situacao": null
+      "situacao": null,
+      "sucessores": [],
+      "antecessores": []
     },
     {
       "nome": "União Brasil",
@@ -522,7 +609,9 @@
       "data_criacao": "2021-10-06",
       "data_registro": "2022-02-08",
       "ano_extincao": null,
-      "situacao": null
+      "situacao": null,
+      "sucessores": [],
+      "antecessores": []
     },
     {
       "nome": "Aliança Nacional Libertadora",
@@ -535,7 +624,9 @@
       "data_criacao": null,
       "data_registro": null,
       "ano_extincao": 1937,
-      "situacao": null
+      "situacao": null,
+      "sucessores": [],
+      "antecessores": []
     },
     {
       "nome": "Ação Imperial Patrianovista Brasileira",
@@ -548,7 +639,9 @@
       "data_criacao": null,
       "data_registro": null,
       "ano_extincao": 1937,
-      "situacao": null
+      "situacao": null,
+      "sucessores": [],
+      "antecessores": []
     },
     {
       "nome": "Ação Integralista Brasileira",
@@ -561,7 +654,11 @@
       "data_criacao": null,
       "data_registro": null,
       "ano_extincao": 1937,
-      "situacao": null
+      "situacao": null,
+      "sucessores": [
+        "Partido de Representação Popular"
+      ],
+      "antecessores": []
     },
     {
       "nome": "Frente Negra Brasileira",
@@ -574,7 +671,9 @@
       "data_criacao": null,
       "data_registro": null,
       "ano_extincao": 1937,
-      "situacao": null
+      "situacao": null,
+      "sucessores": [],
+      "antecessores": []
     },
     {
       "nome": "Liga Comunista",
@@ -587,7 +686,9 @@
       "data_criacao": null,
       "data_registro": null,
       "ano_extincao": 1934,
-      "situacao": null
+      "situacao": null,
+      "sucessores": [],
+      "antecessores": []
     },
     {
       "nome": "Liga Comunista Internacionalista",
@@ -600,7 +701,9 @@
       "data_criacao": null,
       "data_registro": null,
       "ano_extincao": 1937,
-      "situacao": null
+      "situacao": null,
+      "sucessores": [],
+      "antecessores": []
     },
     {
       "nome": "Partido Acriano Antiautonomista",
@@ -613,7 +716,9 @@
       "data_criacao": null,
       "data_registro": null,
       "ano_extincao": 1937,
-      "situacao": null
+      "situacao": null,
+      "sucessores": [],
+      "antecessores": []
     },
     {
       "nome": "Partido Aliancista Renovador do Rio de Janeiro",
@@ -626,7 +731,9 @@
       "data_criacao": null,
       "data_registro": null,
       "ano_extincao": 1937,
-      "situacao": null
+      "situacao": null,
+      "sucessores": [],
+      "antecessores": []
     },
     {
       "nome": "Partido Autonomista do Distrito Federal",
@@ -639,7 +746,9 @@
       "data_criacao": null,
       "data_registro": null,
       "ano_extincao": 1937,
-      "situacao": null
+      "situacao": null,
+      "sucessores": [],
+      "antecessores": []
     },
     {
       "nome": "Partido Comunista Brasileiro",
@@ -652,7 +761,9 @@
       "data_criacao": null,
       "data_registro": null,
       "ano_extincao": 1937,
-      "situacao": null
+      "situacao": null,
+      "sucessores": [],
+      "antecessores": []
     },
     {
       "nome": "Partido Constitucional do Pará",
@@ -665,7 +776,9 @@
       "data_criacao": null,
       "data_registro": null,
       "ano_extincao": 1933,
-      "situacao": null
+      "situacao": null,
+      "sucessores": [],
+      "antecessores": []
     },
     {
       "nome": "Partido Constitucionalista",
@@ -678,7 +791,9 @@
       "data_criacao": null,
       "data_registro": null,
       "ano_extincao": null,
-      "situacao": null
+      "situacao": null,
+      "sucessores": [],
+      "antecessores": []
     },
     {
       "nome": "Partido Constitucionalista de Mato Grosso",
@@ -691,7 +806,9 @@
       "data_criacao": null,
       "data_registro": null,
       "ano_extincao": 1933,
-      "situacao": null
+      "situacao": null,
+      "sucessores": [],
+      "antecessores": []
     },
     {
       "nome": "Partido Constitucionalista de São Paulo",
@@ -704,7 +821,9 @@
       "data_criacao": null,
       "data_registro": null,
       "ano_extincao": 1937,
-      "situacao": null
+      "situacao": null,
+      "sucessores": [],
+      "antecessores": []
     },
     {
       "nome": "Partido Democrático Socialista do Distrito Federal",
@@ -717,7 +836,9 @@
       "data_criacao": null,
       "data_registro": null,
       "ano_extincao": 1937,
-      "situacao": null
+      "situacao": null,
+      "sucessores": [],
+      "antecessores": []
     },
     {
       "nome": "Partido Economista Democrático de Alagoas",
@@ -730,7 +851,9 @@
       "data_criacao": null,
       "data_registro": null,
       "ano_extincao": 1937,
-      "situacao": null
+      "situacao": null,
+      "sucessores": [],
+      "antecessores": []
     },
     {
       "nome": "Partido Economista Democrático do Distrito Federal",
@@ -743,7 +866,9 @@
       "data_criacao": null,
       "data_registro": null,
       "ano_extincao": 1937,
-      "situacao": null
+      "situacao": null,
+      "sucessores": [],
+      "antecessores": []
     },
     {
       "nome": "Partido Economista de Pernambuco",
@@ -756,7 +881,9 @@
       "data_criacao": null,
       "data_registro": null,
       "ano_extincao": 1937,
-      "situacao": null
+      "situacao": null,
+      "sucessores": [],
+      "antecessores": []
     },
     {
       "nome": "Partido Economista do Brasil",
@@ -769,7 +896,9 @@
       "data_criacao": null,
       "data_registro": null,
       "ano_extincao": 1933,
-      "situacao": null
+      "situacao": null,
+      "sucessores": [],
+      "antecessores": []
     },
     {
       "nome": "Partido Economista do Rio de Janeiro",
@@ -782,7 +911,9 @@
       "data_criacao": null,
       "data_registro": null,
       "ano_extincao": 1934,
-      "situacao": null
+      "situacao": null,
+      "sucessores": [],
+      "antecessores": []
     },
     {
       "nome": "Partido Evolucionista da Bahia",
@@ -795,7 +926,9 @@
       "data_criacao": null,
       "data_registro": null,
       "ano_extincao": 1937,
-      "situacao": null
+      "situacao": null,
+      "sucessores": [],
+      "antecessores": []
     },
     {
       "nome": "Partido Evolucionista de Mato Grosso",
@@ -808,7 +941,9 @@
       "data_criacao": null,
       "data_registro": null,
       "ano_extincao": 1937,
-      "situacao": null
+      "situacao": null,
+      "sucessores": [],
+      "antecessores": []
     },
     {
       "nome": "Partido Evolucionista do Rio de Janeiro",
@@ -821,7 +956,9 @@
       "data_criacao": null,
       "data_registro": null,
       "ano_extincao": 1937,
-      "situacao": null
+      "situacao": null,
+      "sucessores": [],
+      "antecessores": []
     },
     {
       "nome": "Partido Independente Nove de Julho",
@@ -834,7 +971,9 @@
       "data_criacao": null,
       "data_registro": null,
       "ano_extincao": 1937,
-      "situacao": null
+      "situacao": null,
+      "sucessores": [],
+      "antecessores": []
     },
     {
       "nome": "Partido Liberal Autonomista do Distrito Federal",
@@ -847,7 +986,9 @@
       "data_criacao": null,
       "data_registro": null,
       "ano_extincao": 1937,
-      "situacao": null
+      "situacao": null,
+      "sucessores": [],
+      "antecessores": []
     },
     {
       "nome": "Partido Liberal Carioca",
@@ -860,7 +1001,9 @@
       "data_criacao": null,
       "data_registro": null,
       "ano_extincao": 1937,
-      "situacao": null
+      "situacao": null,
+      "sucessores": [],
+      "antecessores": []
     },
     {
       "nome": "Partido Liberal Catarinense",
@@ -873,7 +1016,9 @@
       "data_criacao": null,
       "data_registro": null,
       "ano_extincao": 1937,
-      "situacao": null
+      "situacao": null,
+      "sucessores": [],
+      "antecessores": []
     },
     {
       "nome": "Partido Liberal Independente",
@@ -886,7 +1031,9 @@
       "data_criacao": null,
       "data_registro": null,
       "ano_extincao": 1937,
-      "situacao": null
+      "situacao": null,
+      "sucessores": [],
+      "antecessores": []
     },
     {
       "nome": "Partido Liberal Mato-Grossense",
@@ -899,7 +1046,9 @@
       "data_criacao": null,
       "data_registro": null,
       "ano_extincao": 1937,
-      "situacao": null
+      "situacao": null,
+      "sucessores": [],
+      "antecessores": []
     },
     {
       "nome": "Partido Liberal Paranaense",
@@ -912,7 +1061,9 @@
       "data_criacao": null,
       "data_registro": null,
       "ano_extincao": 1937,
-      "situacao": null
+      "situacao": null,
+      "sucessores": [],
+      "antecessores": []
     },
     {
       "nome": "Partido Liberal Paulista",
@@ -925,7 +1076,9 @@
       "data_criacao": null,
       "data_registro": null,
       "ano_extincao": 1937,
-      "situacao": null
+      "situacao": null,
+      "sucessores": [],
+      "antecessores": []
     },
     {
       "nome": "Partido Liberal de Pernambuco",
@@ -938,7 +1091,9 @@
       "data_criacao": null,
       "data_registro": null,
       "ano_extincao": 1937,
-      "situacao": null
+      "situacao": null,
+      "sucessores": [],
+      "antecessores": []
     },
     {
       "nome": "Partido Liberal do Amazonas",
@@ -951,7 +1106,9 @@
       "data_criacao": null,
       "data_registro": null,
       "ano_extincao": 1937,
-      "situacao": null
+      "situacao": null,
+      "sucessores": [],
+      "antecessores": []
     },
     {
       "nome": "Partido Liberal do Pará",
@@ -964,7 +1121,9 @@
       "data_criacao": null,
       "data_registro": null,
       "ano_extincao": 1937,
-      "situacao": null
+      "situacao": null,
+      "sucessores": [],
+      "antecessores": []
     },
     {
       "nome": "Partido Liberdade e Trabalho",
@@ -977,7 +1136,9 @@
       "data_criacao": null,
       "data_registro": null,
       "ano_extincao": 1937,
-      "situacao": null
+      "situacao": null,
+      "sucessores": [],
+      "antecessores": []
     },
     {
       "nome": "Partido Libertador",
@@ -990,7 +1151,9 @@
       "data_criacao": null,
       "data_registro": null,
       "ano_extincao": 1937,
-      "situacao": null
+      "situacao": null,
+      "sucessores": [],
+      "antecessores": []
     },
     {
       "nome": "Partido Libertador Carioca",
@@ -1003,7 +1166,9 @@
       "data_criacao": null,
       "data_registro": null,
       "ano_extincao": 1937,
-      "situacao": null
+      "situacao": null,
+      "sucessores": [],
+      "antecessores": []
     },
     {
       "nome": "Partido Libertador Popular Carioca",
@@ -1016,7 +1181,9 @@
       "data_criacao": null,
       "data_registro": null,
       "ano_extincao": 1937,
-      "situacao": null
+      "situacao": null,
+      "sucessores": [],
+      "antecessores": []
     },
     {
       "nome": "Partido Popular da Bahia",
@@ -1029,7 +1196,9 @@
       "data_criacao": null,
       "data_registro": null,
       "ano_extincao": 1937,
-      "situacao": null
+      "situacao": null,
+      "sucessores": [],
+      "antecessores": []
     },
     {
       "nome": "Partido Progressista de Minas Gerais",
@@ -1042,7 +1211,9 @@
       "data_criacao": null,
       "data_registro": null,
       "ano_extincao": 1937,
-      "situacao": null
+      "situacao": null,
+      "sucessores": [],
+      "antecessores": []
     },
     {
       "nome": "Partido Republicano Liberal do Rio Grande do Sul",
@@ -1055,7 +1226,9 @@
       "data_criacao": null,
       "data_registro": null,
       "ano_extincao": 1937,
-      "situacao": null
+      "situacao": null,
+      "sucessores": [],
+      "antecessores": []
     },
     {
       "nome": "Partido Republicano do Maranhão",
@@ -1068,7 +1241,9 @@
       "data_criacao": null,
       "data_registro": null,
       "ano_extincao": 1937,
-      "situacao": null
+      "situacao": null,
+      "sucessores": [],
+      "antecessores": []
     },
     {
       "nome": "Partido Social Democrático da Bahia",
@@ -1081,7 +1256,9 @@
       "data_criacao": null,
       "data_registro": null,
       "ano_extincao": 1937,
-      "situacao": null
+      "situacao": null,
+      "sucessores": [],
+      "antecessores": []
     },
     {
       "nome": "Partido Socialista Brasileiro",
@@ -1094,7 +1271,9 @@
       "data_criacao": null,
       "data_registro": null,
       "ano_extincao": 1937,
-      "situacao": null
+      "situacao": null,
+      "sucessores": [],
+      "antecessores": []
     },
     {
       "nome": "Partido Socialista Proletário do Brasil",
@@ -1107,7 +1286,9 @@
       "data_criacao": null,
       "data_registro": null,
       "ano_extincao": 1937,
-      "situacao": null
+      "situacao": null,
+      "sucessores": [],
+      "antecessores": []
     },
     {
       "nome": "Partido da Lavoura de São Paulo",
@@ -1120,7 +1301,9 @@
       "data_criacao": null,
       "data_registro": null,
       "ano_extincao": 1937,
-      "situacao": null
+      "situacao": null,
+      "sucessores": [],
+      "antecessores": []
     },
     {
       "nome": "Partido da Lavoura do Espirito Santo",
@@ -1133,7 +1316,9 @@
       "data_criacao": null,
       "data_registro": null,
       "ano_extincao": 1937,
-      "situacao": null
+      "situacao": null,
+      "sucessores": [],
+      "antecessores": []
     },
     {
       "nome": "Partido dos Empregados do Comércio da Bahia",
@@ -1146,7 +1331,9 @@
       "data_criacao": null,
       "data_registro": null,
       "ano_extincao": 1937,
-      "situacao": null
+      "situacao": null,
+      "sucessores": [],
+      "antecessores": []
     },
     {
       "nome": "União Republicana Maranhense",
@@ -1159,7 +1346,9 @@
       "data_criacao": null,
       "data_registro": null,
       "ano_extincao": 1937,
-      "situacao": null
+      "situacao": null,
+      "sucessores": [],
+      "antecessores": []
     },
     {
       "nome": "Clube Radical",
@@ -1172,7 +1361,9 @@
       "data_criacao": null,
       "data_registro": null,
       "ano_extincao": 1870,
-      "situacao": null
+      "situacao": null,
+      "sucessores": [],
+      "antecessores": []
     },
     {
       "nome": "Liga Progressista",
@@ -1185,7 +1376,9 @@
       "data_criacao": null,
       "data_registro": null,
       "ano_extincao": 1868,
-      "situacao": null
+      "situacao": null,
+      "sucessores": [],
+      "antecessores": []
     },
     {
       "nome": "Partido Brasileiro",
@@ -1198,7 +1391,9 @@
       "data_criacao": null,
       "data_registro": null,
       "ano_extincao": 1831,
-      "situacao": null
+      "situacao": null,
+      "sucessores": [],
+      "antecessores": []
     },
     {
       "nome": "Partido Conservador (Saquaremas)",
@@ -1211,7 +1406,9 @@
       "data_criacao": null,
       "data_registro": null,
       "ano_extincao": 1889,
-      "situacao": null
+      "situacao": null,
+      "sucessores": [],
+      "antecessores": []
     },
     {
       "nome": "Partido Farroupilha",
@@ -1224,7 +1421,9 @@
       "data_criacao": null,
       "data_registro": null,
       "ano_extincao": 1845,
-      "situacao": null
+      "situacao": null,
+      "sucessores": [],
+      "antecessores": []
     },
     {
       "nome": "Partido Liberal",
@@ -1237,7 +1436,9 @@
       "data_criacao": null,
       "data_registro": null,
       "ano_extincao": 1889,
-      "situacao": null
+      "situacao": null,
+      "sucessores": [],
+      "antecessores": []
     },
     {
       "nome": "Partido Liberal Exaltado\n(Jurujubas)",
@@ -1250,7 +1451,9 @@
       "data_criacao": null,
       "data_registro": null,
       "ano_extincao": 1840,
-      "situacao": null
+      "situacao": null,
+      "sucessores": [],
+      "antecessores": []
     },
     {
       "nome": "Partido Liberal-Radical",
@@ -1263,7 +1466,9 @@
       "data_criacao": null,
       "data_registro": null,
       "ano_extincao": 1831,
-      "situacao": null
+      "situacao": null,
+      "sucessores": [],
+      "antecessores": []
     },
     {
       "nome": "Partido Moderado\n(Ximangos)",
@@ -1276,7 +1481,9 @@
       "data_criacao": null,
       "data_registro": null,
       "ano_extincao": 1840,
-      "situacao": null
+      "situacao": null,
+      "sucessores": [],
+      "antecessores": []
     },
     {
       "nome": "Partido Português",
@@ -1289,7 +1496,9 @@
       "data_criacao": null,
       "data_registro": null,
       "ano_extincao": 1831,
-      "situacao": null
+      "situacao": null,
+      "sucessores": [],
+      "antecessores": []
     },
     {
       "nome": "Partido Regressista",
@@ -1302,7 +1511,9 @@
       "data_criacao": null,
       "data_registro": null,
       "ano_extincao": 1840,
-      "situacao": null
+      "situacao": null,
+      "sucessores": [],
+      "antecessores": []
     },
     {
       "nome": "Partido Republicano Paulista",
@@ -1315,7 +1526,9 @@
       "data_criacao": null,
       "data_registro": null,
       "ano_extincao": 1937,
-      "situacao": null
+      "situacao": null,
+      "sucessores": [],
+      "antecessores": []
     },
     {
       "nome": "Partido Restaurador\n(Caramurus)",
@@ -1328,7 +1541,9 @@
       "data_criacao": null,
       "data_registro": null,
       "ano_extincao": 1834,
-      "situacao": null
+      "situacao": null,
+      "sucessores": [],
+      "antecessores": []
     },
     {
       "nome": "Ação Imperial Patrianovista Brasileira",
@@ -1341,7 +1556,9 @@
       "data_criacao": null,
       "data_registro": null,
       "ano_extincao": 1965,
-      "situacao": null
+      "situacao": null,
+      "sucessores": [],
+      "antecessores": []
     },
     {
       "nome": "Movimento Trabalhista Renovador",
@@ -1354,7 +1571,9 @@
       "data_criacao": null,
       "data_registro": null,
       "ano_extincao": 1965,
-      "situacao": null
+      "situacao": null,
+      "sucessores": [],
+      "antecessores": []
     },
     {
       "nome": "Partido Agrário Nacional",
@@ -1367,7 +1586,9 @@
       "data_criacao": null,
       "data_registro": null,
       "ano_extincao": 1947,
-      "situacao": null
+      "situacao": null,
+      "sucessores": [],
+      "antecessores": []
     },
     {
       "nome": "Partido Comunista Brasileiro",
@@ -1380,7 +1601,9 @@
       "data_criacao": null,
       "data_registro": null,
       "ano_extincao": 1965,
-      "situacao": null
+      "situacao": null,
+      "sucessores": [],
+      "antecessores": []
     },
     {
       "nome": "Partido Democrata Cristão",
@@ -1393,7 +1616,9 @@
       "data_criacao": null,
       "data_registro": null,
       "ano_extincao": 1965,
-      "situacao": null
+      "situacao": null,
+      "sucessores": [],
+      "antecessores": []
     },
     {
       "nome": "Partido Libertador",
@@ -1406,7 +1631,9 @@
       "data_criacao": null,
       "data_registro": null,
       "ano_extincao": 1965,
-      "situacao": null
+      "situacao": null,
+      "sucessores": [],
+      "antecessores": []
     },
     {
       "nome": "Partido Nacional Evolucionista",
@@ -1419,7 +1646,9 @@
       "data_criacao": null,
       "data_registro": null,
       "ano_extincao": 1948,
-      "situacao": null
+      "situacao": null,
+      "sucessores": [],
+      "antecessores": []
     },
     {
       "nome": "Partido Orientador Trabalhista",
@@ -1432,7 +1661,9 @@
       "data_criacao": null,
       "data_registro": null,
       "ano_extincao": 1951,
-      "situacao": null
+      "situacao": null,
+      "sucessores": [],
+      "antecessores": []
     },
     {
       "nome": "Partido Popular Sindicalista",
@@ -1445,7 +1676,9 @@
       "data_criacao": null,
       "data_registro": null,
       "ano_extincao": 1946,
-      "situacao": null
+      "situacao": null,
+      "sucessores": [],
+      "antecessores": []
     },
     {
       "nome": "Partido Republicano",
@@ -1458,7 +1691,9 @@
       "data_criacao": null,
       "data_registro": null,
       "ano_extincao": 1965,
-      "situacao": null
+      "situacao": null,
+      "sucessores": [],
+      "antecessores": []
     },
     {
       "nome": "Partido Republicano Progressista",
@@ -1471,7 +1706,9 @@
       "data_criacao": null,
       "data_registro": null,
       "ano_extincao": 1946,
-      "situacao": null
+      "situacao": null,
+      "sucessores": [],
+      "antecessores": []
     },
     {
       "nome": "Partido Republicano Trabalhista",
@@ -1484,7 +1721,9 @@
       "data_criacao": null,
       "data_registro": null,
       "ano_extincao": 1965,
-      "situacao": null
+      "situacao": null,
+      "sucessores": [],
+      "antecessores": []
     },
     {
       "nome": "Partido Social Democrático",
@@ -1497,7 +1736,9 @@
       "data_criacao": null,
       "data_registro": null,
       "ano_extincao": 1965,
-      "situacao": null
+      "situacao": null,
+      "sucessores": [],
+      "antecessores": []
     },
     {
       "nome": "Partido Social Progressista",
@@ -1510,7 +1751,9 @@
       "data_criacao": null,
       "data_registro": null,
       "ano_extincao": 1965,
-      "situacao": null
+      "situacao": null,
+      "sucessores": [],
+      "antecessores": []
     },
     {
       "nome": "Partido Social Trabalhista",
@@ -1523,7 +1766,9 @@
       "data_criacao": null,
       "data_registro": null,
       "ano_extincao": 1965,
-      "situacao": null
+      "situacao": null,
+      "sucessores": [],
+      "antecessores": []
     },
     {
       "nome": "Partido Socialista Brasileiro",
@@ -1536,7 +1781,9 @@
       "data_criacao": null,
       "data_registro": null,
       "ano_extincao": 1965,
-      "situacao": null
+      "situacao": null,
+      "sucessores": [],
+      "antecessores": []
     },
     {
       "nome": "Partido Socialista Revolucionário",
@@ -1549,7 +1796,9 @@
       "data_criacao": null,
       "data_registro": null,
       "ano_extincao": 1965,
-      "situacao": null
+      "situacao": null,
+      "sucessores": [],
+      "antecessores": []
     },
     {
       "nome": "Partido Trabalhista Brasileiro",
@@ -1562,7 +1811,9 @@
       "data_criacao": null,
       "data_registro": null,
       "ano_extincao": 1965,
-      "situacao": null
+      "situacao": null,
+      "sucessores": [],
+      "antecessores": []
     },
     {
       "nome": "Partido Trabalhista Nacional",
@@ -1575,7 +1826,9 @@
       "data_criacao": null,
       "data_registro": null,
       "ano_extincao": 1965,
-      "situacao": null
+      "situacao": null,
+      "sucessores": [],
+      "antecessores": []
     },
     {
       "nome": "Partido da Boa Vontade",
@@ -1588,7 +1841,9 @@
       "data_criacao": null,
       "data_registro": null,
       "ano_extincao": 1965,
-      "situacao": null
+      "situacao": null,
+      "sucessores": [],
+      "antecessores": []
     },
     {
       "nome": "Partido de Representação Popular",
@@ -1601,7 +1856,11 @@
       "data_criacao": null,
       "data_registro": null,
       "ano_extincao": 1965,
-      "situacao": null
+      "situacao": null,
+      "sucessores": [],
+      "antecessores": [
+        "Ação Integralista Brasileira"
+      ]
     },
     {
       "nome": "União Democrática Nacional",
@@ -1614,7 +1873,9 @@
       "data_criacao": null,
       "data_registro": null,
       "ano_extincao": 1965,
-      "situacao": null
+      "situacao": null,
+      "sucessores": [],
+      "antecessores": []
     },
     {
       "nome": "União Nacional do Trabalho",
@@ -1627,7 +1888,9 @@
       "data_criacao": null,
       "data_registro": null,
       "ano_extincao": 1948,
-      "situacao": null
+      "situacao": null,
+      "sucessores": [],
+      "antecessores": []
     },
     {
       "nome": "Aliança Liberal",
@@ -1640,7 +1903,9 @@
       "data_criacao": null,
       "data_registro": null,
       "ano_extincao": 1930,
-      "situacao": null
+      "situacao": null,
+      "sucessores": [],
+      "antecessores": []
     },
     {
       "nome": "Bloco Operário e Camponês",
@@ -1653,7 +1918,9 @@
       "data_criacao": null,
       "data_registro": null,
       "ano_extincao": 1930,
-      "situacao": null
+      "situacao": null,
+      "sucessores": [],
+      "antecessores": []
     },
     {
       "nome": "Partido Comunista Brasileiro",
@@ -1666,7 +1933,9 @@
       "data_criacao": null,
       "data_registro": null,
       "ano_extincao": 1934,
-      "situacao": null
+      "situacao": null,
+      "sucessores": [],
+      "antecessores": []
     },
     {
       "nome": "Partido Democrático Nacional",
@@ -1679,7 +1948,9 @@
       "data_criacao": null,
       "data_registro": null,
       "ano_extincao": 1937,
-      "situacao": null
+      "situacao": null,
+      "sucessores": [],
+      "antecessores": []
     },
     {
       "nome": "Partido Democrático de São Paulo",
@@ -1692,7 +1963,9 @@
       "data_criacao": null,
       "data_registro": null,
       "ano_extincao": 1934,
-      "situacao": null
+      "situacao": null,
+      "sucessores": [],
+      "antecessores": []
     },
     {
       "nome": "Partido Democrático do Rio de Janeiro",
@@ -1705,7 +1978,9 @@
       "data_criacao": null,
       "data_registro": null,
       "ano_extincao": 1933,
-      "situacao": null
+      "situacao": null,
+      "sucessores": [],
+      "antecessores": []
     },
     {
       "nome": "Partido Federalista do Rio Grande do Sul",
@@ -1718,7 +1993,9 @@
       "data_criacao": null,
       "data_registro": null,
       "ano_extincao": 1928,
-      "situacao": null
+      "situacao": null,
+      "sucessores": [],
+      "antecessores": []
     },
     {
       "nome": "Partido Libertador",
@@ -1731,7 +2008,9 @@
       "data_criacao": null,
       "data_registro": null,
       "ano_extincao": 1937,
-      "situacao": null
+      "situacao": null,
+      "sucessores": [],
+      "antecessores": []
     },
     {
       "nome": "Partido Monarquista de São Paulo",
@@ -1744,7 +2023,9 @@
       "data_criacao": null,
       "data_registro": null,
       "ano_extincao": 1896,
-      "situacao": null
+      "situacao": null,
+      "sucessores": [],
+      "antecessores": []
     },
     {
       "nome": "Partido Municipalista",
@@ -1757,7 +2038,9 @@
       "data_criacao": null,
       "data_registro": null,
       "ano_extincao": 1920,
-      "situacao": null
+      "situacao": null,
+      "sucessores": [],
+      "antecessores": []
     },
     {
       "nome": "Partido Republicano Baiano",
@@ -1770,7 +2053,9 @@
       "data_criacao": null,
       "data_registro": null,
       "ano_extincao": 1937,
-      "situacao": null
+      "situacao": null,
+      "sucessores": [],
+      "antecessores": []
     },
     {
       "nome": "Partido Republicano Catarinense",
@@ -1783,7 +2068,9 @@
       "data_criacao": null,
       "data_registro": null,
       "ano_extincao": 1937,
-      "situacao": null
+      "situacao": null,
+      "sucessores": [],
+      "antecessores": []
     },
     {
       "nome": "Partido Republicano Conservador",
@@ -1796,7 +2083,9 @@
       "data_criacao": null,
       "data_registro": null,
       "ano_extincao": 1930,
-      "situacao": null
+      "situacao": null,
+      "sucessores": [],
+      "antecessores": []
     },
     {
       "nome": "Partido Republicano Democrata da Bahia",
@@ -1809,7 +2098,9 @@
       "data_criacao": null,
       "data_registro": null,
       "ano_extincao": 1934,
-      "situacao": null
+      "situacao": null,
+      "sucessores": [],
+      "antecessores": []
     },
     {
       "nome": "Partido Republicano Federal",
@@ -1822,7 +2113,9 @@
       "data_criacao": null,
       "data_registro": null,
       "ano_extincao": 1898,
-      "situacao": null
+      "situacao": null,
+      "sucessores": [],
+      "antecessores": []
     },
     {
       "nome": "Partido Republicano Fluminense",
@@ -1835,7 +2128,9 @@
       "data_criacao": null,
       "data_registro": null,
       "ano_extincao": 1937,
-      "situacao": null
+      "situacao": null,
+      "sucessores": [],
+      "antecessores": []
     },
     {
       "nome": "Partido Republicano Liberal de Minas Gerais",
@@ -1848,7 +2143,9 @@
       "data_criacao": null,
       "data_registro": null,
       "ano_extincao": 1914,
-      "situacao": null
+      "situacao": null,
+      "sucessores": [],
+      "antecessores": []
     },
     {
       "nome": "Partido Republicano Mineiro",
@@ -1861,7 +2158,9 @@
       "data_criacao": null,
       "data_registro": null,
       "ano_extincao": 1937,
-      "situacao": null
+      "situacao": null,
+      "sucessores": [],
+      "antecessores": []
     },
     {
       "nome": "Partido Republicano Paulista",
@@ -1874,7 +2173,9 @@
       "data_criacao": null,
       "data_registro": null,
       "ano_extincao": 1937,
-      "situacao": null
+      "situacao": null,
+      "sucessores": [],
+      "antecessores": []
     },
     {
       "nome": "Partido Republicano Rio-Grandense",
@@ -1887,7 +2188,9 @@
       "data_criacao": null,
       "data_registro": null,
       "ano_extincao": 1929,
-      "situacao": null
+      "situacao": null,
+      "sucessores": [],
+      "antecessores": []
     },
     {
       "nome": "Partido Republicano de Barreiros",
@@ -1900,7 +2203,9 @@
       "data_criacao": null,
       "data_registro": null,
       "ano_extincao": 1937,
-      "situacao": null
+      "situacao": null,
+      "sucessores": [],
+      "antecessores": []
     },
     {
       "nome": "Democratas",
@@ -1913,7 +2218,11 @@
       "data_criacao": null,
       "data_registro": null,
       "ano_extincao": 2022,
-      "situacao": "Fundiu-se com o PSL para formar o UNIÃO"
+      "situacao": "Fundiu-se com o PSL para formar o UNIÃO",
+      "sucessores": [],
+      "antecessores": [
+        "Partido da Frente Liberal"
+      ]
     },
     {
       "nome": "Partido Brasileiro de Defesa dos Direitos da Mulher",
@@ -1926,7 +2235,9 @@
       "data_criacao": null,
       "data_registro": null,
       "ano_extincao": 1994,
-      "situacao": "Registro Provisório"
+      "situacao": "Registro Provisório",
+      "sucessores": [],
+      "antecessores": []
     },
     {
       "nome": "Partido Brasileiro de Mulheres",
@@ -1939,7 +2250,9 @@
       "data_criacao": null,
       "data_registro": null,
       "ano_extincao": 1990,
-      "situacao": "Sem registro definitivo"
+      "situacao": "Sem registro definitivo",
+      "sucessores": [],
+      "antecessores": []
     },
     {
       "nome": "Partido Comunista",
@@ -1952,7 +2265,9 @@
       "data_criacao": null,
       "data_registro": null,
       "ano_extincao": 1993,
-      "situacao": "Fundado por dissidentes do Partido Popular Socialista (PPS, atual Cidadania)"
+      "situacao": "Fundado por dissidentes do Partido Popular Socialista (PPS, atual Cidadania)",
+      "sucessores": [],
+      "antecessores": []
     },
     {
       "nome": "Partido Comunista Brasileiro",
@@ -1965,7 +2280,9 @@
       "data_criacao": null,
       "data_registro": null,
       "ano_extincao": 1992,
-      "situacao": "Tornou-se o Partido Popular Socialista (PPS), que posteriormente mudou de nome para Cidadania"
+      "situacao": "Tornou-se o Partido Popular Socialista (PPS), que posteriormente mudou de nome para Cidadania",
+      "sucessores": [],
+      "antecessores": []
     },
     {
       "nome": "Partido Comunitário Nacional",
@@ -1978,7 +2295,9 @@
       "data_criacao": null,
       "data_registro": null,
       "ano_extincao": 1992,
-      "situacao": "Fundiu-se com o PDT"
+      "situacao": "Fundiu-se com o PDT",
+      "sucessores": [],
+      "antecessores": []
     },
     {
       "nome": "Partido Comunitário Solidariedade",
@@ -1991,7 +2310,9 @@
       "data_criacao": null,
       "data_registro": null,
       "ano_extincao": 1990,
-      "situacao": "Sem registro definitivo"
+      "situacao": "Sem registro definitivo",
+      "sucessores": [],
+      "antecessores": []
     },
     {
       "nome": "Partido Cívico de Desenvolvimento Nacional",
@@ -2004,7 +2325,9 @@
       "data_criacao": null,
       "data_registro": null,
       "ano_extincao": 1992,
-      "situacao": "Sem registro definitivo"
+      "situacao": "Sem registro definitivo",
+      "sucessores": [],
+      "antecessores": []
     },
     {
       "nome": "Partido Democrata",
@@ -2017,7 +2340,9 @@
       "data_criacao": null,
       "data_registro": null,
       "ano_extincao": 1991,
-      "situacao": "Extinto"
+      "situacao": "Extinto",
+      "sucessores": [],
+      "antecessores": []
     },
     {
       "nome": "Partido Democrata Cristão",
@@ -2030,7 +2355,9 @@
       "data_criacao": null,
       "data_registro": null,
       "ano_extincao": 1993,
-      "situacao": "Fundiu-se com o PDS para formar o PPR"
+      "situacao": "Fundiu-se com o PDS para formar o PPR",
+      "sucessores": [],
+      "antecessores": []
     },
     {
       "nome": "Partido Democrático Independente",
@@ -2043,7 +2370,9 @@
       "data_criacao": null,
       "data_registro": null,
       "ano_extincao": 1986,
-      "situacao": "Extinto"
+      "situacao": "Extinto",
+      "sucessores": [],
+      "antecessores": []
     },
     {
       "nome": "Partido Democrático Nacional",
@@ -2056,7 +2385,9 @@
       "data_criacao": null,
       "data_registro": null,
       "ano_extincao": 1989,
-      "situacao": "Sem registro definitivo"
+      "situacao": "Sem registro definitivo",
+      "sucessores": [],
+      "antecessores": []
     },
     {
       "nome": "Partido Democrático Social",
@@ -2069,7 +2400,9 @@
       "data_criacao": null,
       "data_registro": null,
       "ano_extincao": 1993,
-      "situacao": "Fundido ao PDC para formar o PPR"
+      "situacao": "Fundido ao PDC para formar o PPR",
+      "sucessores": [],
+      "antecessores": []
     },
     {
       "nome": "Partido Ecológico Social",
@@ -2082,7 +2415,9 @@
       "data_criacao": null,
       "data_registro": null,
       "ano_extincao": 1992,
-      "situacao": "Sem registro definitivo"
+      "situacao": "Sem registro definitivo",
+      "sucessores": [],
+      "antecessores": []
     },
     {
       "nome": "Partido Estudantil Brasileiro",
@@ -2095,7 +2430,9 @@
       "data_criacao": null,
       "data_registro": null,
       "ano_extincao": 1990,
-      "situacao": "Sem registro definitivo"
+      "situacao": "Sem registro definitivo",
+      "sucessores": [],
+      "antecessores": []
     },
     {
       "nome": "Partido Geral dos Trabalhadores",
@@ -2108,7 +2445,9 @@
       "data_criacao": null,
       "data_registro": null,
       "ano_extincao": 2003,
-      "situacao": "Incorporado ao PL"
+      "situacao": "Incorporado ao PL",
+      "sucessores": [],
+      "antecessores": []
     },
     {
       "nome": "Partido Humanista",
@@ -2121,7 +2460,9 @@
       "data_criacao": null,
       "data_registro": null,
       "ano_extincao": 1988,
-      "situacao": null
+      "situacao": null,
+      "sucessores": [],
+      "antecessores": []
     },
     {
       "nome": "Partido Humanista Nacional",
@@ -2134,7 +2475,9 @@
       "data_criacao": null,
       "data_registro": null,
       "ano_extincao": 1988,
-      "situacao": "Sem registro definitivo"
+      "situacao": "Sem registro definitivo",
+      "sucessores": [],
+      "antecessores": []
     },
     {
       "nome": "Partido Humanista da Solidariedade",
@@ -2147,7 +2490,9 @@
       "data_criacao": null,
       "data_registro": null,
       "ano_extincao": 2019,
-      "situacao": "Incorporado ao PODE"
+      "situacao": "Incorporado ao PODE",
+      "sucessores": [],
+      "antecessores": []
     },
     {
       "nome": "Partido Liberal",
@@ -2160,7 +2505,9 @@
       "data_criacao": null,
       "data_registro": null,
       "ano_extincao": 2006,
-      "situacao": "Fundiu-se com o PRONA para formar o PR"
+      "situacao": "Fundiu-se com o PRONA para formar o PR",
+      "sucessores": [],
+      "antecessores": []
     },
     {
       "nome": "Partido Liberal Brasileiro",
@@ -2173,7 +2520,9 @@
       "data_criacao": null,
       "data_registro": null,
       "ano_extincao": 1985,
-      "situacao": "Não chegou a disputar alguma eleição"
+      "situacao": "Não chegou a disputar alguma eleição",
+      "sucessores": [],
+      "antecessores": []
     },
     {
       "nome": "Partido Liberal Cristão",
@@ -2186,7 +2535,9 @@
       "data_criacao": null,
       "data_registro": null,
       "ano_extincao": 1990,
-      "situacao": "Sem registro definitivo"
+      "situacao": "Sem registro definitivo",
+      "sucessores": [],
+      "antecessores": []
     },
     {
       "nome": "Partido Liberal Humanista",
@@ -2199,7 +2550,9 @@
       "data_criacao": null,
       "data_registro": null,
       "ano_extincao": 1990,
-      "situacao": "Sem registro definitivo"
+      "situacao": "Sem registro definitivo",
+      "sucessores": [],
+      "antecessores": []
     },
     {
       "nome": "Partido Liberal Progressista",
@@ -2212,7 +2565,9 @@
       "data_criacao": null,
       "data_registro": null,
       "ano_extincao": 1990,
-      "situacao": "Extinto"
+      "situacao": "Extinto",
+      "sucessores": [],
+      "antecessores": []
     },
     {
       "nome": "Partido Liberal Trabalhista",
@@ -2225,7 +2580,9 @@
       "data_criacao": null,
       "data_registro": null,
       "ano_extincao": 1989,
-      "situacao": "Sem registro definitivo"
+      "situacao": "Sem registro definitivo",
+      "sucessores": [],
+      "antecessores": []
     },
     {
       "nome": "Partido Municipalista Brasileiro",
@@ -2238,7 +2595,9 @@
       "data_criacao": null,
       "data_registro": null,
       "ano_extincao": 1989,
-      "situacao": "Registro impugnado por irregularidades"
+      "situacao": "Registro impugnado por irregularidades",
+      "sucessores": [],
+      "antecessores": []
     },
     {
       "nome": "Partido Municipalista Comunitário",
@@ -2251,7 +2610,9 @@
       "data_criacao": null,
       "data_registro": null,
       "ano_extincao": 1986,
-      "situacao": "Extinto"
+      "situacao": "Extinto",
+      "sucessores": [],
+      "antecessores": []
     },
     {
       "nome": "Partido Municipalista Social Democrático",
@@ -2264,7 +2625,9 @@
       "data_criacao": null,
       "data_registro": null,
       "ano_extincao": 1992,
-      "situacao": "Extinto"
+      "situacao": "Extinto",
+      "sucessores": [],
+      "antecessores": []
     },
     {
       "nome": "Partido Nacional dos Aposentados",
@@ -2277,7 +2640,9 @@
       "data_criacao": null,
       "data_registro": null,
       "ano_extincao": 1988,
-      "situacao": "Extinto"
+      "situacao": "Extinto",
+      "sucessores": [],
+      "antecessores": []
     },
     {
       "nome": "Partido Nacional dos Aposentados do Brasil",
@@ -2290,7 +2655,9 @@
       "data_criacao": null,
       "data_registro": null,
       "ano_extincao": 1988,
-      "situacao": "Extinto"
+      "situacao": "Extinto",
+      "sucessores": [],
+      "antecessores": []
     },
     {
       "nome": "Partido Nacionalista",
@@ -2303,7 +2670,9 @@
       "data_criacao": null,
       "data_registro": null,
       "ano_extincao": 1989,
-      "situacao": "Extinto"
+      "situacao": "Extinto",
+      "sucessores": [],
+      "antecessores": []
     },
     {
       "nome": "Partido Nacionalista Democrático",
@@ -2316,7 +2685,9 @@
       "data_criacao": null,
       "data_registro": null,
       "ano_extincao": 1986,
-      "situacao": "Extinto"
+      "situacao": "Extinto",
+      "sucessores": [],
+      "antecessores": []
     },
     {
       "nome": "Partido Nacionalista dos Trabalhadores",
@@ -2329,7 +2700,9 @@
       "data_criacao": null,
       "data_registro": null,
       "ano_extincao": 1990,
-      "situacao": "Extinto, foi reorganizado no PNTB"
+      "situacao": "Extinto, foi reorganizado no PNTB",
+      "sucessores": [],
+      "antecessores": []
     },
     {
       "nome": "Partido Nacionalista dos Trabalhadores Brasileiros",
@@ -2342,7 +2715,9 @@
       "data_criacao": null,
       "data_registro": null,
       "ano_extincao": 1992,
-      "situacao": "Incorporou-se ao PTdoB"
+      "situacao": "Incorporou-se ao PTdoB",
+      "sucessores": [],
+      "antecessores": []
     },
     {
       "nome": "Partido Parlamentarista Nacional",
@@ -2355,7 +2730,9 @@
       "data_criacao": null,
       "data_registro": null,
       "ano_extincao": 1992,
-      "situacao": "Extinto"
+      "situacao": "Extinto",
+      "sucessores": [],
+      "antecessores": []
     },
     {
       "nome": "Partido Popular",
@@ -2368,7 +2745,9 @@
       "data_criacao": null,
       "data_registro": null,
       "ano_extincao": 1982,
-      "situacao": "Fundiu-se ao PMDB"
+      "situacao": "Fundiu-se ao PMDB",
+      "sucessores": [],
+      "antecessores": []
     },
     {
       "nome": "Partido Progressista",
@@ -2381,7 +2760,9 @@
       "data_criacao": null,
       "data_registro": null,
       "ano_extincao": 1995,
-      "situacao": "Fundido ao PPR para formar o PPB (atual Progressistas)"
+      "situacao": "Fundido ao PPR para formar o PPB (atual Progressistas)",
+      "sucessores": [],
+      "antecessores": []
     },
     {
       "nome": "Partido Progressista Reformador",
@@ -2394,7 +2775,9 @@
       "data_criacao": null,
       "data_registro": null,
       "ano_extincao": 1995,
-      "situacao": "Fundido ao PP para formar o PPB (atual Progressistas)"
+      "situacao": "Fundido ao PP para formar o PPB (atual Progressistas)",
+      "sucessores": [],
+      "antecessores": []
     },
     {
       "nome": "Partido Pátria Livre",
@@ -2407,7 +2790,9 @@
       "data_criacao": null,
       "data_registro": null,
       "ano_extincao": 2019,
-      "situacao": "Incorporado ao PCdoB"
+      "situacao": "Incorporado ao PCdoB",
+      "sucessores": [],
+      "antecessores": []
     },
     {
       "nome": "Partido Reformador Trabalhista",
@@ -2420,7 +2805,9 @@
       "data_criacao": null,
       "data_registro": null,
       "ano_extincao": 1986,
-      "situacao": "Extinto"
+      "situacao": "Extinto",
+      "sucessores": [],
+      "antecessores": []
     },
     {
       "nome": "Partido Renovador Progressista",
@@ -2433,7 +2820,9 @@
       "data_criacao": null,
       "data_registro": null,
       "ano_extincao": 1988,
-      "situacao": "Extinto"
+      "situacao": "Extinto",
+      "sucessores": [],
+      "antecessores": []
     },
     {
       "nome": "Partido Republicano Progressista",
@@ -2446,7 +2835,9 @@
       "data_criacao": null,
       "data_registro": null,
       "ano_extincao": 2019,
-      "situacao": "Incorporado ao Patriota"
+      "situacao": "Incorporado ao Patriota",
+      "sucessores": [],
+      "antecessores": []
     },
     {
       "nome": "Partido Republicano da Ordem Social",
@@ -2459,7 +2850,9 @@
       "data_criacao": null,
       "data_registro": null,
       "ano_extincao": 2023,
-      "situacao": "Incorporado ao Solidariedade"
+      "situacao": "Incorporado ao Solidariedade",
+      "sucessores": [],
+      "antecessores": []
     },
     {
       "nome": "Partido Social Cristão",
@@ -2472,7 +2865,9 @@
       "data_criacao": null,
       "data_registro": null,
       "ano_extincao": 2023,
-      "situacao": "Incorporado ao PODE"
+      "situacao": "Incorporado ao PODE",
+      "sucessores": [],
+      "antecessores": []
     },
     {
       "nome": "Partido Social Democrático",
@@ -2485,7 +2880,9 @@
       "data_criacao": null,
       "data_registro": null,
       "ano_extincao": 2003,
-      "situacao": "Incorporou-se ao PTB"
+      "situacao": "Incorporou-se ao PTB",
+      "sucessores": [],
+      "antecessores": []
     },
     {
       "nome": "Partido Social Liberal",
@@ -2498,7 +2895,9 @@
       "data_criacao": null,
       "data_registro": null,
       "ano_extincao": 2022,
-      "situacao": "Fundiu-se com o DEM para formar o UNIÃO"
+      "situacao": "Fundiu-se com o DEM para formar o UNIÃO",
+      "sucessores": [],
+      "antecessores": []
     },
     {
       "nome": "Partido Social Progressista",
@@ -2511,7 +2910,9 @@
       "data_criacao": null,
       "data_registro": null,
       "ano_extincao": 1989,
-      "situacao": "Sem registro definitivo"
+      "situacao": "Sem registro definitivo",
+      "sucessores": [],
+      "antecessores": []
     },
     {
       "nome": "Partido Social Trabalhista",
@@ -2524,7 +2925,9 @@
       "data_criacao": null,
       "data_registro": null,
       "ano_extincao": 1993,
-      "situacao": "Fundiu-se ao PTR em 1993 para formar o PP. Refundado em 1996, incorporou-se ao PL em 2003"
+      "situacao": "Fundiu-se ao PTR em 1993 para formar o PP. Refundado em 1996, incorporou-se ao PL em 2003",
+      "sucessores": [],
+      "antecessores": []
     },
     {
       "nome": "Partido Socialista",
@@ -2537,7 +2940,9 @@
       "data_criacao": null,
       "data_registro": null,
       "ano_extincao": 1989,
-      "situacao": "Extinto"
+      "situacao": "Extinto",
+      "sucessores": [],
+      "antecessores": []
     },
     {
       "nome": "Partido Socialista Agrário e Renovador Trabalhista",
@@ -2550,7 +2955,9 @@
       "data_criacao": null,
       "data_registro": null,
       "ano_extincao": 1989,
-      "situacao": "Incorporado ao PTdoB (atual Avante)"
+      "situacao": "Incorporado ao PTdoB (atual Avante)",
+      "sucessores": [],
+      "antecessores": []
     },
     {
       "nome": "Partido Socialista Unido",
@@ -2563,7 +2970,9 @@
       "data_criacao": null,
       "data_registro": null,
       "ano_extincao": 1990,
-      "situacao": "Incorporou-se ao PTdoB"
+      "situacao": "Incorporou-se ao PTdoB",
+      "sucessores": [],
+      "antecessores": []
     },
     {
       "nome": "Partido Socialista do Brasil",
@@ -2576,7 +2985,9 @@
       "data_criacao": null,
       "data_registro": null,
       "ano_extincao": 1992,
-      "situacao": "Extinto"
+      "situacao": "Extinto",
+      "sucessores": [],
+      "antecessores": []
     },
     {
       "nome": "Partido Tancredista Nacional",
@@ -2589,7 +3000,9 @@
       "data_criacao": null,
       "data_registro": null,
       "ano_extincao": 1989,
-      "situacao": "Renomeado como Partido Trabalhista Nacional em 1986. Extinto definitivamente em 1989"
+      "situacao": "Renomeado como Partido Trabalhista Nacional em 1986. Extinto definitivamente em 1989",
+      "sucessores": [],
+      "antecessores": []
     },
     {
       "nome": "Partido Trabalhista Brasileiro",
@@ -2602,7 +3015,11 @@
       "data_criacao": null,
       "data_registro": null,
       "ano_extincao": 2023,
-      "situacao": "Fundiu-se com o Patriota para formar o PRD"
+      "situacao": "Fundiu-se com o Patriota para formar o PRD",
+      "sucessores": [
+        "Partido Renovação Democrática"
+      ],
+      "antecessores": []
     },
     {
       "nome": "Partido Trabalhista Comunitário",
@@ -2615,7 +3032,9 @@
       "data_criacao": null,
       "data_registro": null,
       "ano_extincao": 1992,
-      "situacao": "Extinto"
+      "situacao": "Extinto",
+      "sucessores": [],
+      "antecessores": []
     },
     {
       "nome": "Partido Trabalhista Renovador",
@@ -2628,7 +3047,9 @@
       "data_criacao": null,
       "data_registro": null,
       "ano_extincao": 1993,
-      "situacao": "Tornou-se o PTRB, após o mesmo fundir-se com o PST para formar o PP"
+      "situacao": "Tornou-se o PTRB, após o mesmo fundir-se com o PST para formar o PP",
+      "sucessores": [],
+      "antecessores": []
     },
     {
       "nome": "Partido Trabalhista Renovador Brasileiro",
@@ -2641,7 +3062,9 @@
       "data_criacao": null,
       "data_registro": null,
       "ano_extincao": 1995,
-      "situacao": "Extinto, posteriormente reorganizado como PRTB"
+      "situacao": "Extinto, posteriormente reorganizado como PRTB",
+      "sucessores": [],
+      "antecessores": []
     },
     {
       "nome": "Partido da Ação Social",
@@ -2654,7 +3077,9 @@
       "data_criacao": null,
       "data_registro": null,
       "ano_extincao": 1990,
-      "situacao": "Sem registro definitivo"
+      "situacao": "Sem registro definitivo",
+      "sucessores": [],
+      "antecessores": []
     },
     {
       "nome": "Partido da Democracia Cristã do Brasil",
@@ -2667,7 +3092,9 @@
       "data_criacao": null,
       "data_registro": null,
       "ano_extincao": 1989,
-      "situacao": "Sem registro definitivo"
+      "situacao": "Sem registro definitivo",
+      "sucessores": [],
+      "antecessores": []
     },
     {
       "nome": "Partido da Frente Socialista",
@@ -2680,7 +3107,9 @@
       "data_criacao": null,
       "data_registro": null,
       "ano_extincao": 1992,
-      "situacao": "Sem registro definitivo"
+      "situacao": "Sem registro definitivo",
+      "sucessores": [],
+      "antecessores": []
     },
     {
       "nome": "Partido da Libertação Proletária",
@@ -2693,7 +3122,9 @@
       "data_criacao": null,
       "data_registro": null,
       "ano_extincao": 1992,
-      "situacao": "Sem registro definitivo"
+      "situacao": "Sem registro definitivo",
+      "sucessores": [],
+      "antecessores": []
     },
     {
       "nome": "Partido da Nova República",
@@ -2706,7 +3137,9 @@
       "data_criacao": null,
       "data_registro": null,
       "ano_extincao": 1988,
-      "situacao": "Extinto"
+      "situacao": "Extinto",
+      "sucessores": [],
+      "antecessores": []
     },
     {
       "nome": "Partido das Reformas Sociais",
@@ -2719,7 +3152,9 @@
       "data_criacao": null,
       "data_registro": null,
       "ano_extincao": 1990,
-      "situacao": "Extinto"
+      "situacao": "Extinto",
+      "sucessores": [],
+      "antecessores": []
     },
     {
       "nome": "Partido de Ação Progressista",
@@ -2732,7 +3167,9 @@
       "data_criacao": null,
       "data_registro": null,
       "ano_extincao": 1990,
-      "situacao": "Sem registro definitivo"
+      "situacao": "Sem registro definitivo",
+      "sucessores": [],
+      "antecessores": []
     },
     {
       "nome": "Partido de Reedificação da Ordem Nacional",
@@ -2745,7 +3182,9 @@
       "data_criacao": null,
       "data_registro": null,
       "ano_extincao": 2006,
-      "situacao": "Fundiu-se ao PL para formar o PR"
+      "situacao": "Fundiu-se ao PL para formar o PR",
+      "sucessores": [],
+      "antecessores": []
     },
     {
       "nome": "Partido do Movimento de Unificação dos Trabalhadores",
@@ -2758,7 +3197,9 @@
       "data_criacao": null,
       "data_registro": null,
       "ano_extincao": 1990,
-      "situacao": "Extinto"
+      "situacao": "Extinto",
+      "sucessores": [],
+      "antecessores": []
     },
     {
       "nome": "Partido do Povo",
@@ -2771,7 +3212,9 @@
       "data_criacao": null,
       "data_registro": null,
       "ano_extincao": 1990,
-      "situacao": "Extinto"
+      "situacao": "Extinto",
+      "sucessores": [],
+      "antecessores": []
     },
     {
       "nome": "Partido do Povo Brasileiro",
@@ -2784,7 +3227,9 @@
       "data_criacao": null,
       "data_registro": null,
       "ano_extincao": 1990,
-      "situacao": "Extinto"
+      "situacao": "Extinto",
+      "sucessores": [],
+      "antecessores": []
     },
     {
       "nome": "Partido do Solidarismo Libertador",
@@ -2797,7 +3242,9 @@
       "data_criacao": null,
       "data_registro": null,
       "ano_extincao": 1990,
-      "situacao": "Sem registro definitivo"
+      "situacao": "Sem registro definitivo",
+      "sucessores": [],
+      "antecessores": []
     },
     {
       "nome": "Partido do Trabalho e da Dedicação e Recompensa",
@@ -2810,7 +3257,9 @@
       "data_criacao": null,
       "data_registro": null,
       "ano_extincao": 2002,
-      "situacao": "Sem registro definitivo"
+      "situacao": "Sem registro definitivo",
+      "sucessores": [],
+      "antecessores": []
     },
     {
       "nome": "Partido dos Aposentados da Nação",
@@ -2823,7 +3272,9 @@
       "data_criacao": null,
       "data_registro": null,
       "ano_extincao": 2006,
-      "situacao": "Incorporado ao PTB"
+      "situacao": "Incorporado ao PTB",
+      "sucessores": [],
+      "antecessores": []
     },
     {
       "nome": "Patriota",
@@ -2836,7 +3287,11 @@
       "data_criacao": null,
       "data_registro": null,
       "ano_extincao": 2023,
-      "situacao": "Fundiu-se com o PTB para formar o PRD"
+      "situacao": "Fundiu-se com o PTB para formar o PRD",
+      "sucessores": [
+        "Partido Renovação Democrática"
+      ],
+      "antecessores": []
     }
   ]
 }

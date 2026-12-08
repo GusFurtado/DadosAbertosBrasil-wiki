@@ -152,6 +152,22 @@
             }
           ],
           "title": "Situacao"
+        },
+        "sucessores": {
+          "items": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "title": "Sucessores",
+          "type": "array"
+        },
+        "antecessores": {
+          "items": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "title": "Antecessores",
+          "type": "array"
         }
       },
       "required": [
@@ -165,7 +181,9 @@
         "data_criacao",
         "data_registro",
         "ano_extincao",
-        "situacao"
+        "situacao",
+        "sucessores",
+        "antecessores"
       ],
       "title": "Partido",
       "type": "object"
