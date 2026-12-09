@@ -1,9 +1,7 @@
-from urllib.parse import unquote
-
 from mwparserfromhell.wikicode import Wikicode
 
 from dab_wiki.base import CODIGOS_UF, REGIOES, Regiao, Registro, SiglaUF
-from dab_wiki.datasets._wikidata import DatasetWikidata, coordenadas, opcional, referencia_wikipedia
+from dab_wiki.datasets._wikidata import DatasetWikidata, arquivo_commons, coordenadas, opcional, referencia_wikipedia
 from dab_wiki.datasets.municipios import comando_gentilico, comando_suspeito, gentilicos_infobox, gentilicos_wikidata
 from dab_wiki.infobox import texto
 from dab_wiki.wikidata import qid
@@ -44,12 +42,6 @@ class UF(Registro):
     lema: str | None
     bandeira: str | None
     brasao: str | None
-
-
-def arquivo_commons(url: str | None) -> str | None:
-    """`http://commons.wikimedia.org/wiki/Special:FilePath/Bandeira%20do%20Acre.svg` → `Bandeira do Acre.svg`."""
-
-    return unquote(url.rsplit("/", 1)[-1]) if url else None
 
 
 class UFs(DatasetWikidata):

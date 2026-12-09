@@ -2,6 +2,7 @@
 
 import re
 from typing import Any, ClassVar
+from urllib.parse import unquote
 
 from mwparserfromhell.wikicode import Wikicode
 
@@ -105,3 +106,9 @@ def referencia_wikipedia(revid: int | None) -> str:
     if revid:
         ref += f'\tS4656\t"https://pt.wikipedia.org/w/index.php?oldid={revid}"'
     return ref
+
+
+def arquivo_commons(url: str | None) -> str | None:
+    """`http://commons.wikimedia.org/wiki/Special:FilePath/Bandeira%20do%20Acre.svg` → `Bandeira do Acre.svg`."""
+
+    return unquote(url.rsplit("/", 1)[-1]) if url else None

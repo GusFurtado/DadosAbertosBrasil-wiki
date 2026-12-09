@@ -187,6 +187,18 @@
           ],
           "title": "Lema"
         },
+        "brasao": {
+          "anyOf": [
+            {
+              "minLength": 1,
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Brasao"
+        },
         "latitude": {
           "anyOf": [
             {
@@ -227,6 +239,7 @@
         "aniversario_dia",
         "aniversario_mes",
         "lema",
+        "brasao",
         "latitude",
         "longitude"
       ],

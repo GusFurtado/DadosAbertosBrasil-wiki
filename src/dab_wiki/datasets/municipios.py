@@ -6,7 +6,7 @@ from mwparserfromhell.wikicode import Wikicode
 from pydantic import Field
 
 from dab_wiki.base import CODIGOS_UF, REGIOES, Regiao, Registro, SiglaUF
-from dab_wiki.datasets._wikidata import DatasetWikidata, coordenadas, opcional, referencia_wikipedia
+from dab_wiki.datasets._wikidata import DatasetWikidata, arquivo_commons, coordenadas, opcional, referencia_wikipedia
 from dab_wiki.infobox import dtlink, texto
 from dab_wiki.tabela import MESES
 from dab_wiki.wikidata import qid
@@ -15,7 +15,7 @@ CONSULTA = """
 SELECT ?item ?ibge ?nome ?artigo
   (GROUP_CONCAT(DISTINCT STR(?gentilico); separator="|") AS ?gentilicos)
   (MIN(CONCAT(STR(?fundacao_), "|", STR(?precisao_))) AS ?fundacao) (SAMPLE(?lema_) AS ?lema)
-  (SAMPLE(?coordenadas_) AS ?coordenadas)
+  (SAMPLE(?coordenadas_) AS ?coordenadas) (MIN(STR(?brasao_)) AS ?brasao)
 WHERE {
   ?item wdt:P31 wd:Q3184121; wdt:P1585 ?ibge .
   OPTIONAL { ?item rdfs:label ?nome FILTER(LANG(?nome) = "pt") }
@@ -23,6 +23,7 @@ WHERE {
   OPTIONAL { ?item p:P571/psv:P571 [wikibase:timeValue ?fundacao_; wikibase:timePrecision ?precisao_] }
   OPTIONAL { ?item wdt:P1451 ?lema_ }
   OPTIONAL { ?item wdt:P625 ?coordenadas_ }
+  OPTIONAL { ?item wdt:P94 ?brasao_ }
   OPTIONAL { ?a schema:about ?item; schema:isPartOf <https://pt.wikipedia.org/>; schema:name ?artigo }
 }
 GROUP BY ?item ?ibge ?nome ?artigo
@@ -42,6 +43,7 @@ class Municipio(Registro):
     aniversario_dia: int | None = Field(ge=1, le=31)
     aniversario_mes: int | None = Field(ge=1, le=12)
     lema: str | None
+    brasao: str | None
     # Limites do território brasileiro, com folga para as ilhas oceânicas.
     latitude: float | None = Field(ge=-34.0, le=6.0)
     longitude: float | None = Field(ge=-74.5, le=-28.0)
@@ -162,7 +164,7 @@ def aniversario(texto_: str | None) -> tuple[int | None, int | None]:
 
 class Municipios(DatasetWikidata):
     nome = "municipios"
-    descricao = "Os 5.570 municípios brasileiros com gentílico, fundação, aniversário, lema e coordenadas."
+    descricao = "Os 5.570 municípios brasileiros com gentílico, fundação, aniversário, lema, brasão e coordenadas."
     consulta = CONSULTA
     prefixo_infobox = "Info/Município do Brasil"
     amostra = ["Santos", "Campinas", "Ouro Preto", "Acrelândia", "Bom Jesus (Piauí)"]
@@ -193,6 +195,7 @@ class Municipios(DatasetWikidata):
             aniversario_dia=dia,
             aniversario_mes=mes,
             lema=opcional(linha.get("lema")) or texto(info.get("lema")),
+            brasao=arquivo_commons(linha.get("brasao")),
             latitude=latitude,
             longitude=longitude,
         )
