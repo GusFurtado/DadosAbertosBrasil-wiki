@@ -24,6 +24,10 @@ def test_extrair(brutos):
     assert santos.fundacao == date(1546, 1, 26)
     campinas = por_nome["Campinas"]
     assert (campinas.aniversario_dia, campinas.aniversario_mes) == (14, 7)
+    # brasão: nome do arquivo no Wikimedia Commons, como nas UFs
+    com_brasao = [m for m in por_nome.values() if m.brasao]
+    assert com_brasao
+    assert all(m.brasao.lower().endswith((".svg", ".png", ".jpg", ".jpeg", ".gif", ".webp")) for m in com_brasao)
 
 
 def test_lacunas(brutos):
