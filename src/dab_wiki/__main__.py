@@ -7,9 +7,8 @@ import sys
 import traceback
 from pathlib import Path
 
-from dab_wiki.base import RAIZ
+from dab_wiki.base import RAIZ, Dataset
 from dab_wiki.datasets import DATASETS
-from dab_wiki.datasets._wikidata import DatasetWikidata
 
 FIXTURES = RAIZ / "tests" / "fixtures"
 
@@ -81,9 +80,17 @@ def lacunas(nomes: list[str], saida: Path) -> int:
     saida.mkdir(parents=True, exist_ok=True)
     for nome in nomes:
         dataset = DATASETS[nome]
-        if not isinstance(dataset, DatasetWikidata):
+        if all(getattr(type(dataset), m) is getattr(Dataset, m) for m in ("comandos_lacunas", "relatorio_lacunas")):
             continue
-        comandos = dataset.comandos_lacunas(dataset.buscar())
+        brutos = dataset.buscar()
+        comandos = dataset.comandos_lacunas(brutos)
+        relatorio = dataset.relatorio_lacunas(brutos)
+        caminho = saida / f"{nome}_relatorio.tsv"
+        if relatorio:
+            caminho.write_text("\n".join(relatorio) + "\n", encoding="utf-8")
+            print(f"{nome}_relatorio: {len(relatorio)} linhas em {caminho}")
+        else:
+            caminho.unlink(missing_ok=True)
         revisar = [c for c in comandos if dataset.revisar(c)]
         prontos = [c for c in comandos if not dataset.revisar(c)]
         for sufixo, lista in (("", prontos), ("_revisar", revisar)):
