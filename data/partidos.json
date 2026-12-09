@@ -3,7 +3,7 @@
   "dataset": "partidos",
   "descricao": "Partidos políticos brasileiros em atividade e extintos, desde o Império.",
   "licenca": "CC BY-SA 4.0 (conteúdo derivado da Wikipedia)",
-  "gerado_em": "2026-12-08T19:48:38Z",
+  "gerado_em": "2026-12-09T13:07:30Z",
   "fontes": [
     {
       "titulo": "Lista de partidos políticos do Brasil",
@@ -21,7 +21,7 @@
       "titulo": "Wikidata",
       "url": "https://query.wikidata.org/",
       "revid": null,
-      "consulta": "SELECT ?item ?artigo ?relacao ?outro ?outro_artigo ?outro_nome\nWHERE {\n  ?item wdt:P31/wdt:P279* wd:Q7278 ; wdt:P17 wd:Q155 .\n  ?a schema:about ?item; schema:isPartOf <https://pt.wikipedia.org/>; schema:name ?artigo .\n  OPTIONAL {\n    { ?item wdt:P1366 ?outro . BIND(\"sucessor\" AS ?relacao) }\n    UNION\n    { ?item wdt:P1365 ?outro . BIND(\"antecessor\" AS ?relacao) }\n    OPTIONAL { ?outro rdfs:label ?outro_nome FILTER(LANG(?outro_nome) = \"pt\") }\n    OPTIONAL { ?oa schema:about ?outro; schema:isPartOf <https://pt.wikipedia.org/>; schema:name ?outro_artigo }\n  }\n}"
+      "consulta": "SELECT ?item ?artigo ?propriedade ?relacao ?outro ?outro_artigo ?outro_nome\nWHERE {\n  ?item wdt:P31/wdt:P279* wd:Q7278 ; wdt:P17 wd:Q155 .\n  ?a schema:about ?item; schema:isPartOf <https://pt.wikipedia.org/>; schema:name ?artigo .\n  OPTIONAL {\n    VALUES (?p ?relacao) {\n      (wdt:P1366 \"sucessor\") (wdt:P7888 \"sucessor\") (wdt:P156 \"sucessor\")\n      (wdt:P1365 \"antecessor\") (wdt:P155 \"antecessor\")\n    }\n    ?item ?p ?outro .\n    BIND(STRAFTER(STR(?p), \"/direct/\") AS ?propriedade)\n    OPTIONAL { ?outro rdfs:label ?outro_nome FILTER(LANG(?outro_nome) = \"pt\") }\n    OPTIONAL { ?oa schema:about ?outro; schema:isPartOf <https://pt.wikipedia.org/>; schema:name ?outro_artigo }\n  }\n}"
     }
   ],
   "dados": [
@@ -37,8 +37,12 @@
       "data_registro": null,
       "ano_extincao": 1979,
       "situacao": null,
-      "sucessores": [],
-      "antecessores": []
+      "sucessores": [
+        "Partido Democrático Social"
+      ],
+      "antecessores": [
+        "União Democrática Nacional"
+      ]
     },
     {
       "nome": "Ação Libertadora Nacional",
@@ -143,7 +147,9 @@
       "ano_extincao": null,
       "situacao": null,
       "sucessores": [],
-      "antecessores": []
+      "antecessores": [
+        "Partido Pátria Livre"
+      ]
     },
     {
       "nome": "Partido Democrático Republicano",
@@ -278,7 +284,9 @@
       "ano_extincao": null,
       "situacao": null,
       "sucessores": [],
-      "antecessores": []
+      "antecessores": [
+        "Movimento Democrático Brasileiro (1966)"
+      ]
     },
     {
       "nome": "Partido Comunista Brasileiro",
@@ -308,7 +316,9 @@
       "ano_extincao": null,
       "situacao": null,
       "sucessores": [],
-      "antecessores": []
+      "antecessores": [
+        "Partido Pátria Livre"
+      ]
     },
     {
       "nome": "Partido Democrático Trabalhista",
@@ -323,7 +333,9 @@
       "ano_extincao": null,
       "situacao": null,
       "sucessores": [],
-      "antecessores": []
+      "antecessores": [
+        "Partido Comunitário Nacional"
+      ]
     },
     {
       "nome": "Partido Liberal",
@@ -338,7 +350,10 @@
       "ano_extincao": null,
       "situacao": null,
       "sucessores": [],
-      "antecessores": []
+      "antecessores": [
+        "Partido Liberal (1985)",
+        "Partido de Reedificação da Ordem Nacional"
+      ]
     },
     {
       "nome": "Partido Novo",
@@ -521,7 +536,10 @@
       "ano_extincao": null,
       "situacao": null,
       "sucessores": [],
-      "antecessores": []
+      "antecessores": [
+        "Partido Humanista da Solidariedade",
+        "Partido Social Cristão"
+      ]
     },
     {
       "nome": "Progressistas",
@@ -536,7 +554,10 @@
       "ano_extincao": null,
       "situacao": null,
       "sucessores": [],
-      "antecessores": []
+      "antecessores": [
+        "Partido Progressista (1993)",
+        "Partido Progressista Reformador"
+      ]
     },
     {
       "nome": "Rede Sustentabilidade",
@@ -581,7 +602,9 @@
       "ano_extincao": null,
       "situacao": null,
       "sucessores": [],
-      "antecessores": []
+      "antecessores": [
+        "Partido Republicano da Ordem Social"
+      ]
     },
     {
       "nome": "Unidade Popular",
@@ -611,7 +634,10 @@
       "ano_extincao": null,
       "situacao": null,
       "sucessores": [],
-      "antecessores": []
+      "antecessores": [
+        "Democratas (Brasil)",
+        "Partido Social Liberal"
+      ]
     },
     {
       "nome": "Aliança Nacional Libertadora",
@@ -1874,7 +1900,9 @@
       "data_registro": null,
       "ano_extincao": 1965,
       "situacao": null,
-      "sucessores": [],
+      "sucessores": [
+        "Aliança Renovadora Nacional"
+      ],
       "antecessores": []
     },
     {
@@ -2219,7 +2247,9 @@
       "data_registro": null,
       "ano_extincao": 2022,
       "situacao": "Fundiu-se com o PSL para formar o UNIÃO",
-      "sucessores": [],
+      "sucessores": [
+        "União Brasil"
+      ],
       "antecessores": [
         "Partido da Frente Liberal"
       ]
@@ -2296,7 +2326,9 @@
       "data_registro": null,
       "ano_extincao": 1992,
       "situacao": "Fundiu-se com o PDT",
-      "sucessores": [],
+      "sucessores": [
+        "Partido Democrático Trabalhista"
+      ],
       "antecessores": []
     },
     {
@@ -2401,8 +2433,12 @@
       "data_registro": null,
       "ano_extincao": 1993,
       "situacao": "Fundido ao PDC para formar o PPR",
-      "sucessores": [],
-      "antecessores": []
+      "sucessores": [
+        "Partido Progressista Reformador"
+      ],
+      "antecessores": [
+        "Aliança Renovadora Nacional"
+      ]
     },
     {
       "nome": "Partido Ecológico Social",
@@ -2491,7 +2527,9 @@
       "data_registro": null,
       "ano_extincao": 2019,
       "situacao": "Incorporado ao PODE",
-      "sucessores": [],
+      "sucessores": [
+        "Podemos (Brasil)"
+      ],
       "antecessores": []
     },
     {
@@ -2506,8 +2544,12 @@
       "data_registro": null,
       "ano_extincao": 2006,
       "situacao": "Fundiu-se com o PRONA para formar o PR",
-      "sucessores": [],
-      "antecessores": []
+      "sucessores": [
+        "Partido Liberal (2006)"
+      ],
+      "antecessores": [
+        "Partido Social Trabalhista (1996)"
+      ]
     },
     {
       "nome": "Partido Liberal Brasileiro",
@@ -2761,8 +2803,13 @@
       "data_registro": null,
       "ano_extincao": 1995,
       "situacao": "Fundido ao PPR para formar o PPB (atual Progressistas)",
-      "sucessores": [],
-      "antecessores": []
+      "sucessores": [
+        "Progressistas"
+      ],
+      "antecessores": [
+        "Partido Social Trabalhista (1988)",
+        "Partido Trabalhista Renovador"
+      ]
     },
     {
       "nome": "Partido Progressista Reformador",
@@ -2776,8 +2823,12 @@
       "data_registro": null,
       "ano_extincao": 1995,
       "situacao": "Fundido ao PP para formar o PPB (atual Progressistas)",
-      "sucessores": [],
-      "antecessores": []
+      "sucessores": [
+        "Progressistas"
+      ],
+      "antecessores": [
+        "Partido Democrático Social"
+      ]
     },
     {
       "nome": "Partido Pátria Livre",
@@ -2791,7 +2842,9 @@
       "data_registro": null,
       "ano_extincao": 2019,
       "situacao": "Incorporado ao PCdoB",
-      "sucessores": [],
+      "sucessores": [
+        "Partido Comunista do Brasil"
+      ],
       "antecessores": []
     },
     {
@@ -2836,7 +2889,9 @@
       "data_registro": null,
       "ano_extincao": 2019,
       "situacao": "Incorporado ao Patriota",
-      "sucessores": [],
+      "sucessores": [
+        "Patriota (Brasil)"
+      ],
       "antecessores": []
     },
     {
@@ -2851,7 +2906,9 @@
       "data_registro": null,
       "ano_extincao": 2023,
       "situacao": "Incorporado ao Solidariedade",
-      "sucessores": [],
+      "sucessores": [
+        "Solidariedade (partido político)"
+      ],
       "antecessores": []
     },
     {
@@ -2866,7 +2923,9 @@
       "data_registro": null,
       "ano_extincao": 2023,
       "situacao": "Incorporado ao PODE",
-      "sucessores": [],
+      "sucessores": [
+        "Podemos (Brasil)"
+      ],
       "antecessores": []
     },
     {
@@ -2881,7 +2940,9 @@
       "data_registro": null,
       "ano_extincao": 2003,
       "situacao": "Incorporou-se ao PTB",
-      "sucessores": [],
+      "sucessores": [
+        "Partido Trabalhista Brasileiro (1979)"
+      ],
       "antecessores": []
     },
     {
@@ -2896,7 +2957,9 @@
       "data_registro": null,
       "ano_extincao": 2022,
       "situacao": "Fundiu-se com o DEM para formar o UNIÃO",
-      "sucessores": [],
+      "sucessores": [
+        "União Brasil"
+      ],
       "antecessores": []
     },
     {
@@ -2926,7 +2989,9 @@
       "data_registro": null,
       "ano_extincao": 1993,
       "situacao": "Fundiu-se ao PTR em 1993 para formar o PP. Refundado em 1996, incorporou-se ao PL em 2003",
-      "sucessores": [],
+      "sucessores": [
+        "Partido Progressista (1993)"
+      ],
       "antecessores": []
     },
     {
@@ -3019,7 +3084,10 @@
       "sucessores": [
         "Partido Renovação Democrática"
       ],
-      "antecessores": []
+      "antecessores": [
+        "Partido Social Democrático (1987)",
+        "Partido dos Aposentados da Nação"
+      ]
     },
     {
       "nome": "Partido Trabalhista Comunitário",
@@ -3048,7 +3116,9 @@
       "data_registro": null,
       "ano_extincao": 1993,
       "situacao": "Tornou-se o PTRB, após o mesmo fundir-se com o PST para formar o PP",
-      "sucessores": [],
+      "sucessores": [
+        "Partido Progressista (1993)"
+      ],
       "antecessores": []
     },
     {
@@ -3183,7 +3253,9 @@
       "data_registro": null,
       "ano_extincao": 2006,
       "situacao": "Fundiu-se ao PL para formar o PR",
-      "sucessores": [],
+      "sucessores": [
+        "Partido Liberal (2006)"
+      ],
       "antecessores": []
     },
     {
@@ -3273,7 +3345,9 @@
       "data_registro": null,
       "ano_extincao": 2006,
       "situacao": "Incorporado ao PTB",
-      "sucessores": [],
+      "sucessores": [
+        "Partido Trabalhista Brasileiro (1979)"
+      ],
       "antecessores": []
     },
     {
@@ -3291,7 +3365,9 @@
       "sucessores": [
         "Partido Renovação Democrática"
       ],
-      "antecessores": []
+      "antecessores": [
+        "Partido Republicano Progressista (1989)"
+      ]
     }
   ]
 }

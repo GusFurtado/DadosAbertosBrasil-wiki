@@ -10,16 +10,20 @@ from dab_wiki.wikidata import consultar, qid
 ATIVOS = "Lista de partidos políticos do Brasil"
 EXTINTOS = "Lista de partidos políticos brasileiros extintos"
 
-# Partidos brasileiros no Wikidata, com quem os sucedeu (P1366) e quem eles sucederam (P1365).
+# Partidos brasileiros no Wikidata, com quem os sucedeu e quem eles sucederam: substituído por (P1366),
+# fundido em (P7888) e seguido por (P156) apontam para a frente; substituiu (P1365) e precedido por (P155), para trás.
 CONSULTA = """
-SELECT ?item ?artigo ?relacao ?outro ?outro_artigo ?outro_nome
+SELECT ?item ?artigo ?propriedade ?relacao ?outro ?outro_artigo ?outro_nome
 WHERE {
   ?item wdt:P31/wdt:P279* wd:Q7278 ; wdt:P17 wd:Q155 .
   ?a schema:about ?item; schema:isPartOf <https://pt.wikipedia.org/>; schema:name ?artigo .
   OPTIONAL {
-    { ?item wdt:P1366 ?outro . BIND("sucessor" AS ?relacao) }
-    UNION
-    { ?item wdt:P1365 ?outro . BIND("antecessor" AS ?relacao) }
+    VALUES (?p ?relacao) {
+      (wdt:P1366 "sucessor") (wdt:P7888 "sucessor") (wdt:P156 "sucessor")
+      (wdt:P1365 "antecessor") (wdt:P155 "antecessor")
+    }
+    ?item ?p ?outro .
+    BIND(STRAFTER(STR(?p), "/direct/") AS ?propriedade)
     OPTIONAL { ?outro rdfs:label ?outro_nome FILTER(LANG(?outro_nome) = "pt") }
     OPTIONAL { ?oa schema:about ?outro; schema:isPartOf <https://pt.wikipedia.org/>; schema:name ?outro_artigo }
   }
@@ -190,22 +194,21 @@ class Partidos(Dataset):
         return self._lacunas(brutos)[1]
 
     def _lacunas(self, brutos: dict) -> tuple[list[str], list[str]]:
-        """Sucessões que a coluna Situação da Wikipedia afirma e o Wikidata não tem (P1366), para revisão manual.
+        """Sucessões que a coluna Situação afirma e o Wikidata não tem (P1366 e P1365), para revisão manual.
 
         Só gera comando quando os dois partidos são encontrados sem ambiguidade; o resto vai ao relatório.
         """
 
         registros = Partidos.processar(self, brutos)
         itens = {linha["artigo"]: qid(linha["item"]) for linha in brutos["wikidata"]}
-        existentes = {
-            (qid(linha["item"]), qid(linha["outro"]))
-            for linha in brutos["wikidata"]
-            if linha.get("relacao") == "sucessor"
-        } | {
-            (qid(linha["outro"]), qid(linha["item"]))
-            for linha in brutos["wikidata"]
-            if linha.get("relacao") == "antecessor"
-        }
+        # Afirmações existentes, sempre como (propriedade, antes, depois).
+        existentes = set()
+        for linha in brutos["wikidata"]:
+            if "outro" not in linha:
+                continue
+            item, outro = qid(linha["item"]), qid(linha["outro"])
+            antes, depois = (item, outro) if linha["relacao"] == "sucessor" else (outro, item)
+            existentes.add((linha["propriedade"], antes, depois))
         revid = next((f.revid for f in Dataset.fontes(self, brutos) if f.titulo == EXTINTOS), None)
         ref = referencia_wikipedia(revid)
 
@@ -241,16 +244,35 @@ class Partidos(Dataset):
                 a, b = itens.get(partidos_origem[0].artigo or ""), itens.get(candidatos[0].artigo or "")
                 if not a or not b:
                     relatorio.append(f"SEM ITEM NO WIKIDATA\t{nomes}")
-                elif (a, b) in existentes:
-                    continue
                 else:
-                    comando = f"{a}\tP1366\t{b}{ref}"
-                    if comando not in comandos:
-                        comandos.append(comando)
-                        relatorio.append(
-                            f"{a} P1366 {b}\t{partidos_origem[0].nome} → {candidatos[0].nome}\t{r.situacao}"
-                        )
+                    novos = _faltantes(a, b, existentes)
+                    if not novos:
+                        continue
+                    prontos = [f"{x}\t{prop}\t{y}{ref}" for prop, x, y in novos]
+                    comandos += [c for c in prontos if c not in comandos]
+                    nomes_par = f"{partidos_origem[0].nome} → {candidatos[0].nome}"
+                    linha = f"{' | '.join(f'{x} {prop} {y}' for prop, x, y in novos)}\t{nomes_par}\t{r.situacao}"
+                    if linha not in relatorio:
+                        relatorio.append(linha)
         return comandos, relatorio
+
+
+def _faltantes(a: str, b: str, existentes: set[tuple[str, str, str]]) -> list[tuple[str, str, str]]:
+    """Comandos `(propriedade, item, valor)` para registrar que `a` foi sucedido por `b`.
+
+    `existentes` guarda `(propriedade, antes, depois)`. O Wikidata exige que P1366 (substituído por) no
+    antecessor venha com P1365 (substituiu) no sucessor, e vice-versa. Se o par já tem "fundido em" (P7888)
+    ou "seguido por" (P156/P155), não há nada a acrescentar.
+    """
+
+    if {("P7888", a, b), ("P156", a, b), ("P155", a, b)} & existentes:
+        return []
+    comandos = []
+    if ("P1366", a, b) not in existentes:
+        comandos.append(("P1366", a, b))
+    if ("P1365", a, b) not in existentes:
+        comandos.append(("P1365", b, a))
+    return comandos
 
 
 def _sucessao(linhas: list[dict[str, str]]) -> tuple[dict[str, set[str]], dict[str, set[str]]]:
