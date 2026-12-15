@@ -3,7 +3,7 @@
   "dataset": "municipios",
   "descricao": "Os 5.570 municípios brasileiros com gentílico, fundação, aniversário, lema, brasão e coordenadas.",
   "licenca": "CC BY-SA 4.0 (conteúdo derivado da Wikipedia)",
-  "gerado_em": "2026-12-09T14:12:46Z",
+  "gerado_em": "2026-12-15T06:44:06Z",
   "fontes": [
     {
       "titulo": "Wikidata",
@@ -2658,7 +2658,7 @@
       "uf": "RR",
       "regiao": "Norte",
       "wikidata": "Q181056",
-      "artigo": "Boa Vista (Roraima)",
+      "artigo": "Boa Vista",
       "gentilicos": [
         "boa-vistense"
       ],
@@ -11862,7 +11862,7 @@
       "aniversario_dia": null,
       "aniversario_mes": null,
       "lema": null,
-      "brasao": null,
+      "brasao": "Brasão de Santo Antônio dos Lopes-MA.jpg",
       "latitude": -4.868888888,
       "longitude": -44.36
     },
@@ -16748,7 +16748,7 @@
       "uf": "PI",
       "regiao": "Nordeste",
       "wikidata": "Q2078343",
-      "artigo": "Sebastião Leal",
+      "artigo": "Sebastião Leal (Piauí)",
       "gentilicos": [
         "sebastião-lealense"
       ],
@@ -22091,7 +22091,7 @@
         "major-salense"
       ],
       "fundacao": null,
-      "ano_fundacao": 1950,
+      "ano_fundacao": null,
       "aniversario_dia": null,
       "aniversario_mes": null,
       "lema": null,
@@ -28539,7 +28539,7 @@
       "aniversario_dia": null,
       "aniversario_mes": null,
       "lema": null,
-      "brasao": "Brejinho-pe.svg",
+      "brasao": "Brasão de Brejinho, PE.svg",
       "latitude": -6.191666666,
       "longitude": -35.358333333
     },
@@ -31151,7 +31151,7 @@
       "aniversario_dia": 27,
       "aniversario_mes": 5,
       "lema": null,
-      "brasao": "Tabira2.jpg",
+      "brasao": "Brasão de Tabira, PE.jpg",
       "latitude": -7.590833333,
       "longitude": -37.539444444
     },
@@ -33076,7 +33076,7 @@
       "aniversario_dia": 7,
       "aniversario_mes": 7,
       "lema": null,
-      "brasao": "Brasao prc.jpg",
+      "brasao": "BRASÃO DE COLÉGIO.png",
       "latitude": -10.185833333,
       "longitude": -36.84
     },
@@ -33704,7 +33704,7 @@
       "aniversario_dia": 28,
       "aniversario_mes": 8,
       "lema": "Unir para reconstruir",
-      "brasao": "Brasao capela.svg",
+      "brasao": "Brasão de Capela, SE 2022.jpg",
       "latitude": -10.502777777,
       "longitude": -37.052777777
     },
@@ -83992,8 +83992,8 @@
       "gentilicos": [
         "faxinalense"
       ],
-      "fundacao": null,
-      "ano_fundacao": null,
+      "fundacao": "1958-06-21",
+      "ano_fundacao": 1958,
       "aniversario_dia": 26,
       "aniversario_mes": 7,
       "lema": null,
@@ -104725,8 +104725,8 @@
       ],
       "fundacao": "1953-11-13",
       "ano_fundacao": 1953,
-      "aniversario_dia": 13,
-      "aniversario_mes": 11,
+      "aniversario_dia": null,
+      "aniversario_mes": null,
       "lema": null,
       "brasao": null,
       "latitude": -18.058888888,
