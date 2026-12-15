@@ -3,18 +3,18 @@
   "dataset": "partidos",
   "descricao": "Partidos políticos brasileiros em atividade e extintos, desde o Império.",
   "licenca": "CC BY-SA 4.0 (conteúdo derivado da Wikipedia)",
-  "gerado_em": "2026-12-09T13:07:30Z",
+  "gerado_em": "2026-12-15T06:40:44Z",
   "fontes": [
     {
       "titulo": "Lista de partidos políticos do Brasil",
-      "url": "https://pt.wikipedia.org/w/index.php?oldid=73630436",
-      "revid": 73630436,
+      "url": "https://pt.wikipedia.org/w/index.php?oldid=73707271",
+      "revid": 73707271,
       "consulta": null
     },
     {
       "titulo": "Lista de partidos políticos brasileiros extintos",
-      "url": "https://pt.wikipedia.org/w/index.php?oldid=73589495",
-      "revid": 73589495,
+      "url": "https://pt.wikipedia.org/w/index.php?oldid=73700461",
+      "revid": 73700461,
       "consulta": null
     },
     {
@@ -2388,7 +2388,9 @@
       "data_registro": null,
       "ano_extincao": 1993,
       "situacao": "Fundiu-se com o PDS para formar o PPR",
-      "sucessores": [],
+      "sucessores": [
+        "Partido Progressista Reformador"
+      ],
       "antecessores": []
     },
     {
@@ -2482,7 +2484,9 @@
       "data_registro": null,
       "ano_extincao": 2003,
       "situacao": "Incorporado ao PL",
-      "sucessores": [],
+      "sucessores": [
+        "Partido Liberal (1985)"
+      ],
       "antecessores": []
     },
     {
@@ -2548,6 +2552,7 @@
         "Partido Liberal (2006)"
       ],
       "antecessores": [
+        "Partido Geral dos Trabalhadores",
         "Partido Social Trabalhista (1996)"
       ]
     },
@@ -2827,6 +2832,7 @@
         "Progressistas"
       ],
       "antecessores": [
+        "Partido Democrata Cristão (1985)",
         "Partido Democrático Social"
       ]
     },
