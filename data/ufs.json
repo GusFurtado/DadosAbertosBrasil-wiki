@@ -3,7 +3,7 @@
   "dataset": "ufs",
   "descricao": "As 27 unidades federativas, com capital, área, coordenadas, gentílico, lema, bandeira e brasão.",
   "licenca": "CC BY-SA 4.0 (conteúdo derivado da Wikipedia)",
-  "gerado_em": "2026-11-03T02:44:04Z",
+  "gerado_em": "2026-12-21T18:59:29Z",
   "fontes": [
     {
       "titulo": "Wikidata",
@@ -192,8 +192,8 @@
       "artigo": "Maranhão",
       "capital": "São Luís",
       "area_km2": 331983.2,
-      "latitude": -6.183333333,
-      "longitude": -45.6,
+      "latitude": -5.5,
+      "longitude": -45.25,
       "gentilicos": [
         "maranhense"
       ],
