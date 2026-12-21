@@ -3,7 +3,7 @@
   "dataset": "municipios",
   "descricao": "Os 5.570 municípios brasileiros com gentílico, fundação, aniversário, lema, brasão e coordenadas.",
   "licenca": "CC BY-SA 4.0 (conteúdo derivado da Wikipedia)",
-  "gerado_em": "2026-12-15T06:44:06Z",
+  "gerado_em": "2026-12-21T19:00:38Z",
   "fontes": [
     {
       "titulo": "Wikidata",
@@ -5376,7 +5376,7 @@
       "ano_fundacao": 1757,
       "aniversario_dia": 20,
       "aniversario_mes": 1,
-      "lema": "Que o raio de teu sol nos ilumine",
+      "lema": "Que um raio de teu sol nos ilumine",
       "brasao": null,
       "latitude": -0.716944444,
       "longitude": -48.522777777
@@ -7033,7 +7033,7 @@
       "gentilicos": [
         "guaraiense"
       ],
-      "fundacao": null,
+      "fundacao": "1968-11-05",
       "ano_fundacao": 1968,
       "aniversario_dia": 11,
       "aniversario_mes": 4,
@@ -7090,10 +7090,10 @@
       "gentilicos": [
         "itacajaense"
       ],
-      "fundacao": null,
-      "ano_fundacao": null,
-      "aniversario_dia": null,
-      "aniversario_mes": null,
+      "fundacao": "1953-11-12",
+      "ano_fundacao": 1953,
+      "aniversario_dia": 12,
+      "aniversario_mes": 11,
       "lema": null,
       "brasao": "Brasao-itacaja.png",
       "latitude": -8.391944444,
@@ -7128,10 +7128,10 @@
       "gentilicos": [
         "itapiratinense"
       ],
-      "fundacao": null,
-      "ano_fundacao": null,
-      "aniversario_dia": null,
-      "aniversario_mes": null,
+      "fundacao": "1991-02-20",
+      "ano_fundacao": 1991,
+      "aniversario_dia": 13,
+      "aniversario_mes": 5,
       "lema": null,
       "brasao": null,
       "latitude": -8.383888888,
@@ -8170,8 +8170,8 @@
         "santa-marinense",
         "santamarinense"
       ],
-      "fundacao": "1993-01-01",
-      "ano_fundacao": 1993,
+      "fundacao": "1991-02-20",
+      "ano_fundacao": 1991,
       "aniversario_dia": 10,
       "aniversario_mes": 6,
       "lema": null,
@@ -8554,10 +8554,10 @@
       "gentilicos": [
         "tupiramense"
       ],
-      "fundacao": "1994-05-30",
-      "ano_fundacao": 1994,
-      "aniversario_dia": null,
-      "aniversario_mes": null,
+      "fundacao": "1953-06-22",
+      "ano_fundacao": 1953,
+      "aniversario_dia": 26,
+      "aniversario_mes": 5,
       "lema": null,
       "brasao": "Brasao-tupirama.png",
       "latitude": -8.972777777,
@@ -32161,7 +32161,7 @@
       "aniversario_dia": 1,
       "aniversario_mes": 1,
       "lema": null,
-      "brasao": "Brasao sao joao del rei.png",
+      "brasao": null,
       "latitude": -8.972777777,
       "longitude": -35.938888888
     },
@@ -34360,7 +34360,7 @@
       "uf": "SE",
       "regiao": "Nordeste",
       "wikidata": "Q1800687",
-      "artigo": "Nossa Senhora do Socorro",
+      "artigo": "Nossa Senhora do Socorro (Sergipe)",
       "gentilicos": [
         "socorrense"
       ],
@@ -59459,7 +59459,7 @@
       "ano_fundacao": 1864,
       "aniversario_dia": null,
       "aniversario_mes": null,
-      "lema": "Meu Pequeno Cachoeiro",
+      "lema": null,
       "brasao": "Brasão de Cachoeiro de Itapemirim - ES.svg",
       "latitude": -20.848888888,
       "longitude": -41.112777777
@@ -63991,7 +63991,7 @@
       "gentilicos": [
         "borboremense"
       ],
-      "fundacao": null,
+      "fundacao": "1925-12-19",
       "ano_fundacao": 1925,
       "aniversario_dia": 21,
       "aniversario_mes": 3,
@@ -64144,7 +64144,7 @@
       "gentilicos": [
         "buriense"
       ],
-      "fundacao": null,
+      "fundacao": "1921-12-01",
       "ano_fundacao": 1921,
       "aniversario_dia": 25,
       "aniversario_mes": 1,
@@ -64850,7 +64850,7 @@
       "gentilicos": [
         "cedralense"
       ],
-      "fundacao": null,
+      "fundacao": "1929-12-27",
       "ano_fundacao": 1929,
       "aniversario_dia": 21,
       "aniversario_mes": 6,
@@ -70791,7 +70791,7 @@
       "aniversario_dia": 6,
       "aniversario_mes": 8,
       "lema": "Cultura et progressus",
-      "brasao": "Pirassununga Brasao.gif",
+      "brasao": "Brasão de Pirassununga - SP.svg",
       "latitude": -21.996111111,
       "longitude": -47.425833333
     },
@@ -79806,8 +79806,8 @@
         "pinhalense",
         "pinhalãoense"
       ],
-      "fundacao": "1951-11-14",
-      "ano_fundacao": 1951,
+      "fundacao": "1952-12-14",
+      "ano_fundacao": 1952,
       "aniversario_dia": null,
       "aniversario_mes": null,
       "lema": null,
@@ -94338,8 +94338,8 @@
       "gentilicos": [
         "progressense"
       ],
-      "fundacao": "1987-11-30",
-      "ano_fundacao": 1987,
+      "fundacao": null,
+      "ano_fundacao": null,
       "aniversario_dia": null,
       "aniversario_mes": null,
       "lema": null,
@@ -100687,7 +100687,7 @@
       "aniversario_dia": 13,
       "aniversario_mes": 5,
       "lema": null,
-      "brasao": null,
+      "brasao": "Brasão de peixoto de azevedo.jpg",
       "latitude": -10.2425,
       "longitude": -54.993611111
     },
@@ -100916,7 +100916,7 @@
       "aniversario_dia": 19,
       "aniversario_mes": 12,
       "lema": null,
-      "brasao": null,
+      "brasao": "Querencia brasão.jpg",
       "latitude": -12.475833333,
       "longitude": -52.377777777
     },
@@ -101487,7 +101487,7 @@
       "aniversario_dia": null,
       "aniversario_mes": null,
       "lema": null,
-      "brasao": "Brasão de Planalto (Bahia).png",
+      "brasao": null,
       "latitude": -16.078888888,
       "longitude": -53.552777777
     },
