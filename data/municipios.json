@@ -3,7 +3,7 @@
   "dataset": "municipios",
   "descricao": "Os 5.570 municípios brasileiros com gentílico, fundação, aniversário, lema, brasão e coordenadas.",
   "licenca": "CC BY-SA 4.0 (conteúdo derivado da Wikipedia)",
-  "gerado_em": "2026-12-21T19:00:38Z",
+  "gerado_em": "2026-12-28T20:05:07Z",
   "fontes": [
     {
       "titulo": "Wikidata",
@@ -10091,7 +10091,7 @@
     },
     {
       "codigo_ibge": 2104552,
-      "nome": "Governador Edison Lobão",
+      "nome": "Ribeirãozinho do Maranhão",
       "uf": "MA",
       "regiao": "Nordeste",
       "wikidata": "Q2012559",
@@ -10104,7 +10104,7 @@
       "aniversario_dia": 10,
       "aniversario_mes": 11,
       "lema": null,
-      "brasao": "Brasao-municipio-governador-edison-lobao-maranhao.png",
+      "brasao": "Brasão de Ribeirãozinho do Maranhão, MA.png",
       "latitude": -5.748888888,
       "longitude": -47.360833333
     },
@@ -21557,8 +21557,8 @@
       "gentilicos": [
         "ipanguaçuense"
       ],
-      "fundacao": "1938-10-31",
-      "ano_fundacao": 1938,
+      "fundacao": null,
+      "ano_fundacao": 1815,
       "aniversario_dia": 23,
       "aniversario_mes": 12,
       "lema": null,
@@ -34369,7 +34369,7 @@
       "aniversario_dia": null,
       "aniversario_mes": null,
       "lema": null,
-      "brasao": "Brasão-Socorro.jpg",
+      "brasao": "Brasão de Nossa Senhora do Socorro, SE.jpg",
       "latitude": -10.855,
       "longitude": -37.125833333
     },
@@ -34785,7 +34785,7 @@
       "aniversario_dia": null,
       "aniversario_mes": null,
       "lema": null,
-      "brasao": "Brasao sma.png",
+      "brasao": "Brasão de São Miguel do Aleixo, SE.png",
       "latitude": -10.387777777,
       "longitude": -37.380833333
     },
@@ -34804,7 +34804,7 @@
       "aniversario_dia": null,
       "aniversario_mes": null,
       "lema": null,
-      "brasao": "Brasão sdias.PNG",
+      "brasao": "Brasão de Simão Dias, SE.png",
       "latitude": -10.737777777,
       "longitude": -37.810833333
     },
@@ -35540,8 +35540,8 @@
       "gentilicos": [
         "barrense"
       ],
-      "fundacao": "1873-06-16",
-      "ano_fundacao": 1873,
+      "fundacao": "1753-08-23",
+      "ano_fundacao": 1753,
       "aniversario_dia": 16,
       "aniversario_mes": 6,
       "lema": "Pax et libertas",
@@ -35813,7 +35813,7 @@
       "aniversario_dia": null,
       "aniversario_mes": null,
       "lema": "A capital baiana da fé e da fruta: quem chega a estas paragens jamais a esquece",
-      "brasao": "Brasão Lapa.jpg",
+      "brasao": "Brasão de Bom Jesus da Lapa, BA.jpg",
       "latitude": -13.255,
       "longitude": -43.417777777
     },
@@ -38385,7 +38385,7 @@
       "aniversario_dia": 24,
       "aniversario_mes": 2,
       "lema": null,
-      "brasao": null,
+      "brasao": "Brasão de armas de Itaguaçu da Bahia.png",
       "latitude": -11.011944444,
       "longitude": -42.398888888
     },
@@ -41816,8 +41816,8 @@
       "gentilicos": [
         "sebastianense"
       ],
-      "fundacao": null,
-      "ano_fundacao": 1931,
+      "fundacao": "1718-04-11",
+      "ano_fundacao": 1718,
       "aniversario_dia": 12,
       "aniversario_mes": 10,
       "lema": "In patientia nostra",
@@ -68155,8 +68155,8 @@
       ],
       "fundacao": "1895-08-29",
       "ano_fundacao": 1895,
-      "aniversario_dia": 29,
-      "aniversario_mes": 8,
+      "aniversario_dia": null,
+      "aniversario_mes": null,
       "lema": null,
       "brasao": "Brasao Leme SaoPaulo Brasil.svg",
       "latitude": -22.185833333,
@@ -72261,14 +72261,14 @@
       "gentilicos": [
         "santa-cruzense"
       ],
-      "fundacao": "1953-05-03",
-      "ano_fundacao": 1953,
-      "aniversario_dia": 3,
-      "aniversario_mes": 5,
+      "fundacao": "1898-07-04",
+      "ano_fundacao": 1898,
+      "aniversario_dia": null,
+      "aniversario_mes": null,
       "lema": null,
-      "brasao": null,
-      "latitude": -22.14,
-      "longitude": -47.451944444
+      "brasao": "Brasão de Santa Cruz da Conceição.svg",
+      "latitude": -22.140650898,
+      "longitude": -47.451931144
     },
     {
       "codigo_ibge": 3546256,
@@ -83095,8 +83095,8 @@
       ],
       "fundacao": "1992-03-30",
       "ano_fundacao": 1992,
-      "aniversario_dia": 15,
-      "aniversario_mes": 3,
+      "aniversario_dia": null,
+      "aniversario_mes": null,
       "lema": null,
       "brasao": "Brasão do município de Bombinhas (SC).svg",
       "latitude": -27.137777777,
@@ -83499,7 +83499,7 @@
       "aniversario_dia": null,
       "aniversario_mes": null,
       "lema": null,
-      "brasao": "Brazao capinzal.jpg",
+      "brasao": "Brasão do município de Capinzal (SC).png",
       "latitude": -27.343888888,
       "longitude": -51.611944444
     },
@@ -84775,8 +84775,8 @@
       ],
       "fundacao": "1962-04-21",
       "ano_fundacao": 1962,
-      "aniversario_dia": 21,
-      "aniversario_mes": 4,
+      "aniversario_dia": null,
+      "aniversario_mes": null,
       "lema": null,
       "brasao": "Brasão do município de Itapema (SC).svg",
       "latitude": -27.09,
@@ -97163,7 +97163,7 @@
       "aniversario_dia": null,
       "aniversario_mes": null,
       "lema": null,
-      "brasao": "Brasao VeraCruz.png",
+      "brasao": "Brasão de Vera Cruz, RS.jpg",
       "latitude": -29.715,
       "longitude": -52.505833333
     },
